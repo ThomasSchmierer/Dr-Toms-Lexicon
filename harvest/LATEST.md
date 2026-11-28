@@ -2,9 +2,8 @@
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| The Outsiders (film) | 1 | 22 | [the-outsiders-film.csv](the-outsiders-film.csv) |
-| Top Gear | 23 | 810 | [top-gear.csv](top-gear.csv) |
-| Sweetpea | 1 | 18 | [sweetpea.csv](sweetpea.csv) |
-| The Last Waltz | 1 | 9 | [the-last-waltz.csv](the-last-waltz.csv) |
+| Focker In-Law | 1 | 2 | [focker-in-law.csv](focker-in-law.csv) |
+| Mary Poppins (film) | 1 | 67 | [mary-poppins-film.csv](mary-poppins-film.csv) |
+| Gladiator (2000 film) | 1 | 17 | [gladiator-2000-film.csv](gladiator-2000-film.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).

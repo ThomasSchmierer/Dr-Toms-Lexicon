@@ -5,12 +5,12 @@ uncommon English word, it isn't rude, a name or a fragment, and the two dictiona
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4509 words (3397 confirmed by both dictionaries)
+- **Approved:** 4516 words (3402 confirmed by both dictionaries)
 - **Settled by a tie-break:** 100 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18087
-- **Already in the game, or only in books:** 10247 (these still get cross-references)
-- **Words used in more than one show:** 2028
+- **Rejected:** 18123
+- **Already in the game, or only in books:** 10243 (these still get cross-references)
+- **Words used in more than one show:** 2031
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -43,6 +43,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Golden Girls, The Thick of It, Veep
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
+- **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
 - **whimper**: Blade Runner, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
 - **presumptuous**: Bridgerton, Cape Fear, Columbo, Game of Thrones, Poems by Emily Dickinson, Stranger Things, The Great Gatsby, The Importance of Being Earnest, The Rocky Horror Picture Show, The Simpsons
 - **unfathomable**: 28 Years Later, A Doll's House, Annihilation, Doctor Strange in the Multiverse of Madness, Poems of Gerard Manley Hopkins, South Park, The Crown, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe
@@ -52,10 +53,9 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **nibble**: A Bit of Fry and Laurie, A Doll's House, Blackadder, Cheers, Futurama, The Great Gatsby, The Vicar of Dibley, The Works of Edgar Allan Poe, Zootopia 2
 - **squander**: American Horror Story, Breaking Bad, Community, Interview with the Vampire, Only Fools and Horses, Poems of Gerard Manley Hopkins, The Simpsons, The Works of Edgar Allan Poe, VisionQuest
 - **wriggle**: Futurama, Interview with the Vampire, Lee Cronin's The Mummy, Monty Python's Flying Circus, Red Dwarf, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, Twin Peaks
+- **scold**: Buffy the Vampire Slayer, Futurama, Game of Thrones, Mary Poppins, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The West Wing
 - **flaunt**: Euphoria, Peep Show, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Steven Universe, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
 - **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, South Park, Star Trek: The Next Generation, The Simpsons, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
-- **murmur**: M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
-- **whirl**: Downton Abbey, Gilmore Girls, Northern Exposure, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, The Good Place, The Lady with the Dog and Other Stories, The Mentalist, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -168,15 +168,15 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4752 |
-| not in either dictionary (made up, a name or a typo) | 3314 |
-| fragment of a longer word or a contraction | 2858 |
-| everyday word | 2633 |
-| not a whole word in the quote | 1912 |
-| not an English word (foreign or a name) | 686 |
+| an everyday word with a prefix or suffix | 4763 |
+| not in either dictionary (made up, a name or a typo) | 3322 |
+| fragment of a longer word or a contraction | 2866 |
+| everyday word | 2637 |
+| not a whole word in the quote | 1914 |
+| not an English word (foreign or a name) | 688 |
 | an everyday object, animal or food | 500 |
 | only heard in lines with swearing | 420 |
-| rude or upsetting meaning | 359 |
+| rude or upsetting meaning | 360 |
 | rude or upsetting | 260 |
 | a name, not a word | 127 |
 | a misspelling, abbreviation or contraction | 83 |
@@ -194,6 +194,13 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| binnacle | A nonmagnetic housing for a ship's compass (usually in front of the helm). | Mary Poppins |
+| unmerciful | Having or showing no mercy. | Gladiator |
+| quintus | The fifth voice in addition to the superius, altus, tenor and bassus in a piece of vocal polyphony. | Gladiator |
+| halloo | A shout to attract attention. | Mary Poppins |
+| tyke | A native of Yorkshire. | Mary Poppins |
+| convivial | Occupied with or fond of the pleasures of good company. | Mary Poppins, The Great Gatsby |
+| supercalifragilisticexpialidocious | Fantastic, marvellous, wonderful. | Mary Poppins |
 | slovenly | Negligent of neatness especially in dress and person; habitually dirty and unkempt. | Top Gear |
 | upholster | Provide furniture with padding, springs, webbing, and covers. | Top Gear |
 | pockmarked | Used of paved surfaces having holes or pits. | Top Gear |
@@ -278,7 +285,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | carabiner | An oblong metal ring with a spring clip; used in mountaineering to attach a rope to a piton or to connect two  | Steven Universe |
 | vestige | An indication that something has been present. | Steven Universe, The Great Gatsby, The Works of Edgar Allan Poe |
 | palanquin | A closed litter carried on the shoulders of four bearers. | Steven Universe |
-| progeny | The immediate descendants of a person. | Blade Runner, House of the Dragon |
+| progeny | The immediate descendants of a person. | Blade Runner, Gladiator, House of the Dragon |
 | diamagnetic | Relating to or exhibiting diamagnetism; slightly repelled by a magnet. | Steven Universe |
 | duper | A person who dupes another. | Steven Universe, Veep |
 | dirigible | A steerable self-propelled aircraft. | Blade Runner |
@@ -316,7 +323,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | aloof | Remote in manner. | Monty Python's Flying Circus, Poems of Gerard Manley Hopkins, Steven Universe |
 | cityscape | A viewpoint toward a city or other heavily populated area. | Blade Runner |
 | mishap | An unpredictable outcome that is unfortunate. | Steven Universe |
-| puppetry | The art of making puppets and presenting puppet shows. | Focker-in-Law |
+| puppetry | The art of making puppets and presenting puppet shows. | Focker In-Law |
 | humbug | Pretentious or silly talk or writing. | Ebenezer |
 | filbert | Small nut-bearing tree much grown in Europe. | The Happening |
 | submersion | Sinking until covered completely with water. | Meet the Fockers |
@@ -337,10 +344,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | heptapod | Something with seven legs. | Arrival |
 | likin | A Chinese provincial tax levied at many inland stations upon imports or articles in transit. | Twilight |
 | codger | Used affectionately to refer to an eccentric but amusing old man. | Harry Potter and the Goblet of Fire |
-| besmirch | Charge falsely or with malicious intent; attack the good name and reputation of someone. | Harry Potter and the Goblet of Fire |
-| bounteously | In a bountiful manner. | Casino Royale |
-| joshi | Japanese women's professional wrestling. | Blade Runner 2049 |
-| blaxploitation | The exploitation of black people (especially with regard to stereotyped roles in movies). | Gayniggers from Outer Space |
-| orbicularis | A muscle surrounding an opening. | Casino Royale |
-| synovial | Relating to or secreting synovia. | Casino Royale |
-| reupholster | To upholster again; to replace the attached fabric covering on furniture. | Casino Royale |
