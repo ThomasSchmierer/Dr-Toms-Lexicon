@@ -1,16 +1,16 @@
-# Word review (2026-11-28)
+# Word review (2026-11-29)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4516 words (3402 confirmed by both dictionaries)
+- **Approved:** 4523 words (3408 confirmed by both dictionaries)
 - **Settled by a tie-break:** 100 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18123
+- **Rejected:** 18158
 - **Already in the game, or only in books:** 10243 (these still get cross-references)
-- **Words used in more than one show:** 2031
+- **Words used in more than one show:** 2033
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -168,17 +168,17 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4763 |
-| not in either dictionary (made up, a name or a typo) | 3322 |
-| fragment of a longer word or a contraction | 2866 |
-| everyday word | 2637 |
+| an everyday word with a prefix or suffix | 4773 |
+| not in either dictionary (made up, a name or a typo) | 3333 |
+| fragment of a longer word or a contraction | 2873 |
+| everyday word | 2641 |
 | not a whole word in the quote | 1914 |
-| not an English word (foreign or a name) | 688 |
+| not an English word (foreign or a name) | 690 |
 | an everyday object, animal or food | 500 |
-| only heard in lines with swearing | 420 |
-| rude or upsetting meaning | 360 |
-| rude or upsetting | 260 |
-| a name, not a word | 127 |
+| only heard in lines with swearing | 419 |
+| rude or upsetting meaning | 359 |
+| rude or upsetting | 262 |
+| a name, not a word | 128 |
 | a misspelling, abbreviation or contraction | 83 |
 | marked vulgar or offensive in Wiktionary | 76 |
 | body part | 51 |
@@ -194,6 +194,13 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| baritone | A male singer. | Elf |
+| thermo | That changes color on exposure to heat. | Elf |
+| zippy | Quick and energetic. | Elf |
+| cobbler | A person who makes or repairs shoes. | Elf, Fantastic Mr. Fox, Only Fools and Horses, The Big Bang Theory, The West Wing, Yes, Minister |
+| cumulonimbus | A dark cloud of great vertical extent charged with electricity; associated with thunderstorms. | Elf |
+| grenadier | An infantryman equipped with grenades. | A Bridge Too Far |
+| narwhal | Small Arctic whale the male having a long spiral ivory tusk. | Elf |
 | binnacle | A nonmagnetic housing for a ship's compass (usually in front of the helm). | Mary Poppins |
 | unmerciful | Having or showing no mercy. | Gladiator |
 | quintus | The fifth voice in addition to the superius, altus, tenor and bassus in a piece of vocal polyphony. | Gladiator |
@@ -337,10 +344,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | repulsion | The force by which bodies repel one another. | The Lady with the Dog and Other Stories, Wicked |
 | blithe | Lacking or showing a lack of due concern. | Meet the Fockers, Meet the Parents, Poems by Emily Dickinson |
 | ziggy | Zigzaggy. | Home Alone |
-| manky | Inferior and worthless. | Harry Potter and the Goblet of Fire |
-| alastor | An avenging spirit or deity, variously associated with the Erinyes, Nemesis, and more. | Harry Potter and the Goblet of Fire |
-| hagride | To harass or torment with dread or nightmares. | Harry Potter and the Goblet of Fire |
-| hussar | A member of a European light cavalry unit; renowned for elegant dress. | Casino Royale |
-| heptapod | Something with seven legs. | Arrival |
-| likin | A Chinese provincial tax levied at many inland stations upon imports or articles in transit. | Twilight |
-| codger | Used affectionately to refer to an eccentric but amusing old man. | Harry Potter and the Goblet of Fire |

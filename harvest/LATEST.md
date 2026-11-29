@@ -1,9 +1,8 @@
-# Last night's harvest (2026-11-28)
+# Last night's harvest (2026-11-29)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| Focker In-Law | 1 | 2 | [focker-in-law.csv](focker-in-law.csv) |
-| Mary Poppins (film) | 1 | 67 | [mary-poppins-film.csv](mary-poppins-film.csv) |
-| Gladiator (2000 film) | 1 | 17 | [gladiator-2000-film.csv](gladiator-2000-film.csv) |
+| A Bridge Too Far (film) | 1 | 23 | [a-bridge-too-far-film.csv](a-bridge-too-far-film.csv) |
+| Elf (film) | 1 | 64 | [elf-film.csv](elf-film.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).

@@ -2789,6 +2789,12 @@
 "r":"an everyday word with a prefix or suffix",
 "n":1
 },
+"airfield":{
+"d":"rejected",
+"w":"airfield",
+"r":"everyday word",
+"n":1
+},
 "airjam":{
 "d":"rejected",
 "w":"airjam",
@@ -7325,7 +7331,7 @@
 "d":"rejected",
 "w":"aspire",
 "r":"everyday word",
-"n":4
+"n":5
 },
 "aspirin":{
 "d":"rejected",
@@ -10322,6 +10328,15 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"baritone":{
+"d":"approved",
+"w":"baritone",
+"seq":4901,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":1
+},
 "bark":{
 "d":"rejected",
 "w":"bark",
@@ -12646,6 +12661,12 @@
 "r":"everyday word",
 "n":6
 },
+"bestebreurtje":{
+"d":"rejected",
+"w":"bestebreurtje",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "bestie":{
 "d":"approved",
 "w":"bestie",
@@ -12697,7 +12718,7 @@
 "d":"rejected",
 "w":"betcha",
 "r":"an everyday word with a prefix or suffix",
-"n":3
+"n":4
 },
 "beteg":{
 "d":"exists",
@@ -17031,7 +17052,7 @@
 "d":"rejected",
 "w":"brainstorm",
 "r":"an everyday word with a prefix or suffix",
-"n":5
+"n":6
 },
 "brainwash":{
 "d":"rejected",
@@ -20882,9 +20903,10 @@
 "n":3
 },
 "carol":{
-"d":"exists",
+"d":"rejected",
 "w":"carol",
-"r":"only in books (used for cross-references)"
+"r":"everyday word",
+"n":2
 },
 "carotid":{
 "d":"approved",
@@ -21947,7 +21969,7 @@
 "day":"2026-11-12",
 "first":"2026-11-11",
 "r":"Wiktionary only",
-"n":1
+"n":2
 },
 "certify":{
 "d":"rejected",
@@ -23075,7 +23097,7 @@
 "d":"rejected",
 "w":"childlike",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "chill":{
 "d":"exists",
@@ -23245,6 +23267,12 @@
 "r":"an everyday word with a prefix or suffix",
 "n":2
 },
+"chipset":{
+"d":"rejected",
+"w":"chipset",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "chiquapin":{
 "d":"rejected",
 "w":"chiquapin",
@@ -23388,7 +23416,7 @@
 "d":"rejected",
 "w":"chock",
 "r":"an everyday object, animal or food",
-"n":5
+"n":6
 },
 "chocolately":{
 "d":"rejected",
@@ -23412,7 +23440,7 @@
 "d":"rejected",
 "w":"choir",
 "r":"everyday word",
-"n":2
+"n":3
 },
 "choirboy":{
 "d":"rejected",
@@ -23650,6 +23678,12 @@
 "w":"christoph",
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":3
+},
+"christus":{
+"d":"rejected",
+"w":"christus",
+"r":"not an English word (foreign or a name)",
+"n":1
 },
 "chromatography":{
 "d":"approved",
@@ -25171,10 +25205,13 @@
 "n":6
 },
 "cobbler":{
-"d":"rejected",
-"w":"cobblers",
-"r":"rude or upsetting meaning",
-"n":5
+"d":"approved",
+"w":"cobbler",
+"seq":4898,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":6
 },
 "cobel":{
 "d":"rejected",
@@ -27043,7 +27080,7 @@
 "day":"2026-11-12",
 "first":"2026-11-11",
 "r":"two dictionaries agree",
-"n":3
+"n":4
 },
 "constable":{
 "d":"rejected",
@@ -28557,6 +28594,12 @@
 "d":"rejected",
 "w":"coupe",
 "r":"everyday word",
+"n":1
+},
+"coupler":{
+"d":"rejected",
+"w":"coupler",
+"r":"an everyday word with a prefix or suffix",
 "n":1
 },
 "couplet":{
@@ -31141,6 +31184,15 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"cumulonimbus":{
+"d":"approved",
+"w":"cumulonimbus",
+"seq":4897,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":1
+},
 "cuniculus":{
 "d":"approved",
 "w":"cuniculus",
@@ -33211,7 +33263,7 @@
 "d":"rejected",
 "w":"declaw",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "declension":{
 "d":"approved",
@@ -34278,6 +34330,12 @@
 "day":"2026-11-14",
 "first":"2026-11-12",
 "r":"two dictionaries agree",
+"n":1
+},
+"denholm":{
+"d":"rejected",
+"w":"denholm",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "deniability":{
@@ -41917,6 +41975,12 @@
 "w":"elevenen",
 "r":"only in books (used for cross-references)"
 },
+"elf-ism":{
+"d":"rejected",
+"w":"elf-ism",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "elfajul":{
 "d":"exists",
 "w":"elfajul",
@@ -45517,6 +45581,12 @@
 "r":"an everyday object, animal or food",
 "n":4
 },
+"etch-a-sketches":{
+"d":"rejected",
+"w":"etch-a-sketches",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "etching":{
 "d":"rejected",
 "w":"etching",
@@ -47338,6 +47408,12 @@
 "r":"two dictionaries agree",
 "n":1
 },
+"faizon":{
+"d":"rejected",
+"w":"faizon",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "fajhoz":{
 "d":"exists",
 "w":"fajhoz",
@@ -48997,7 +49073,7 @@
 "d":"rejected",
 "w":"felony",
 "r":"everyday word",
-"n":1
+"n":2
 },
 "felruh":{
 "d":"exists",
@@ -50912,7 +50988,7 @@
 "d":"rejected",
 "w":"flatten",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "flatter":{
 "d":"rejected",
@@ -54112,7 +54188,7 @@
 "d":"rejected",
 "w":"frig",
 "r":"rude or upsetting meaning",
-"n":3
+"n":4
 },
 "frigate":{
 "d":"exists",
@@ -54343,7 +54419,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":3
+"n":4
 },
 "froliclavish":{
 "d":"exists",
@@ -55720,6 +55796,12 @@
 "w":"garret",
 "r":"only in books (used for cross-references)"
 },
+"garrick":{
+"d":"rejected",
+"w":"garrick",
+"r":"a name, not a word",
+"n":1
+},
 "garrison":{
 "d":"rejected",
 "w":"garrison",
@@ -56488,6 +56570,12 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"generalfeldmarschall":{
+"d":"rejected",
+"w":"generalfeldmarschall",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "generalisation":{
 "d":"rejected",
 "w":"generalisation",
@@ -57049,6 +57137,12 @@
 "d":"rejected",
 "w":"ghutra",
 "r":"not a whole word in the quote",
+"n":1
+},
+"gi-normous":{
+"d":"rejected",
+"w":"gi-normous",
+"r":"an everyday word with a prefix or suffix",
 "n":1
 },
 "giacinta":{
@@ -57728,6 +57822,12 @@
 "r":"everyday word",
 "n":5
 },
+"glider":{
+"d":"rejected",
+"w":"glider",
+"r":"everyday word",
+"n":1
+},
 "glimmer":{
 "d":"rejected",
 "w":"glimmer",
@@ -58117,7 +58217,7 @@
 "d":"rejected",
 "w":"gnome",
 "r":"everyday word",
-"n":2
+"n":3
 },
 "gnyomoz":{
 "d":"exists",
@@ -60133,6 +60233,12 @@
 "r":"an everyday word with a prefix or suffix",
 "n":3
 },
+"greenway":{
+"d":"rejected",
+"w":"greenway",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "greenzo":{
 "d":"rejected",
 "w":"greenzo",
@@ -60176,6 +60282,15 @@
 "first":"2026-11-10",
 "r":"two dictionaries agree",
 "n":2
+},
+"grenadier":{
+"d":"approved",
+"w":"grenadier",
+"seq":4896,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":1
 },
 "grendel":{
 "d":"rejected",
@@ -61224,7 +61339,7 @@
 "d":"rejected",
 "w":"gumdrop",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "gummi":{
 "d":"approved",
@@ -68426,6 +68541,12 @@
 "w":"homesick",
 "r":"only in books (used for cross-references)"
 },
+"homesteader":{
+"d":"rejected",
+"w":"homesteader",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "homeward":{
 "d":"rejected",
 "w":"homeward",
@@ -71592,6 +71713,12 @@
 "d":"rejected",
 "w":"imasuuuuuuuu",
 "r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"imbalanced":{
+"d":"rejected",
+"w":"imbalanced",
+"r":"an everyday word with a prefix or suffix",
 "n":1
 },
 "imban":{
@@ -75122,7 +75249,7 @@
 "d":"rejected",
 "w":"intercom",
 "r":"an everyday word with a prefix or suffix",
-"n":5
+"n":6
 },
 "intercommunication":{
 "d":"rejected",
@@ -77628,7 +77755,7 @@
 "d":"rejected",
 "w":"jeep",
 "r":"everyday word",
-"n":1
+"n":2
 },
 "jeepers":{
 "d":"rejected",
@@ -78803,6 +78930,12 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
+"n":1
+},
+"jovie":{
+"d":"rejected",
+"w":"jovie",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "jowl":{
@@ -92938,7 +93071,7 @@
 "d":"rejected",
 "w":"lunatic",
 "r":"everyday word",
-"n":3
+"n":4
 },
 "lunch":{
 "d":"exists",
@@ -94590,7 +94723,7 @@
 "d":"rejected",
 "w":"mailroom",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "maim":{
 "d":"approved",
@@ -96664,7 +96797,7 @@
 "d":"rejected",
 "w":"maximilian",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "maximiliano":{
 "d":"rejected",
@@ -100553,6 +100686,12 @@
 "r":"a misspelling, abbreviation or contraction",
 "n":2
 },
+"mightily":{
+"d":"rejected",
+"w":"mightily",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "mighty":{
 "d":"rejected",
 "w":"mighty",
@@ -102106,7 +102245,7 @@
 "d":"rejected",
 "w":"mistletoe",
 "r":"an everyday object, animal or food",
-"n":7
+"n":8
 },
 "misto":{
 "d":"rejected",
@@ -106402,6 +106541,15 @@
 "r":"everyday word",
 "n":1
 },
+"narwhal":{
+"d":"approved",
+"w":"narwhal",
+"seq":4895,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":1
+},
 "nasha":{
 "d":"rejected",
 "w":"nasha",
@@ -108680,6 +108828,12 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"ninny-muggins":{
+"d":"rejected",
+"w":"ninny-muggins",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "nip":{
 "seq":3138,
 "day":"2026-11-12",
@@ -109712,6 +109866,12 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":2
 },
+"noooooooooo":{
+"d":"rejected",
+"w":"noooooooooo",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "nooooooooooo":{
 "d":"rejected",
 "w":"nooooooooooo",
@@ -110676,7 +110836,7 @@
 "d":"rejected",
 "w":"nutcracker",
 "r":"an everyday object, animal or food",
-"n":2
+"n":3
 },
 "nutcrease":{
 "d":"rejected",
@@ -117121,7 +117281,7 @@
 "d":"rejected",
 "w":"parachute",
 "r":"everyday word",
-"n":5
+"n":6
 },
 "parade":{
 "d":"rejected",
@@ -117405,6 +117565,12 @@
 "d":"exists",
 "w":"parasztszek",
 "r":"only in books (used for cross-references)"
+},
+"paratroop":{
+"d":"rejected",
+"w":"paratroops",
+"r":"an everyday word with a prefix or suffix",
+"n":1
 },
 "paratrooper":{
 "d":"approved",
@@ -122257,7 +122423,7 @@
 "d":"rejected",
 "w":"plum",
 "r":"everyday word",
-"n":3
+"n":4
 },
 "plumage":{
 "d":"exists",
@@ -126003,7 +126169,7 @@
 "d":"rejected",
 "w":"psych",
 "r":"everyday word",
-"n":5
+"n":6
 },
 "psychal":{
 "d":"exists",
@@ -126388,7 +126554,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"Wiktionary only",
-"n":2
+"n":3
 },
 "pullover":{
 "d":"rejected",
@@ -132341,7 +132507,7 @@
 "d":"rejected",
 "w":"reschedule",
 "r":"an everyday word with a prefix or suffix",
-"n":4
+"n":5
 },
 "resen":{
 "d":"exists",
@@ -133050,6 +133216,12 @@
 "d":"rejected",
 "w":"reversion",
 "r":"an everyday word with a prefix or suffix",
+"n":1
+},
+"revert":{
+"d":"rejected",
+"w":"revert",
+"r":"everyday word",
 "n":1
 },
 "revery":{
@@ -140223,10 +140395,9 @@
 "n":2
 },
 "scupper":{
-"d":"rejected",
+"d":"exists",
 "w":"scupper",
-"r":"only heard in lines with swearing",
-"n":1
+"r":"already in the game (built-in)"
 },
 "scurrilous":{
 "d":"exists",
@@ -140240,7 +140411,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":3
+"n":4
 },
 "scurvy":{
 "d":"rejected",
@@ -141828,7 +141999,7 @@
 "d":"rejected",
 "w":"seuss",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":4
+"n":5
 },
 "sever":{
 "d":"rejected",
@@ -144275,7 +144446,7 @@
 "d":"rejected",
 "w":"singin",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "single":{
 "d":"rejected",
@@ -145423,7 +145594,7 @@
 "d":"rejected",
 "w":"sleigh",
 "r":"an everyday object, animal or food",
-"n":5
+"n":7
 },
 "sleked":{
 "d":"rejected",
@@ -146785,7 +146956,7 @@
 "d":"rejected",
 "w":"snow",
 "r":"everyday word",
-"n":7
+"n":8
 },
 "snow-pinions":{
 "d":"exists",
@@ -148228,7 +148399,7 @@
 "d":"rejected",
 "w":"speakerphone",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "speakin":{
 "d":"rejected",
@@ -149541,7 +149712,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":4
+"n":5
 },
 "squinter":{
 "d":"approved",
@@ -149628,6 +149799,18 @@
 "d":"exists",
 "w":"sreggelihez",
 "r":"only in books (used for cross-references)"
+},
+"ss-brigadef":{
+"d":"rejected",
+"w":"ss-brigadef",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"ss-obergruppenf":{
+"d":"rejected",
+"w":"ss-obergruppenf",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
 },
 "sseldorf":{
 "d":"rejected",
@@ -150101,6 +150284,12 @@
 "first":"2026-11-09",
 "r":"two dictionaries agree",
 "n":2
+},
+"stanis":{
+"d":"rejected",
+"w":"stanis",
+"r":"not an English word (foreign or a name)",
+"n":1
 },
 "stanislav":{
 "d":"rejected",
@@ -151431,7 +151620,7 @@
 "d":"rejected",
 "w":"storyboard",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "storybook":{
 "d":"rejected",
@@ -152593,7 +152782,7 @@
 "d":"rejected",
 "w":"sucky",
 "r":"an everyday word with a prefix or suffix",
-"n":4
+"n":5
 },
 "suddenness":{
 "d":"exists",
@@ -154290,6 +154479,12 @@
 "w":"swirly",
 "r":"an everyday word with a prefix or suffix",
 "n":3
+},
+"swirly-twirly":{
+"d":"rejected",
+"w":"swirly-twirly",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
 },
 "swish":{
 "d":"approved",
@@ -156701,7 +156896,7 @@
 "d":"rejected",
 "w":"taffy",
 "r":"an everyday object, animal or food",
-"n":1
+"n":2
 },
 "tagad":{
 "d":"exists",
@@ -157276,7 +157471,7 @@
 "d":"rejected",
 "w":"tank",
 "r":"everyday word",
-"n":4
+"n":5
 },
 "tankard":{
 "d":"approved",
@@ -160694,6 +160889,15 @@
 "d":"rejected",
 "w":"thermally",
 "r":"an everyday word with a prefix or suffix",
+"n":1
+},
+"thermo":{
+"d":"approved",
+"w":"thermo",
+"seq":4900,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"Wiktionary only",
 "n":1
 },
 "thermonuclear":{
@@ -167592,7 +167796,7 @@
 "d":"rejected",
 "w":"unafraid",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "unalmat":{
 "d":"exists",
@@ -172673,6 +172877,12 @@
 "d":"rejected",
 "w":"vandelay",
 "r":"an everyday word with a prefix or suffix",
+"n":1
+},
+"vandeleur":{
+"d":"rejected",
+"w":"vandeleur",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "vane":{
@@ -178420,7 +178630,7 @@
 "day":"2026-11-15",
 "first":"2026-11-13",
 "r":"Wiktionary only",
-"n":1
+"n":2
 },
 "whooo":{
 "d":"rejected",
@@ -182229,6 +182439,15 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"zippy":{
+"d":"approved",
+"w":"zippy",
+"seq":4899,
+"day":"2026-12-01",
+"first":"2026-11-29",
+"r":"two dictionaries agree",
+"n":1
+},
 "zirat":{
 "d":"exists",
 "w":"zirat",
@@ -182473,7 +182692,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"Wiktionary only",
-"n":2
+"n":3
 },
 "zoogetherness":{
 "d":"rejected",

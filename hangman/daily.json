@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -208,6 +208,16 @@
    "scope": "year",
    "views": 3256738,
    "year": "2014"
+  },
+  "2026-12-02": {
+   "w": "pillory",
+   "line": "There used to be a <mark>pillory</mark> in every civilized town. Now there's television in every…",
+   "src": "Primetime",
+   "kind": "film",
+   "rank": 18,
+   "scope": "week",
+   "views": 103244,
+   "year": "2026"
   }
  }
 }
