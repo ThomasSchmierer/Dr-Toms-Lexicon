@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -217,6 +217,16 @@
    "rank": 18,
    "scope": "week",
    "views": 103244,
+   "year": "2026"
+  },
+  "2026-12-03": {
+   "w": "rile",
+   "line": "…wrong with you? You did this. You <mark>riled</mark> up those animals. Now they’re all angry.",
+   "src": "Hoppers",
+   "kind": "film",
+   "rank": 38,
+   "scope": "year",
+   "views": 3073981,
    "year": "2026"
   }
  }

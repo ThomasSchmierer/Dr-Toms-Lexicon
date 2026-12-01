@@ -1,16 +1,16 @@
-# Word review (2026-11-29)
+# Word review (2026-12-01)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4523 words (3408 confirmed by both dictionaries)
+- **Approved:** 4529 words (3413 confirmed by both dictionaries)
 - **Settled by a tie-break:** 100 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18158
-- **Already in the game, or only in books:** 10243 (these still get cross-references)
-- **Words used in more than one show:** 2033
+- **Rejected:** 18204
+- **Already in the game, or only in books:** 10241 (these still get cross-references)
+- **Words used in more than one show:** 2037
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -55,7 +55,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **wriggle**: Futurama, Interview with the Vampire, Lee Cronin's The Mummy, Monty Python's Flying Circus, Red Dwarf, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, Twin Peaks
 - **scold**: Buffy the Vampire Slayer, Futurama, Game of Thrones, Mary Poppins, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The West Wing
 - **flaunt**: Euphoria, Peep Show, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Steven Universe, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
-- **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, South Park, Star Trek: The Next Generation, The Simpsons, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
+- **dabble**: Dawson's Creek, Fallout, Ghosts, Heretic, Interview with the Vampire, Parks and Recreation, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -168,22 +168,22 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4773 |
-| not in either dictionary (made up, a name or a typo) | 3333 |
-| fragment of a longer word or a contraction | 2873 |
-| everyday word | 2641 |
+| an everyday word with a prefix or suffix | 4791 |
+| not in either dictionary (made up, a name or a typo) | 3341 |
+| fragment of a longer word or a contraction | 2881 |
+| everyday word | 2646 |
 | not a whole word in the quote | 1914 |
-| not an English word (foreign or a name) | 690 |
+| not an English word (foreign or a name) | 691 |
 | an everyday object, animal or food | 500 |
-| only heard in lines with swearing | 419 |
+| only heard in lines with swearing | 421 |
 | rude or upsetting meaning | 359 |
-| rude or upsetting | 262 |
+| rude or upsetting | 264 |
 | a name, not a word | 128 |
 | a misspelling, abbreviation or contraction | 83 |
-| marked vulgar or offensive in Wiktionary | 76 |
+| marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 30 |
-| too obscure to check in either dictionary | 16 |
+| too obscure to check in either dictionary | 17 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
 | everyday word with many meanings | 1 |
@@ -194,6 +194,12 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| stogie | A cheap cigar. | National Lampoon's Christmas Vacation |
+| cotter | A peasant farmer in the Scottish Highlands. | The Polar Express |
+| newel | The post at the top or bottom of a flight of stairs; it supports the handrail. | National Lampoon's Christmas Vacation |
+| almirah | Cupboard, cabinet or chest of drawers. | Willard |
+| iterate | To say, state, or perform again. | Heretic |
+| monotheistic | Believing that there is only one god. | Heretic |
 | baritone | A male singer. | Elf |
 | thermo | That changes color on exposure to heat. | Elf |
 | zippy | Quick and energetic. | Elf |
@@ -237,7 +243,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | bearbaiting | A blood sport in which dogs are set upon a chained bear. | Top Gear |
 | pootle | To wander or ramble in a leisurely, indirect, or aimless manner, such as by walking or driving. | Top Gear |
 | sonorous | Full and loud and deep. | Top Gear |
-| squeak | A short high-pitched noise. | The Great Gatsby, The Works of Edgar Allan Poe, Top Gear |
+| squeak | Make a high-pitched, screeching noise. | National Lampoon's Christmas Vacation, The Great Gatsby, The Works of Edgar Allan Poe, Top Gear |
 | valance | A decorative framework to conceal curtain fixtures at the top of a window casing. | The Outsiders |
 | tumbledown | In disrepair; poorly maintained. | Top Gear |
 | milometer | A meter that shows mileage traversed. | Top Gear |
@@ -322,7 +328,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | sardonyx | An onyx characterized by parallel layers of sard and a different colored mineral. | Steven Universe |
 | semiotic | Of or relating to semiotics. | Blade Runner |
 | smarten | To make smarter in appearance; to refurbish or spruce up. | Steven Universe |
-| transcendental | Of or characteristic of a system of philosophy emphasizing the intuitive and spiritual above the empirical and | Blade Runner |
+| transcendental | Of or characteristic of a system of philosophy emphasizing the intuitive and spiritual above the empirical and | Blade Runner, Heretic |
 | adverb | The word class that qualifies verbs or clauses. | Steven Universe |
 | blabbermouth | Someone who gossips indiscreetly. | Planes, Trains and Automobiles |
 | peridot | A pale green variety of chrysolite; used as a gemstone. | Steven Universe |
@@ -331,16 +337,10 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | cityscape | A viewpoint toward a city or other heavily populated area. | Blade Runner |
 | mishap | An unpredictable outcome that is unfortunate. | Steven Universe |
 | puppetry | The art of making puppets and presenting puppet shows. | Focker In-Law |
-| humbug | Pretentious or silly talk or writing. | Ebenezer |
+| humbug | Pretentious or silly talk or writing. | Ebenezer, The Polar Express |
 | filbert | Small nut-bearing tree much grown in Europe. | The Happening |
 | submersion | Sinking until covered completely with water. | Meet the Fockers |
 | miniscule | Very small. | The Happening |
 | terem | Living quarters occupied by elite women of the of Moscow. | Meet the Fockers, Poems |
 | alanna | Child. | Meet the Fockers |
 | witticism | A message whose ingenuity or verbal skill or incongruity has the power to evoke laughter. | Easy Rider, The Lady with the Dog and Other Stories |
-| muskrat | Beaver-like aquatic rodent of North America with dark glossy brown fur. | Meet the Fockers |
-| gink | A guy, a fellow, especially a foolish, unworldly, or socially inept man; a goof. | Easy Rider |
-| heliothis | A genus of Noctuidae. | The Happening |
-| repulsion | The force by which bodies repel one another. | The Lady with the Dog and Other Stories, Wicked |
-| blithe | Lacking or showing a lack of due concern. | Meet the Fockers, Meet the Parents, Poems by Emily Dickinson |
-| ziggy | Zigzaggy. | Home Alone |
