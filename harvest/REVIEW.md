@@ -1,16 +1,16 @@
-# Word review (2026-12-01)
+# Word review (2026-12-02)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4529 words (3413 confirmed by both dictionaries)
-- **Settled by a tie-break:** 100 (listed below if you want to spot-check them)
+- **Approved:** 4543 words (3421 confirmed by both dictionaries)
+- **Settled by a tie-break:** 101 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18204
-- **Already in the game, or only in books:** 10241 (these still get cross-references)
-- **Words used in more than one show:** 2037
+- **Rejected:** 18295
+- **Already in the game, or only in books:** 10236 (these still get cross-references)
+- **Words used in more than one show:** 2041
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -30,11 +30,11 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **sneer**: Game of Thrones, Hereditary, House of the Dragon, Inspector Morse, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Masters of the Universe, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **wallow**: Ghosts, Heroes, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
-- **blimey**: Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
@@ -67,6 +67,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | angelus | The sound of a bell rung in Roman Catholic churches to announce the time when the Angelus should be  | only WordNet has it, so it uses WordNet's meaning |
 | backsie | The back. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | brolly | Colloquial terms for an umbrella. | only WordNet has it, so it uses WordNet's meaning |
+| bunsen | German chemist who with Kirchhoff pioneered spectrum analysis but is remembered mainly for his inven | only WordNet has it, so it uses WordNet's meaning |
 | burbling | Uttered with unrestrained enthusiasm. | Wiktionary's wording only repeats the word, so it uses WordNet's meaning |
 | calamine | A white mineral; a common ore of zinc. | Wiktionary's wording only repeats the word, so it uses WordNet's meaning |
 | canner | Someone or something which cans. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
@@ -168,18 +169,18 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4791 |
-| not in either dictionary (made up, a name or a typo) | 3341 |
-| fragment of a longer word or a contraction | 2881 |
-| everyday word | 2646 |
-| not a whole word in the quote | 1914 |
-| not an English word (foreign or a name) | 691 |
-| an everyday object, animal or food | 500 |
-| only heard in lines with swearing | 421 |
+| an everyday word with a prefix or suffix | 4812 |
+| not in either dictionary (made up, a name or a typo) | 3374 |
+| fragment of a longer word or a contraction | 2898 |
+| everyday word | 2656 |
+| not a whole word in the quote | 1913 |
+| not an English word (foreign or a name) | 697 |
+| an everyday object, animal or food | 502 |
+| only heard in lines with swearing | 422 |
 | rude or upsetting meaning | 359 |
-| rude or upsetting | 264 |
+| rude or upsetting | 265 |
 | a name, not a word | 128 |
-| a misspelling, abbreviation or contraction | 83 |
+| a misspelling, abbreviation or contraction | 84 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 30 |
@@ -194,6 +195,20 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| edelweiss | Alpine perennial plant native to Europe having leaves covered with whitish down and small flower heads held in | The Sound of Music |
+| canny | Showing self-interest and shrewdness in dealing with others. | The Sound of Music |
+| slatch | The period of a transitory breeze; a wind shift. | Voltron: Defender of the Universe |
+| gilda | A Spanish snack consisting of olives and chili pepper served on a small stick (like a toothpick), often with a | Alfie |
+| brumby | A wild or feral horse. | Get Carter |
+| millicent | One thousandth of a cent (used in securities trading). | Alfie |
+| undigested | Not digested. | The Muppet Christmas Carol |
+| bunsen | German chemist who with Kirchhoff pioneered spectrum analysis but is remembered mainly for his invention of th | The Muppet Christmas Carol |
+| mystification | Something designed to mystify or bewilder. | Hannah and Her Sisters |
+| orchardman | A man who owns or tends an orchard. | The Cider House Rules |
+| speechify | Make speeches; hold forth, or harangue with a certain degree of formality. | Spotlight |
+| byway | A side road little traveled (as in the countryside). | The Sound of Music |
+| docket | (law) the calendar of a court; the list of cases to be tried or a summary of the court's activities. | Spotlight |
+| flamen | A priest who served a particular deity in ancient Rome. | Zulu |
 | stogie | A cheap cigar. | National Lampoon's Christmas Vacation |
 | cotter | A peasant farmer in the Scottish Highlands. | The Polar Express |
 | newel | The post at the top or bottom of a flight of stairs; it supports the handrail. | National Lampoon's Christmas Vacation |
@@ -330,17 +345,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | smarten | To make smarter in appearance; to refurbish or spruce up. | Steven Universe |
 | transcendental | Of or characteristic of a system of philosophy emphasizing the intuitive and spiritual above the empirical and | Blade Runner, Heretic |
 | adverb | The word class that qualifies verbs or clauses. | Steven Universe |
-| blabbermouth | Someone who gossips indiscreetly. | Planes, Trains and Automobiles |
-| peridot | A pale green variety of chrysolite; used as a gemstone. | Steven Universe |
-| janked | Not in proper order; messed up, janky. | Steven Universe |
-| aloof | Remote in manner. | Monty Python's Flying Circus, Poems of Gerard Manley Hopkins, Steven Universe |
-| cityscape | A viewpoint toward a city or other heavily populated area. | Blade Runner |
-| mishap | An unpredictable outcome that is unfortunate. | Steven Universe |
-| puppetry | The art of making puppets and presenting puppet shows. | Focker In-Law |
-| humbug | Pretentious or silly talk or writing. | Ebenezer, The Polar Express |
-| filbert | Small nut-bearing tree much grown in Europe. | The Happening |
-| submersion | Sinking until covered completely with water. | Meet the Fockers |
-| miniscule | Very small. | The Happening |
-| terem | Living quarters occupied by elite women of the of Moscow. | Meet the Fockers, Poems |
-| alanna | Child. | Meet the Fockers |
-| witticism | A message whose ingenuity or verbal skill or incongruity has the power to evoke laughter. | Easy Rider, The Lady with the Dog and Other Stories |

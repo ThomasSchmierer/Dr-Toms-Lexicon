@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -228,6 +228,26 @@
    "scope": "year",
    "views": 3073981,
    "year": "2026"
+  },
+  "2026-12-04": {
+   "w": "lasciviously",
+   "line": "…model, caliber or gauge, color of metal... (<mark>lasciviously</mark>, turning her to face him) Length of…",
+   "src": "The Rookie",
+   "kind": "tv",
+   "rank": 40,
+   "scope": "year",
+   "views": 2924524,
+   "year": "2018"
+  },
+  "2026-12-05": {
+   "w": "gajillion",
+   "line": "A thousand percent. A <mark>gajillion</mark> percent.",
+   "src": "KPop Demon Hunters",
+   "kind": "film",
+   "rank": 41,
+   "scope": "year",
+   "views": 2922497,
+   "year": "2025"
   }
  }
 }
