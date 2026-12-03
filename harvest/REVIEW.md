@@ -1,16 +1,16 @@
-# Word review (2026-12-02)
+# Word review (2026-12-03)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4543 words (3421 confirmed by both dictionaries)
+- **Approved:** 4570 words (3443 confirmed by both dictionaries)
 - **Settled by a tie-break:** 101 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18295
-- **Already in the game, or only in books:** 10236 (these still get cross-references)
-- **Words used in more than one show:** 2041
+- **Rejected:** 18388
+- **Already in the game, or only in books:** 10218 (these still get cross-references)
+- **Words used in more than one show:** 2056
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -47,15 +47,15 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **whimper**: Blade Runner, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
 - **presumptuous**: Bridgerton, Cape Fear, Columbo, Game of Thrones, Poems by Emily Dickinson, Stranger Things, The Great Gatsby, The Importance of Being Earnest, The Rocky Horror Picture Show, The Simpsons
 - **unfathomable**: 28 Years Later, A Doll's House, Annihilation, Doctor Strange in the Multiverse of Madness, Poems of Gerard Manley Hopkins, South Park, The Crown, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe
+- **cobweb**: A Bit of Fry and Laurie, Batman Begins, Black Books, Grey's Anatomy, Poems by Emily Dickinson, Spider-Man, The Day Today, The Lady with the Dog and Other Stories, The Sopranos
 - **snicker**: Game of Thrones, M*A*S*H, Mr. Bean, Studio 60 on the Sunset Strip, The Big Bang Theory, The Golden Girls, The Simpsons, The West Wing, Wings
+- **obsess**: Batman Begins, Frasier, Gilmore Girls, Grey's Anatomy, Heroes, Peep Show, The Amazing Digital Circus, The Mentalist, The White Lotus
 - **babble**: Cheers, Gilmore Girls, Harry Potter and the Goblet of Fire, Malcolm in the Middle, Poems of Gerard Manley Hopkins, Red Dwarf, Star Trek: The Next Generation, The Big Bang Theory, The Great Gatsby
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **nibble**: A Bit of Fry and Laurie, A Doll's House, Blackadder, Cheers, Futurama, The Great Gatsby, The Vicar of Dibley, The Works of Edgar Allan Poe, Zootopia 2
 - **squander**: American Horror Story, Breaking Bad, Community, Interview with the Vampire, Only Fools and Horses, Poems of Gerard Manley Hopkins, The Simpsons, The Works of Edgar Allan Poe, VisionQuest
 - **wriggle**: Futurama, Interview with the Vampire, Lee Cronin's The Mummy, Monty Python's Flying Circus, Red Dwarf, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, Twin Peaks
 - **scold**: Buffy the Vampire Slayer, Futurama, Game of Thrones, Mary Poppins, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The West Wing
-- **flaunt**: Euphoria, Peep Show, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Steven Universe, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
-- **dabble**: Dawson's Creek, Fallout, Ghosts, Heretic, Interview with the Vampire, Parks and Recreation, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -169,16 +169,16 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4812 |
-| not in either dictionary (made up, a name or a typo) | 3374 |
-| fragment of a longer word or a contraction | 2898 |
-| everyday word | 2656 |
-| not a whole word in the quote | 1913 |
-| not an English word (foreign or a name) | 697 |
-| an everyday object, animal or food | 502 |
+| an everyday word with a prefix or suffix | 4849 |
+| not in either dictionary (made up, a name or a typo) | 3388 |
+| fragment of a longer word or a contraction | 2916 |
+| everyday word | 2675 |
+| not a whole word in the quote | 1910 |
+| not an English word (foreign or a name) | 699 |
+| an everyday object, animal or food | 503 |
 | only heard in lines with swearing | 422 |
-| rude or upsetting meaning | 359 |
-| rude or upsetting | 265 |
+| rude or upsetting meaning | 362 |
+| rude or upsetting | 267 |
 | a name, not a word | 128 |
 | a misspelling, abbreviation or contraction | 84 |
 | marked vulgar or offensive in Wiktionary | 77 |
@@ -195,6 +195,33 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| onscreen | As seen on a screen (as of television, film, or computer) rather than in real life. | Batman Begins, South Park |
+| sensuous | Taking delight in beauty. | Batman Begins, The Great Gatsby |
+| smolder | Burn slowly and without a flame. | Batman Begins |
+| nearsighted | Unable to see distant objects clearly. | Batman Begins |
+| accessorize | To furnish with accessories. | Batman Begins |
+| dolor | (poetry) painful grief. | Batman Begins |
+| galvanize | To stimulate to action. | Batman Begins |
+| simpatico | Having a compatible temperament or pleasing qualities. | Batman Begins |
+| cadaverous | Of or relating to a cadaver or corpse. | Batman Begins, The Works of Edgar Allan Poe |
+| foppish | Affecting extreme elegance in dress and manner. | Batman Begins |
+| amiably | In an affable manner. | Batman Begins |
+| nefarious | Extremely wicked. | Batman Begins |
+| enunciation | The articulation of speech regarded from the point of view of its intelligibility to the audience. | Batman Begins, The Works of Edgar Allan Poe |
+| preen | Clean with one's bill. | Batman Begins |
+| frenetic | Excessively agitated; distraught with fear or other violent emotion. | Batman Begins |
+| flivver | An automobile or cart, particularly one which is old and inexpensive. | Batman Begins |
+| biplane | Old fashioned airplane; has two wings one above the other. | Secondhand Lions |
+| lithe | Moving and bending with ease. | Batman Begins, The Works of Edgar Allan Poe |
+| reductive | Characterized by or causing diminution or curtailment. | Batman Begins |
+| unkempt | Not neatly combed. | Miss Congeniality |
+| praxis | Translating an idea into action. | Children of Men |
+| gobbledygook | Incomprehensible or pompous jargon of specialists. | Batman Begins |
+| klutzy | Awkward, clumsy or socially inept. | Batman Begins |
+| bludgeon | Overcome or coerce as if by using a heavy club. | Batman Begins |
+| hagiography | A biography that idealizes or idolizes the person (especially a person who is a saint). | Batman Begins |
+| fetishistic | Of or pertaining to fetishism or fetishists. | Batman Begins |
+| profess | Practice as a profession, teach, or claim to be knowledgeable about. | Batman Begins, The Works of Edgar Allan Poe |
 | edelweiss | Alpine perennial plant native to Europe having leaves covered with whitish down and small flower heads held in | The Sound of Music |
 | canny | Showing self-interest and shrewdness in dealing with others. | The Sound of Music |
 | slatch | The period of a transitory breeze; a wind shift. | Voltron: Defender of the Universe |
@@ -288,7 +315,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | harumph | An expression of disdain, disbelief, protest, or dismissal; a huff, grunt, or snort. | Top Gear |
 | bawl-baby | A crybaby. | The Outsiders |
 | pedantry | An ostentatious and inappropriate display of learning. | Top Gear |
-| afterburner | A device injects fuel into a hot exhaust for extra thrust. | Top Gear |
+| afterburner | A device injects fuel into a hot exhaust for extra thrust. | Batman Begins, Top Gear |
 | flyby | A flight past a celestial object in order to make observations. | Top Gear |
 | strafe | Attack with machine guns or cannon fire from a low-flying plane. | Top Gear |
 | conker | The inedible nutlike seed of the horse chestnut. | Top Gear |
@@ -318,30 +345,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | duper | A person who dupes another. | Steven Universe, Veep |
 | dirigible | A steerable self-propelled aircraft. | Blade Runner |
 | oomph | Attractiveness to the opposite sex. | Steven Universe, Top Gear |
-| loudmouthed | Tending to loud, indiscreet, especially bragging, speech. | Steven Universe |
-| dehumanize | Deprive of human qualities. | Blade Runner |
-| bazillion | An unspecified large number (of). | Steven Universe |
-| optometrist | A person skilled in testing for defects of vision in order to prescribe corrective glasses. | Steven Universe |
-| menagerie | A collection of live animals for study or display. | Poems by Emily Dickinson, Steven Universe, The Great Gatsby |
-| cloddy | Characterized by the presence of clods. | Steven Universe |
-| matriarch | A female head of a family or tribe. | Steven Universe |
-| dinky | Small and insignificant. | Airport |
-| malachite | A green or blue mineral used as an ore of copper and for making ornamental objects. | Steven Universe |
-| incept | To take in or ingest. | Blade Runner |
-| begrudgingly | In a begrudging manner; in a manner that is envious or reluctant. | Steven Universe |
-| geode | (mineralogy) a hollow rock or nodule with the cavity usually lined with crystals. | Steven Universe |
-| pufferfish | Delicacy that is highly dangerous because of a potent nerve poison in ovaries and liver. | Steven Universe |
-| criminy | Expressing surprise or impatience. | Steven Universe |
-| glibly | With superficial plausibility. | Blade Runner |
-| gunk | Any thick, viscous matter. | Steven Universe |
-| dirtwad | A term of abuse. | Steven Universe |
-| underwhelm | To fail to impress; to perform disappointingly. | Steven Universe |
-| sugilite | A mineral with hexagonal crystals, often pink or purple but can have different colors, KNa2(Fe2+,Mn2+,Al)2Li3S | Steven Universe |
-| overzealous | Marked by excessive enthusiasm for and intense devotion to a cause or idea. | Steven Universe |
-| decrepitude | A state of deterioration due to old age or long use. | Blade Runner |
-| opalescent | Having a play of lustrous rainbow colors. | Steven Universe |
-| sardonyx | An onyx characterized by parallel layers of sard and a different colored mineral. | Steven Universe |
-| semiotic | Of or relating to semiotics. | Blade Runner |
-| smarten | To make smarter in appearance; to refurbish or spruce up. | Steven Universe |
-| transcendental | Of or characteristic of a system of philosophy emphasizing the intuitive and spiritual above the empirical and | Blade Runner, Heretic |
-| adverb | The word class that qualifies verbs or clauses. | Steven Universe |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -248,6 +248,16 @@
    "scope": "year",
    "views": 2922497,
    "year": "2025"
+  },
+  "2026-12-06": {
+   "w": "mutineer",
+   "line": "I count ten dead <mark>mutineers</mark>. Locke said there were eleven of them.",
+   "src": "Game of Thrones",
+   "kind": "tv",
+   "rank": 42,
+   "scope": "year",
+   "views": 2916645,
+   "year": "2011"
   }
  }
 }

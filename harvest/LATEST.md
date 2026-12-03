@@ -1,25 +1,14 @@
-# Last night's harvest (2026-12-02)
+# Last night's harvest (2026-12-03)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| The Odyssey (2026 film) | 1 | 23 | [the-odyssey-2026-film.csv](the-odyssey-2026-film.csv) |
-| Obsession (2025 film) | 1 | 21 | [obsession-2025-film.csv](obsession-2025-film.csv) |
-| XXX (2002 film) | 1 | 16 | [xxx-2002-film.csv](xxx-2002-film.csv) |
-| Street Fighter (2026 film) | 1 | 1 | [street-fighter-2026-film.csv](street-fighter-2026-film.csv) |
-| MobLand | 1 | 0 | [mobland.csv](mobland.csv) |
-| Godzilla Minus Zero | 1 | 15 | [godzilla-minus-zero.csv](godzilla-minus-zero.csv) |
-| Wildwood (film) | 1 | 8 | [wildwood-film.csv](wildwood-film.csv) |
-| The Gilded Age (TV series) | 1 | 24 | [the-gilded-age-tv-series.csv](the-gilded-age-tv-series.csv) |
-| The Sound of Music (film) | 1 | 38 | [the-sound-of-music-film.csv](the-sound-of-music-film.csv) |
-| Zulu (film) | 1 | 32 | [zulu-film.csv](zulu-film.csv) |
-| Alfie (1966 film) | 1 | 15 | [alfie-1966-film.csv](alfie-1966-film.csv) |
-| The Cider House Rules (film) | 1 | 22 | [the-cider-house-rules-film.csv](the-cider-house-rules-film.csv) |
-| The Italian Job (1969 film) | 1 | 6 | [the-italian-job-1969-film.csv](the-italian-job-1969-film.csv) |
-| The Muppet Christmas Carol | 1 | 16 | [the-muppet-christmas-carol.csv](the-muppet-christmas-carol.csv) |
-| Get Carter | 1 | 9 | [get-carter.csv](get-carter.csv) |
-| Voltron: Defender of the Universe | 1 | 14 | [voltron-defender-of-the-universe.csv](voltron-defender-of-the-universe.csv) |
-| Hannah and Her Sisters | 1 | 13 | [hannah-and-her-sisters.csv](hannah-and-her-sisters.csv) |
-| Dirty Rotten Scoundrels (film) | 1 | 5 | [dirty-rotten-scoundrels-film.csv](dirty-rotten-scoundrels-film.csv) |
-| Spotlight (film) | 1 | 13 | [spotlight-film.csv](spotlight-film.csv) |
+| Ebenezer (2026 film) | 1 | 3 | [ebenezer-2026-film.csv](ebenezer-2026-film.csv) |
+| Hexed (2026 film) | 1 | 5 | [hexed-2026-film.csv](hexed-2026-film.csv) |
+| I Play Rocky | 1 | 5 | [i-play-rocky.csv](i-play-rocky.csv) |
+| Batman Begins | 1 | 213 | [batman-begins.csv](batman-begins.csv) |
+| Secondhand Lions | 1 | 14 | [secondhand-lions.csv](secondhand-lions.csv) |
+| Dressed to Kill (1980 film) | 1 | 4 | [dressed-to-kill-1980-film.csv](dressed-to-kill-1980-film.csv) |
+| Children of Men | 1 | 28 | [children-of-men.csv](children-of-men.csv) |
+| Miss Congeniality | 1 | 5 | [miss-congeniality.csv](miss-congeniality.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).
