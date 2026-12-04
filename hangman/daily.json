@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -258,6 +258,16 @@
    "scope": "year",
    "views": 2916645,
    "year": "2011"
+  },
+  "2026-12-07": {
+   "w": "symbiotic",
+   "line": "…you to appreciate the nuances of the <mark>symbiotic</mark> ecosystem that allows our business to flourish,…",
+   "src": "The Gentlemen",
+   "kind": "tv",
+   "rank": 45,
+   "scope": "year",
+   "views": 2764299,
+   "year": ""
   }
  }
 }
