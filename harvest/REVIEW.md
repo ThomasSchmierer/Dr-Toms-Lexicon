@@ -1,16 +1,16 @@
-# Word review (2026-12-04)
+# Word review (2026-12-05)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4570 words (3443 confirmed by both dictionaries)
-- **Settled by a tie-break:** 101 (listed below if you want to spot-check them)
+- **Approved:** 4587 words (3454 confirmed by both dictionaries)
+- **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18388
-- **Already in the game, or only in books:** 10218 (these still get cross-references)
-- **Words used in more than one show:** 2056
+- **Rejected:** 18434
+- **Already in the game, or only in books:** 10212 (these still get cross-references)
+- **Words used in more than one show:** 2065
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -87,6 +87,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | dutchie | A cannabis blunt rolled inside a Dutch Masters cigar. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | eskimo | A member of a people inhabiting the Arctic (northern Canada or Greenland or Alaska or eastern Siberi | only WordNet has it, so it uses WordNet's meaning |
 | euclidean | Relating to geometry as developed by Euclid. | only WordNet has it, so it uses WordNet's meaning |
+| exsanguination | Bloodletting. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | filicide | The killing of one's own child. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | flack | A publicist, a publicity agent. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | flyby | A flight past a celestial object in order to make observations. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
@@ -169,21 +170,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4849 |
-| not in either dictionary (made up, a name or a typo) | 3388 |
-| fragment of a longer word or a contraction | 2916 |
-| everyday word | 2675 |
+| an everyday word with a prefix or suffix | 4855 |
+| not in either dictionary (made up, a name or a typo) | 3393 |
+| fragment of a longer word or a contraction | 2934 |
+| everyday word | 2684 |
 | not a whole word in the quote | 1910 |
 | not an English word (foreign or a name) | 699 |
-| an everyday object, animal or food | 503 |
-| only heard in lines with swearing | 422 |
-| rude or upsetting meaning | 362 |
-| rude or upsetting | 267 |
+| an everyday object, animal or food | 504 |
+| only heard in lines with swearing | 424 |
+| rude or upsetting meaning | 364 |
+| rude or upsetting | 268 |
 | a name, not a word | 128 |
 | a misspelling, abbreviation or contraction | 84 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
-| a name (only capitalised in the dictionary) | 30 |
+| a name (only capitalised in the dictionary) | 32 |
 | too obscure to check in either dictionary | 17 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
@@ -195,6 +196,23 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |
+| reticular | Resembling or forming a network. | Dexter |
+| skelter | A gravity-based device used to store and rotate round food and drink in a first-in-first-out manner. | Dexter |
+| woodchipper | A machine for reducing wood to woodchips. | Dexter |
+| strangulation | The act of suffocating (someone) by constricting the windpipe. | Dexter |
+| catechism | A series of question put to an individual (such as a political candidate) to elicit their views. | Dexter, The Works of Edgar Allan Poe |
+| exsanguination | Bloodletting. | Dexter |
+| occipital | Of or relating to the occiput. | Dexter |
+| pendejo | A stupid person. | Dexter |
+| tableau | A group of people attractively arranged (as if in a painting). | Dexter, The Importance of Being Earnest |
+| excision | The omission that is made when an editorial change shortens a written passage. | Dexter |
+| cathartic | Emotionally purging. | Dexter |
+| centigrade | Of or relating to a temperature scale on which the freezing point of water is 0 degrees and the boiling point  | Dexter |
+| stupendously | To a stupendous degree. | Dexter |
+| botch | Make a mess of, destroy or ruin. | Dexter |
+| stipple | Engrave by means of dots and flicks. | Dexter, Poems of Gerard Manley Hopkins |
+| vaunt | Extravagant self-praise. | Dexter, Poems of Gerard Manley Hopkins |
 | onscreen | As seen on a screen (as of television, film, or computer) rather than in real life. | Batman Begins, South Park |
 | sensuous | Taking delight in beauty. | Batman Begins, The Great Gatsby |
 | smolder | Burn slowly and without a flame. | Batman Begins |
@@ -328,20 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | envisage | Form a mental image of something that is not present or that is not the case. | Top Gear |
 | caddish | Offensively discourteous. | Top Gear |
 | dodecahedral | Having twelve plane surfaces. | Top Gear |
-| gurn | To make a grotesque or funny face; to grimace. | Top Gear |
-| genny | A generator. | Top Gear |
-| nobble | Make off with belongings of others. | Top Gear |
-| ichthyomorphic | Shaped like a fish. | Top Gear |
-| monocoque | A structure design in which the frame and body are built as a single integrated structure. | Top Gear |
-| lubber | An awkward stupid person. | Top Gear |
-| tittle-tattle | Light informal conversation for social occasions. | The Lady with the Dog and Other Stories, Top Gear |
-| gigawatt | One thousand million (109) watts, an amount of power large enough to power such things as a midsize town or se | Top Gear |
-| kazoo | A toy wind instrument that has a membrane that makes a sound when you hum into the mouthpiece. | South Park, Steven Universe |
-| carabiner | An oblong metal ring with a spring clip; used in mountaineering to attach a rope to a piton or to connect two  | Steven Universe |
-| vestige | An indication that something has been present. | Steven Universe, The Great Gatsby, The Works of Edgar Allan Poe |
-| palanquin | A closed litter carried on the shoulders of four bearers. | Steven Universe |
-| progeny | The immediate descendants of a person. | Blade Runner, Gladiator, House of the Dragon |
-| diamagnetic | Relating to or exhibiting diamagnetism; slightly repelled by a magnet. | Steven Universe |
-| duper | A person who dupes another. | Steven Universe, Veep |
-| dirigible | A steerable self-propelled aircraft. | Blade Runner |
-| oomph | Attractiveness to the opposite sex. | Steven Universe, Top Gear |
