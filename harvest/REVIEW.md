@@ -1,23 +1,23 @@
-# Word review (2026-12-05)
+# Word review (2026-12-06)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4587 words (3454 confirmed by both dictionaries)
+- **Approved:** 4600 words (3465 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18434
-- **Already in the game, or only in books:** 10212 (these still get cross-references)
-- **Words used in more than one show:** 2065
+- **Rejected:** 18520
+- **Already in the game, or only in books:** 10200 (these still get cross-references)
+- **Words used in more than one show:** 2075
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
 ## Heard in the most places
 
 - **quiver**: Breaking Bad, Buffy the Vampire Slayer, Community, Evil Dead Burn, Futurama, Game of Thrones, Interview with the Vampire, Jeeves and Wooster, Last of the Summer Wine, Mrs Dalloway, Only Fools and Horses, Poems by Emily Dickinson, Red Dwarf, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The West Wing, The Works of Edgar Allan Poe
-- **trifle**: A Doll's House, Casino Royale, Easy Rider, Game of Thrones, Glass Onion: A Knives Out Mystery, Heroes, House of the Dragon, Keeping Up Appearances, Only Fools and Horses, Poems by Emily Dickinson, Red Dwarf, The Dark Knight Rises, The Lady with the Dog and Other Stories, The Princess Bride, The Works of Edgar Allan Poe
+- **trifle**: A Doll's House, Casino Royale, Easy Rider, Game of Thrones, Glass Onion: A Knives Out Mystery, Heroes, House of the Dragon, Keeping Up Appearances, Only Fools and Horses, Poems by Emily Dickinson, Pride and Prejudice, Red Dwarf, The Dark Knight Rises, The Lady with the Dog and Other Stories, The Princess Bride, The Works of Edgar Allan Poe
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
@@ -170,21 +170,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4855 |
-| not in either dictionary (made up, a name or a typo) | 3393 |
-| fragment of a longer word or a contraction | 2934 |
-| everyday word | 2684 |
-| not a whole word in the quote | 1910 |
-| not an English word (foreign or a name) | 699 |
-| an everyday object, animal or food | 504 |
-| only heard in lines with swearing | 424 |
-| rude or upsetting meaning | 364 |
-| rude or upsetting | 268 |
+| an everyday word with a prefix or suffix | 4873 |
+| not in either dictionary (made up, a name or a typo) | 3411 |
+| fragment of a longer word or a contraction | 2954 |
+| everyday word | 2697 |
+| not a whole word in the quote | 1912 |
+| not an English word (foreign or a name) | 702 |
+| an everyday object, animal or food | 505 |
+| only heard in lines with swearing | 428 |
+| rude or upsetting meaning | 366 |
+| rude or upsetting | 271 |
 | a name, not a word | 128 |
-| a misspelling, abbreviation or contraction | 84 |
+| a misspelling, abbreviation or contraction | 85 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
-| a name (only capitalised in the dictionary) | 32 |
+| a name (only capitalised in the dictionary) | 33 |
 | too obscure to check in either dictionary | 17 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
@@ -196,6 +196,19 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| industriously | In an industrious manner. | Pride and Prejudice |
+| unmitigated | Not diminished or moderated in intensity or severity; sometimes used as an intensifier. | Poems of Gerard Manley Hopkins, Pride and Prejudice, The Vicar of Dibley |
+| rajah | A prince or king in India. | The Great Gatsby, The Man Who Would Be King |
+| benight | Overtake with darkness or night. | The Man Who Would Be King |
+| slo-mo | To move in, or as if in, slow motion. | P-Valley |
+| unsociable | Not inclined to society or companionship. | Pride and Prejudice |
+| elopement | The act of running away with a lover (usually to get married). | Pride and Prejudice, The Lady with the Dog and Other Stories |
+| sequined | Covered with beads or jewels or sequins. | Die Hard |
+| taciturn | Habitually reserved and uncommunicative. | Pride and Prejudice |
+| amiable | Disposed to please. | Pride and Prejudice |
+| skimp | Work hastily or carelessly; deal with inadequately and superficially. | It's a Wonderful Life |
+| gesundheit | Said to someone who has just sneezed. | It's a Wonderful Life, QI |
+| enquire | Inquire about. | Pride and Prejudice |
 | petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |
 | reticular | Resembling or forming a network. | Dexter |
 | skelter | A gravity-based device used to store and rotate round food and drink in a first-in-first-out manner. | Dexter |
@@ -333,16 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | harumph | An expression of disdain, disbelief, protest, or dismissal; a huff, grunt, or snort. | Top Gear |
 | bawl-baby | A crybaby. | The Outsiders |
 | pedantry | An ostentatious and inappropriate display of learning. | Top Gear |
-| afterburner | A device injects fuel into a hot exhaust for extra thrust. | Batman Begins, Top Gear |
-| flyby | A flight past a celestial object in order to make observations. | Top Gear |
-| strafe | Attack with machine guns or cannon fire from a low-flying plane. | Top Gear |
-| conker | The inedible nutlike seed of the horse chestnut. | Top Gear |
-| actuation | The act of propelling. | Top Gear |
-| spiff | Attractiveness in appearance or dress or manner. | Top Gear |
-| semi-monocoque | A modification of the monocoque design to include reinforcing members such as stringers or frames to increase  | Top Gear |
-| prolapse | The slipping or falling out of place of an organ (as the uterus). | Top Gear |
-| turgidly | In a turgid manner. | Top Gear |
-| wahey | Expressing exhilaration or delight. | The Thick of It, Top Gear |
-| envisage | Form a mental image of something that is not present or that is not the case. | Top Gear |
-| caddish | Offensively discourteous. | Top Gear |
-| dodecahedral | Having twelve plane surfaces. | Top Gear |
