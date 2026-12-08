@@ -1,12 +1,17 @@
-# Last night's harvest (2026-12-06)
+# Last night's harvest (2026-12-08)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| The Man Who Would Be King (film) | 1 | 53 | [the-man-who-would-be-king-film.csv](the-man-who-would-be-king-film.csv) |
-| P-Valley | 3 | 42 | [p-valley.csv](p-valley.csv) |
-| The Holiday | 1 | 10 | [the-holiday.csv](the-holiday.csv) |
-| Die Hard (film) | 1 | 15 | [die-hard-film.csv](die-hard-film.csv) |
-| It's a Wonderful Life | 1 | 36 | [it-s-a-wonderful-life.csv](it-s-a-wonderful-life.csv) |
-| Pride and Prejudice (2005 film) | 1 | 61 | [pride-and-prejudice-2005-film.csv](pride-and-prejudice-2005-film.csv) |
+| You Can See Everything | 1 | 15 | [you-can-see-everything.csv](you-can-see-everything.csv) |
+| Whalefall (film) | 1 | 1 | [whalefall-film.csv](whalefall-film.csv) |
+| Home Alone | 1 | 26 | [home-alone.csv](home-alone.csv) |
+| Strike (TV series) | 1 | 3 | [strike-tv-series.csv](strike-tv-series.csv) |
+| How the Grinch Stole Christmas (2000 film) | 1 | 101 | [how-the-grinch-stole-christmas-2000-film.csv](how-the-grinch-stole-christmas-2000-film.csv) |
+| Crazy, Stupid, Love. | 1 | 12 | [crazy-stupid-love.csv](crazy-stupid-love.csv) |
+| Jingle All the Way (1996 film) | 1 | 3 | [jingle-all-the-way-1996-film.csv](jingle-all-the-way-1996-film.csv) |
+| The Grinch (film) | 1 | 13 | [the-grinch-film.csv](the-grinch-film.csv) |
+| Abbott Elementary | 6 | 57 | [abbott-elementary.csv](abbott-elementary.csv) |
+| Chicago Med | 5 | 279 | [chicago-med.csv](chicago-med.csv) |
+| Barbie (film) | 1 | 20 | [barbie-film.csv](barbie-film.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).

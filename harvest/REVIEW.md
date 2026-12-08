@@ -1,16 +1,16 @@
-# Word review (2026-12-06)
+# Word review (2026-12-08)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4600 words (3465 confirmed by both dictionaries)
-- **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
+- **Approved:** 4668 words (3510 confirmed by both dictionaries)
+- **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18520
-- **Already in the game, or only in books:** 10200 (these still get cross-references)
-- **Words used in more than one show:** 2075
+- **Rejected:** 18699
+- **Already in the game, or only in books:** 10193 (these still get cross-references)
+- **Words used in more than one show:** 2107
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,26 +21,28 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
+- **sneer**: Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
+- **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
-- **sneer**: Game of Thrones, Hereditary, House of the Dragon, Inspector Morse, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Masters of the Universe, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
-- **wallow**: Ghosts, Heroes, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
+- **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
 - **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
 - **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Golden Girls, The Thick of It, Veep
+- **distasteful**: Boston Legal, Chicago Med, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
 - **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
@@ -54,8 +56,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **nibble**: A Bit of Fry and Laurie, A Doll's House, Blackadder, Cheers, Futurama, The Great Gatsby, The Vicar of Dibley, The Works of Edgar Allan Poe, Zootopia 2
 - **squander**: American Horror Story, Breaking Bad, Community, Interview with the Vampire, Only Fools and Horses, Poems of Gerard Manley Hopkins, The Simpsons, The Works of Edgar Allan Poe, VisionQuest
-- **wriggle**: Futurama, Interview with the Vampire, Lee Cronin's The Mummy, Monty Python's Flying Circus, Red Dwarf, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, Twin Peaks
-- **scold**: Buffy the Vampire Slayer, Futurama, Game of Thrones, Mary Poppins, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The West Wing
 
 ## Settled by a tie-break
 
@@ -91,6 +91,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | filicide | The killing of one's own child. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | flack | A publicist, a publicity agent. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | flyby | A flight past a celestial object in order to make observations. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
+| folie | (psychiatry) a psychological disorder of thought or emotion; a more neutral term than mental illness | only WordNet has it, so it uses WordNet's meaning |
 | forrad | Forehead. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | francophile | An admirer of France and everything French. | only WordNet has it, so it uses WordNet's meaning |
 | garotte | An instrument of execution for execution by strangulation. | only WordNet has it, so it uses WordNet's meaning |
@@ -170,18 +171,18 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4873 |
-| not in either dictionary (made up, a name or a typo) | 3411 |
-| fragment of a longer word or a contraction | 2954 |
-| everyday word | 2697 |
-| not a whole word in the quote | 1912 |
-| not an English word (foreign or a name) | 702 |
-| an everyday object, animal or food | 505 |
-| only heard in lines with swearing | 428 |
-| rude or upsetting meaning | 366 |
-| rude or upsetting | 271 |
+| an everyday word with a prefix or suffix | 4911 |
+| not in either dictionary (made up, a name or a typo) | 3470 |
+| fragment of a longer word or a contraction | 3002 |
+| everyday word | 2712 |
+| not a whole word in the quote | 1913 |
+| not an English word (foreign or a name) | 712 |
+| an everyday object, animal or food | 507 |
+| only heard in lines with swearing | 424 |
+| rude or upsetting meaning | 369 |
+| rude or upsetting | 275 |
 | a name, not a word | 128 |
-| a misspelling, abbreviation or contraction | 85 |
+| a misspelling, abbreviation or contraction | 88 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 33 |
@@ -196,6 +197,74 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| malaise | Physical discomfort (as mild sickness or depression). | Chicago Med |
+| ketoacidosis | Acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus. | Chicago Med |
+| complementarity | A relation between two opposite states or principles that together exhaust the possibilities. | Chicago Med |
+| holosystolic | Comprising all of the systole. | Chicago Med |
+| convo | A conversation. | Abbott Elementary |
+| orthorexia | A fixation with healthy or righteous eating. | Chicago Med |
+| molluscum | Any skin disease characterized by soft pulpy nodules. | Chicago Med |
+| embolization | A nonsurgical, minimally invasive procedure that affects the selective occlusion of blood vessels by purposely | Chicago Med |
+| credo | Any system of principles or beliefs. | Chicago Med, Peep Show, Poems of Gerard Manley Hopkins, Veep |
+| demyelination | Loss of the myelin covering of some nerve fibers resulting in their impaired function. | Chicago Med |
+| intubator | A person who performs intubation. | Chicago Med |
+| appendicitis | Inflammation of the vermiform appendix. | Chicago Med, The Great Gatsby |
+| microcephaly | An abnormally small head and underdeveloped brain. | Chicago Med |
+| contraindication | (medicine) a reason that makes it inadvisable to prescribe a particular drug or employ a particular procedure  | Chicago Med |
+| insufficiency | A lack of competence. | Chicago Med |
+| carboxyhemoglobin | The stable complex of carbon monoxide with hemoglobin; it prevents the normal complexing with oxygen and thus  | Chicago Med |
+| jazzercise | A form of aerobic exercise based on jazz dance. | How the Grinch Stole Christmas |
+| recluse | One who lives in solitude. | How the Grinch Stole Christmas, Poems by Emily Dickinson |
+| derringer | A pocket pistol of large caliber with a short barrel. | Chicago Med |
+| synesthesia | A sensation that normally occurs in one sense modality occurs when another modality is stimulated. | Chicago Med |
+| nursling | An infant considered in relation to its nurse. | Chicago Med |
+| surah | Soft twilled silk. | Chicago Med |
+| ambo | A platform raised above the surrounding level to give prominence to the person on it. | Chicago Med |
+| trach | A tracheotomy or tracheostomy. | Chicago Med |
+| gravid | In an advanced stage of pregnancy. | Chicago Med |
+| punctual | Acting or arriving or performed exactly at the time appointed. | Poems by Emily Dickinson, Strike, The Importance of Being Earnest |
+| bronchospasm | A spasm of the bronchi that makes exhalation difficult and noisy; associated with asthma and bronchitis. | Chicago Med |
+| torsion | A tortuous and twisted shape or position. | Chicago Med |
+| gynecology | The branch of medicine that deals with the diseases and hygiene of women. | Chicago Med |
+| myron | Chrism; myrrh. | Jingle All the Way |
+| shura | A body that provides counsel to a leader. | Chicago Med |
+| decryption | The activity of making clear or converting from code into plain text. | Chicago Med |
+| transcarbamylase | Any transferase that catalyzes the transfer of a carbamyl group. | Chicago Med |
+| pulsatility | The state or quality of being pulsatile. | Chicago Med |
+| self-flagellation | Self-punishment inflicted by whipping. | Chicago Med |
+| ketosis | An abnormal increase of ketone bodies in the blood as in diabetes mellitus. | Chicago Med |
+| somatic | Affecting or characteristic of the body as opposed to the mind or spirit. | Chicago Med |
+| coagulopathic | Of or relating to coagulopathy. | Chicago Med |
+| musketeer | A foot soldier armed with a musket. | Abbott Elementary |
+| gizzard | Thick-walled muscular pouch below the crop in many birds and reptiles for grinding food. | Get Him to the Greek, How the Grinch Stole Christmas |
+| sedative | Tending to soothe or tranquilize. | Chicago Med, Studio 60 on the Sunset Strip, The Great Gatsby |
+| germophobe | One who suffers from germophobia. | Chicago Med |
+| frazzle | Wear away by rubbing. | How the Grinch Stole Christmas |
+| flirtatious | Like a coquette. | You Can See Everything |
+| grinch | A person who is aggressively intent on ruining the Christmas holidays for others. | How the Grinch Stole Christmas, The Grinch |
+| thrombectomy | Surgical removal of a blood clot (thrombus) from a blood vessel. | Chicago Med |
+| benzo | A divalent radical formed by the removal of two adjacent hydrogen atoms from a benzene ring. | Chicago Med |
+| transcranial | Passing through the cranium. | Chicago Med |
+| abruption | An instance of sudden interruption. | Chicago Med |
+| loosey-goosey | Relaxed. | How the Grinch Stole Christmas |
+| extubate | To remove a tube from a hollow organ or from an airway. | Chicago Med |
+| self-medicate | To consume a substance as a medication without the advice of a physician. | Chicago Med |
+| folie | (psychiatry) a psychological disorder of thought or emotion; a more neutral term than mental illness. | Chicago Med |
+| ceruloplasmin | A blue metalloprotein that contains copper; it acts as a ferroxidase in association with transferrin. | Chicago Med |
+| auscultation | Listening to sounds within the body (usually with a stethoscope). | Chicago Med |
+| sugarplum | Any of various small sugary candies. | The Grinch |
+| plasmapheresis | Plasma is separated from whole blood and the rest is returned to the donor. | Chicago Med |
+| imitative | Marked by or given to imitation. | Chicago Med |
+| mitral | Of or relating to or located in or near the mitral valve. | Chicago Med |
+| amnestic | Of or relating to or caused by amnesia. | Chicago Med |
+| dissociative | Tending to produce dissociation. | Chicago Med |
+| pathologic | Caused by or altered by or manifesting disease or pathology. | Chicago Med |
+| triazolam | A form of benzodiazepine (trade name Halcion) frequently prescribed as a sleeping pill; usually given to peopl | Chicago Med |
+| endogenous | Derived or originating internally. | Chicago Med |
+| heebie-jeebies | Extreme nervousness. | How the Grinch Stole Christmas |
+| ligation | (surgery) tying a duct or blood vessel with a ligature (as to prevent bleeding during surgery). | Chicago Med |
+| laryngospasm | A closure of the larynx that blocks the passage of air to the lungs. | Chicago Med |
+| litigate | Engage in legal proceedings. | You Can See Everything |
 | industriously | In an industrious manner. | Pride and Prejudice |
 | unmitigated | Not diminished or moderated in intensity or severity; sometimes used as an intensifier. | Poems of Gerard Manley Hopkins, Pride and Prejudice, The Vicar of Dibley |
 | rajah | A prince or king in India. | The Great Gatsby, The Man Who Would Be King |
@@ -207,7 +276,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | taciturn | Habitually reserved and uncommunicative. | Pride and Prejudice |
 | amiable | Disposed to please. | Pride and Prejudice |
 | skimp | Work hastily or carelessly; deal with inadequately and superficially. | It's a Wonderful Life |
-| gesundheit | Said to someone who has just sneezed. | It's a Wonderful Life, QI |
+| gesundheit | Said to someone who has just sneezed. | How the Grinch Stole Christmas, It's a Wonderful Life, QI |
 | enquire | Inquire about. | Pride and Prejudice |
 | petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |
 | reticular | Resembling or forming a network. | Dexter |
@@ -278,71 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | zippy | Quick and energetic. | Elf |
 | cobbler | A person who makes or repairs shoes. | Elf, Fantastic Mr. Fox, Only Fools and Horses, The Big Bang Theory, The West Wing, Yes, Minister |
 | cumulonimbus | A dark cloud of great vertical extent charged with electricity; associated with thunderstorms. | Elf |
-| grenadier | An infantryman equipped with grenades. | A Bridge Too Far |
-| narwhal | Small Arctic whale the male having a long spiral ivory tusk. | Elf |
-| binnacle | A nonmagnetic housing for a ship's compass (usually in front of the helm). | Mary Poppins |
-| unmerciful | Having or showing no mercy. | Gladiator |
-| quintus | The fifth voice in addition to the superius, altus, tenor and bassus in a piece of vocal polyphony. | Gladiator |
-| halloo | A shout to attract attention. | Mary Poppins |
-| tyke | A native of Yorkshire. | Mary Poppins |
-| convivial | Occupied with or fond of the pleasures of good company. | Mary Poppins, The Great Gatsby |
-| supercalifragilisticexpialidocious | Fantastic, marvellous, wonderful. | Mary Poppins |
-| slovenly | Negligent of neatness especially in dress and person; habitually dirty and unkempt. | Top Gear |
-| upholster | Provide furniture with padding, springs, webbing, and covers. | Top Gear |
-| pockmarked | Used of paved surfaces having holes or pits. | Top Gear |
-| uprate | To give a higher rating to. | Top Gear |
-| raucous | Unpleasantly loud and harsh. | Top Gear |
-| campervan | A vehicle that provides both transport and sleeping accommodation. | Top Gear |
-| wheelie | An action or stunt where a bicycle, motorcycle, or other vehicle is ridden for a short period while it is stan | Top Gear |
-| apportion | Distribute according to a plan or set apart for a special purpose. | Top Gear |
-| unset | Not set; not fixed or appointed. | Top Gear |
-| garlicky | Relating to or tasting or smelling of garlic. | Top Gear |
-| wilfully | In a willful manner. | Top Gear |
-| carburettor | Mixes air with gasoline vapor prior to explosion. | Top Gear |
-| manspreader | Someone who manspreads. | Sweetpea |
-| skive | Remove the surface of. | Top Gear |
-| catatonically | With, or as if with, catatonia; rigidly, mechanically. | Top Gear |
-| lairiness | The property of being lairy. | Top Gear |
-| hallucinogenically | In a hallucinogenic manner. | Top Gear |
-| wallowy | Resembling a muddy pool. | Top Gear |
-| blustery | Blowing in violent and abrupt bursts. | Top Gear |
-| spangly | Covered with beads or jewels or sequins. | Top Gear |
-| fizz | Become bubbly or frothy or foaming. | Red Dwarf, The Invite, Top Gear |
-| khazi | An outhouse or lavatory: a place used for urination and defecation. | Top Gear |
-| biggish | Somewhat large. | Top Gear |
-| compo | Workers' compensation. | Top Gear |
-| gingivitis | Inflammation of the gums. | Top Gear |
-| aqualung | A device (trade name Aqua-Lung) that lets divers breathe under water; scuba is an acronym for self-contained u | Top Gear |
-| bearbaiting | A blood sport in which dogs are set upon a chained bear. | Top Gear |
-| pootle | To wander or ramble in a leisurely, indirect, or aimless manner, such as by walking or driving. | Top Gear |
-| sonorous | Full and loud and deep. | Top Gear |
-| squeak | Make a high-pitched, screeching noise. | National Lampoon's Christmas Vacation, The Great Gatsby, The Works of Edgar Allan Poe, Top Gear |
-| valance | A decorative framework to conceal curtain fixtures at the top of a window casing. | The Outsiders |
-| tumbledown | In disrepair; poorly maintained. | Top Gear |
-| milometer | A meter that shows mileage traversed. | Top Gear |
-| trickery | Verbal misrepresentation intended to take advantage of you in some way. | Top Gear |
-| centrale | The central, or one of the central, bones of the carpus or tarsus in most vertebrates. In the human tarsus it  | Top Gear |
-| cubbyhole | A small compartment. | Top Gear |
-| astride | With one leg on each side. | Top Gear |
-| saucerful | As much as a saucer will hold. | Top Gear |
-| tranquillity | An untroubled state; free from disturbances. | The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, Top Gear |
-| bandy-legged | Have legs that curve outward at the knees. | Top Gear |
-| thish | A self-reference to the current issue of a periodical. | Top Gear |
-| incongruously | In an incongruous manner. | The Lady with the Dog and Other Stories, Top Gear |
-| jiffy | A very short time (as the time it takes the eye to blink or the heart to beat). | The Lady with the Dog and Other Stories, Top Gear |
-| fatwa | A ruling on a point of Islamic law that is given by a recognized authority. | Top Gear |
-| misdemeanour | A crime less serious than a felony. | Top Gear |
-| ophthalmic | Of or relating to the eye. | Top Gear |
-| speedo | A speedometer, particularly one in a race car or other automobile. | Top Gear |
-| concours | A competitive examination, especially in medicine. | Top Gear |
-| enormity | Vastness of size or extent. | The Works of Edgar Allan Poe, Top Gear |
-| aspirate | Remove as if by suction. | Top Gear |
-| fascio | A bundle or sheaf. | Top Gear |
-| dihedral | Consisting of, relating to or contained between two plane surfaces. | Top Gear |
-| crim | A criminal. | Top Gear |
-| stairlift | A motorized platform installed in a stairway, which traverses the stairs when activated and can be ridden by t | The Thick of It, Top Gear |
-| utilise | Put into service; make work or employ for a particular purpose or for its inherent or natural purpose. | Top Gear |
-| condolence | An expression of sympathy with another's grief. | The Importance of Being Earnest, Top Gear |
-| harumph | An expression of disdain, disbelief, protest, or dismissal; a huff, grunt, or snort. | Top Gear |
-| bawl-baby | A crybaby. | The Outsiders |
-| pedantry | An ostentatious and inappropriate display of learning. | Top Gear |

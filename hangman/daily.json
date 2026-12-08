@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -288,6 +288,16 @@
    "scope": "year",
    "views": 2455513,
    "year": "2026"
+  },
+  "2026-12-10": {
+   "w": "affectation",
+   "line": "…the source of her discomfort, represented by the disconnected <mark>affectation</mark> of her emotionally insecure partner.",
+   "src": "Zootopia 2",
+   "kind": "film",
+   "rank": 48,
+   "scope": "year",
+   "views": 2611123,
+   "year": "2025"
   }
  }
 }
