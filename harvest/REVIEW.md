@@ -1,16 +1,16 @@
-# Word review (2026-12-08)
+# Word review (2026-12-09)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4668 words (3510 confirmed by both dictionaries)
+- **Approved:** 4669 words (3511 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18699
+- **Rejected:** 18706
 - **Already in the game, or only in books:** 10193 (these still get cross-references)
-- **Words used in more than one show:** 2107
+- **Words used in more than one show:** 2108
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -172,9 +172,9 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | Reason | Words |
 |---|---|
 | an everyday word with a prefix or suffix | 4911 |
-| not in either dictionary (made up, a name or a typo) | 3470 |
-| fragment of a longer word or a contraction | 3002 |
-| everyday word | 2712 |
+| not in either dictionary (made up, a name or a typo) | 3475 |
+| fragment of a longer word or a contraction | 3003 |
+| everyday word | 2713 |
 | not a whole word in the quote | 1913 |
 | not an English word (foreign or a name) | 712 |
 | an everyday object, animal or food | 507 |
@@ -197,6 +197,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| yenta | (Yiddish) a woman who talks too much; a gossip unable to keep a secret; a woman who spreads rumors and scandal | Fiddler on the Roof |
 | malaise | Physical discomfort (as mild sickness or depression). | Chicago Med |
 | ketoacidosis | Acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus. | Chicago Med |
 | complementarity | A relation between two opposite states or principles that together exhaust the possibilities. | Chicago Med |
@@ -346,4 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | thermo | That changes color on exposure to heat. | Elf |
 | zippy | Quick and energetic. | Elf |
 | cobbler | A person who makes or repairs shoes. | Elf, Fantastic Mr. Fox, Only Fools and Horses, The Big Bang Theory, The West Wing, Yes, Minister |
-| cumulonimbus | A dark cloud of great vertical extent charged with electricity; associated with thunderstorms. | Elf |

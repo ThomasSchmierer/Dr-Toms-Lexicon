@@ -375,7 +375,7 @@
 "d":"rejected",
 "w":"aaahh",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":2
+"n":3
 },
 "aaahhh":{
 "d":"rejected",
@@ -22590,6 +22590,12 @@
 "d":"exists",
 "w":"chagrin",
 "r":"only in books (used for cross-references)"
+},
+"chaim":{
+"d":"rejected",
+"w":"chaim",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
 },
 "chain-rattler":{
 "d":"rejected",
@@ -50756,7 +50762,7 @@
 "d":"rejected",
 "w":"fiddler",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "fiddlestick":{
 "d":"approved",
@@ -59841,6 +59847,12 @@
 "d":"rejected",
 "w":"gokudo",
 "r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"gold":{
+"d":"rejected",
+"w":"gold",
+"r":"everyday word",
 "n":1
 },
 "gold-hatted":{
@@ -69620,6 +69632,12 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"Wiktionary only",
+"n":1
+},
+"hodel":{
+"d":"rejected",
+"w":"hodel",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "hodenkugels":{
@@ -88389,7 +88407,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":1
+"n":2
 },
 "laze":{
 "d":"rejected",
@@ -121619,6 +121637,12 @@
 "w":"perchance",
 "r":"already in the game (built-in)"
 },
+"perchik":{
+"d":"rejected",
+"w":"perchik",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "percival":{
 "d":"exists",
 "w":"percival",
@@ -138440,7 +138464,7 @@
 "d":"rejected",
 "w":"rosalind",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "rosamund":{
 "d":"rejected",
@@ -149103,7 +149127,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":7
+"n":8
 },
 "smither":{
 "d":"rejected",
@@ -163533,6 +163557,12 @@
 "r":"not a whole word in the quote",
 "n":1
 },
+"tevye":{
+"d":"rejected",
+"w":"tevye",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "tewkesbury":{
 "d":"rejected",
 "w":"tewkesbury",
@@ -166806,7 +166836,7 @@
 "d":"rejected",
 "w":"toothless",
 "r":"an everyday word with a prefix or suffix",
-"n":4
+"n":5
 },
 "toothpick":{
 "d":"rejected",
@@ -170449,6 +170479,12 @@
 "tywin":{
 "d":"rejected",
 "w":"tywin",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"tzeitel":{
+"d":"rejected",
+"w":"tzeitel",
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
@@ -184626,6 +184662,15 @@
 "d":"exists",
 "w":"yellowy",
 "r":"only in books (used for cross-references)"
+},
+"yenta":{
+"d":"approved",
+"w":"yenta",
+"seq":5047,
+"day":"2026-12-10",
+"first":"2026-12-09",
+"r":"two dictionaries agree",
+"n":1
 },
 "yeoman":{
 "d":"approved",
