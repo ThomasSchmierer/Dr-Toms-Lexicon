@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -307,6 +307,16 @@
    "rank": 32,
    "scope": "year",
    "views": 3515488,
+   "year": "2026"
+  },
+  "2026-12-12": {
+   "w": "manosphere",
+   "line": "I blame the <mark>manosphere</mark>.",
+   "src": "Scary Movie",
+   "kind": "film",
+   "rank": 50,
+   "scope": "year",
+   "views": 2499113,
    "year": "2026"
   }
  }
