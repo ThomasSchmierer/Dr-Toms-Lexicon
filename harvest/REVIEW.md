@@ -1,16 +1,16 @@
-# Word review (2026-12-10)
+# Word review (2026-12-11)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4669 words (3511 confirmed by both dictionaries)
-- **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
+- **Approved:** 4700 words (3531 confirmed by both dictionaries)
+- **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18706
-- **Already in the game, or only in books:** 10193 (these still get cross-references)
-- **Words used in more than one show:** 2108
+- **Rejected:** 18849
+- **Already in the game, or only in books:** 10187 (these still get cross-references)
+- **Words used in more than one show:** 2130
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,6 +21,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
+- **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **sneer**: Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
@@ -28,14 +29,14 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
+- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
-- **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
+- **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Sonic the Hedgehog, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
-- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Masters of the Universe, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
+- **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
-- **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
@@ -46,6 +47,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
 - **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
+- **sicko**: Boston Legal, Futurama, How the Grinch Stole Christmas, Sonic the Hedgehog 2, South Park, The Amazing Digital Circus, The Invite, The Simpsons, The Thick of It, Will Trent
 - **whimper**: Blade Runner, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
 - **presumptuous**: Bridgerton, Cape Fear, Columbo, Game of Thrones, Poems by Emily Dickinson, Stranger Things, The Great Gatsby, The Importance of Being Earnest, The Rocky Horror Picture Show, The Simpsons
 - **unfathomable**: 28 Years Later, A Doll's House, Annihilation, Doctor Strange in the Multiverse of Madness, Poems of Gerard Manley Hopkins, South Park, The Crown, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe
@@ -53,9 +55,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **snicker**: Game of Thrones, M*A*S*H, Mr. Bean, Studio 60 on the Sunset Strip, The Big Bang Theory, The Golden Girls, The Simpsons, The West Wing, Wings
 - **obsess**: Batman Begins, Frasier, Gilmore Girls, Grey's Anatomy, Heroes, Peep Show, The Amazing Digital Circus, The Mentalist, The White Lotus
 - **babble**: Cheers, Gilmore Girls, Harry Potter and the Goblet of Fire, Malcolm in the Middle, Poems of Gerard Manley Hopkins, Red Dwarf, Star Trek: The Next Generation, The Big Bang Theory, The Great Gatsby
-- **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
-- **nibble**: A Bit of Fry and Laurie, A Doll's House, Blackadder, Cheers, Futurama, The Great Gatsby, The Vicar of Dibley, The Works of Edgar Allan Poe, Zootopia 2
-- **squander**: American Horror Story, Breaking Bad, Community, Interview with the Vampire, Only Fools and Horses, Poems of Gerard Manley Hopkins, The Simpsons, The Works of Edgar Allan Poe, VisionQuest
+- **loathsome**: A Doll's House, Monty Python's Flying Circus, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -78,7 +78,6 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | chilblains | Inflammation of the hands and feet caused by exposure to cold and moisture. | Wiktionary's wording only repeats the word, so it uses WordNet's meaning |
 | compartmentalization | Division into compartments or parts. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | compo | Workers' compensation. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
-| cul-de-sac | A blind alley or dead end street. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | culotte | A divided skirt. | only WordNet has it, so it uses WordNet's meaning |
 | dippy | Lacking common sense. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | disobedient | Not obedient. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
@@ -171,21 +170,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4911 |
-| not in either dictionary (made up, a name or a typo) | 3475 |
-| fragment of a longer word or a contraction | 3003 |
-| everyday word | 2713 |
-| not a whole word in the quote | 1913 |
-| not an English word (foreign or a name) | 712 |
-| an everyday object, animal or food | 507 |
-| only heard in lines with swearing | 424 |
+| an everyday word with a prefix or suffix | 4941 |
+| not in either dictionary (made up, a name or a typo) | 3524 |
+| fragment of a longer word or a contraction | 3044 |
+| everyday word | 2724 |
+| not a whole word in the quote | 1915 |
+| not an English word (foreign or a name) | 718 |
+| an everyday object, animal or food | 509 |
+| only heard in lines with swearing | 423 |
 | rude or upsetting meaning | 369 |
-| rude or upsetting | 275 |
+| rude or upsetting | 277 |
 | a name, not a word | 128 |
 | a misspelling, abbreviation or contraction | 88 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
-| a name (only capitalised in the dictionary) | 33 |
+| a name (only capitalised in the dictionary) | 34 |
 | too obscure to check in either dictionary | 17 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
@@ -197,6 +196,37 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| obsequious | Attempting to win favor from influential people by flattery. | Sonic the Hedgehog 3, The Lady with the Dog and Other Stories |
+| unsuitability | The quality of having the wrong properties for a specific purpose. | The Avengers |
+| phane | Any of several substructures of a more complex molecule. | Blue Is The Warmest Colour |
+| imperious | Having or showing arrogant superiority to and disdain of those one views as unworthy. | Spaceballs, The Works of Edgar Allan Poe |
+| nunchaku | The skill of using this weapon in martial arts. | Sonic the Hedgehog 3 |
+| longclaw | Any of several passerine birds of the genus Macronyx, that have long hind claws. | Sonic the Hedgehog 2 |
+| adipose | Composed of animal fat. | Sonic the Hedgehog 3 |
+| elucidate | Make clear and (more) comprehensible. | Sin City |
+| anthropomorphic | Suggesting human characteristics for animals or inanimate things. | Sonic the Hedgehog 3 |
+| jalopy | A car that is old and unreliable. | Sonic the Hedgehog |
+| shiitake | Edible east Asian mushroom having a golden or dark brown to blackish cap and an inedible stipe. | Sonic the Hedgehog 2 |
+| schlub | A person who is clumsy, oafish, socially awkward, unattractive or unkempt. | Sin City |
+| crustaceous | Of or belonging to the class Crustacea. | Sonic the Hedgehog 3 |
+| adulatory | Obsequiously complimentary. | The Avengers |
+| sacre | To consecrate. | Sonic the Hedgehog |
+| aperitif | Alcoholic beverage taken before a meal as an appetizer. | Sonic the Hedgehog 2 |
+| telenovela | A television soap opera presented as a miniseries. | Sonic the Hedgehog 3 |
+| unflappable | Not easily perturbed or excited or upset; marked by extreme calm and composure. | The Avengers |
+| numero | The sign ⟨ № ⟩. | Spaceballs |
+| echidna | A burrowing monotreme mammal covered with spines and having a long snout and claws for hunting ants and termit | Sonic the Hedgehog 2 |
+| conga | A Latin American dance of 3 steps and a kick by people in single file. | Sonic the Hedgehog 3 |
+| hakeem | A Muslim physician. | Godzilla vs. Kong |
+| tase | To operate a taser or electroshock stun gun, by using it against a subject. | Sonic the Hedgehog 2 |
+| shellie | A small or miniature shell. | Sin City |
+| stereoscopic | Of or relating to a stereoscope. | The Avengers |
+| zapper | An electrical device that can injure or kill by means of electric currents. | Sonic the Hedgehog 3 |
+| snivelly | Having a runny nose. | Sonic the Hedgehog |
+| bodacious | Incorrigible. | Sonic the Hedgehog 3 |
+| hooman | A human being. | Sonic the Hedgehog 3 |
+| reposit | Put (something) in a place for storage. | Sin City |
+| throb | An instance of rapid strong pulsation (of the heart). | Sin City, The Great Gatsby, The Lady with the Dog and Other Stories |
 | yenta | (Yiddish) a woman who talks too much; a gossip unable to keep a secret; a woman who spreads rumors and scandal | Fiddler on the Roof |
 | malaise | Physical discomfort (as mild sickness or depression). | Chicago Med |
 | ketoacidosis | Acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus. | Chicago Med |
@@ -316,34 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | lithe | Moving and bending with ease. | Batman Begins, The Works of Edgar Allan Poe |
 | reductive | Characterized by or causing diminution or curtailment. | Batman Begins |
 | unkempt | Not neatly combed. | Miss Congeniality |
-| praxis | Translating an idea into action. | Children of Men |
-| gobbledygook | Incomprehensible or pompous jargon of specialists. | Batman Begins |
-| klutzy | Awkward, clumsy or socially inept. | Batman Begins |
-| bludgeon | Overcome or coerce as if by using a heavy club. | Batman Begins |
-| hagiography | A biography that idealizes or idolizes the person (especially a person who is a saint). | Batman Begins |
-| fetishistic | Of or pertaining to fetishism or fetishists. | Batman Begins |
-| profess | Practice as a profession, teach, or claim to be knowledgeable about. | Batman Begins, The Works of Edgar Allan Poe |
-| edelweiss | Alpine perennial plant native to Europe having leaves covered with whitish down and small flower heads held in | The Sound of Music |
-| canny | Showing self-interest and shrewdness in dealing with others. | The Sound of Music |
-| slatch | The period of a transitory breeze; a wind shift. | Voltron: Defender of the Universe |
-| gilda | A Spanish snack consisting of olives and chili pepper served on a small stick (like a toothpick), often with a | Alfie |
-| brumby | A wild or feral horse. | Get Carter |
-| millicent | One thousandth of a cent (used in securities trading). | Alfie |
-| undigested | Not digested. | The Muppet Christmas Carol |
-| bunsen | German chemist who with Kirchhoff pioneered spectrum analysis but is remembered mainly for his invention of th | The Muppet Christmas Carol |
-| mystification | Something designed to mystify or bewilder. | Hannah and Her Sisters |
-| orchardman | A man who owns or tends an orchard. | The Cider House Rules |
-| speechify | Make speeches; hold forth, or harangue with a certain degree of formality. | Spotlight |
-| byway | A side road little traveled (as in the countryside). | The Sound of Music |
-| docket | (law) the calendar of a court; the list of cases to be tried or a summary of the court's activities. | Spotlight |
-| flamen | A priest who served a particular deity in ancient Rome. | Zulu |
-| stogie | A cheap cigar. | National Lampoon's Christmas Vacation |
-| cotter | A peasant farmer in the Scottish Highlands. | The Polar Express |
-| newel | The post at the top or bottom of a flight of stairs; it supports the handrail. | National Lampoon's Christmas Vacation |
-| almirah | Cupboard, cabinet or chest of drawers. | Willard |
-| iterate | To say, state, or perform again. | Heretic |
-| monotheistic | Believing that there is only one god. | Heretic |
-| baritone | A male singer. | Elf |
-| thermo | That changes color on exposure to heat. | Elf |
-| zippy | Quick and energetic. | Elf |
-| cobbler | A person who makes or repairs shoes. | Elf, Fantastic Mr. Fox, Only Fools and Horses, The Big Bang Theory, The West Wing, Yes, Minister |

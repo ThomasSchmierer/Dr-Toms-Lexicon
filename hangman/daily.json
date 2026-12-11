@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -318,6 +318,16 @@
    "scope": "year",
    "views": 2499113,
    "year": "2026"
+  },
+  "2026-12-13": {
+   "w": "unfathomable",
+   "line": "…fire. Stood by was Kelson. For some <mark>unfathomable</mark> purpose, he'd dragged all the bodies there.…",
+   "src": "28 Years Later",
+   "kind": "film",
+   "rank": 53,
+   "scope": "year",
+   "views": 2204492,
+   "year": "2025"
   }
  }
 }
