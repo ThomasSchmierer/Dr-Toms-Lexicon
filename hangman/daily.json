@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -327,6 +327,16 @@
    "rank": 53,
    "scope": "year",
    "views": 2204492,
+   "year": "2025"
+  },
+  "2026-12-14": {
+   "w": "camaraderie",
+   "line": "…You can’t turn our weekly gathering of <mark>camaraderie</mark> and skill i–into your, your, your seven–year–late…",
+   "src": "Obsession",
+   "kind": "film",
+   "rank": 9,
+   "scope": "week",
+   "views": 129057,
    "year": "2025"
   }
  }

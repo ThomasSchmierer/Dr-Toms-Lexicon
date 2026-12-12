@@ -1,16 +1,16 @@
-# Word review (2026-12-11)
+# Word review (2026-12-12)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4700 words (3531 confirmed by both dictionaries)
+- **Approved:** 4709 words (3540 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18849
-- **Already in the game, or only in books:** 10187 (these still get cross-references)
-- **Words used in more than one show:** 2130
+- **Rejected:** 18868
+- **Already in the game, or only in books:** 10183 (these still get cross-references)
+- **Words used in more than one show:** 2137
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -34,13 +34,15 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Sonic the Hedgehog, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
+- **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Nosferatu, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
+- **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
+- **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, Nosferatu, South Park, Star Trek: The Next Generation, The Simpsons, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
 - **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
-- **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
 - **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Golden Girls, The Thick of It, Veep
 - **distasteful**: Boston Legal, Chicago Med, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
@@ -54,8 +56,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **cobweb**: A Bit of Fry and Laurie, Batman Begins, Black Books, Grey's Anatomy, Poems by Emily Dickinson, Spider-Man, The Day Today, The Lady with the Dog and Other Stories, The Sopranos
 - **snicker**: Game of Thrones, M*A*S*H, Mr. Bean, Studio 60 on the Sunset Strip, The Big Bang Theory, The Golden Girls, The Simpsons, The West Wing, Wings
 - **obsess**: Batman Begins, Frasier, Gilmore Girls, Grey's Anatomy, Heroes, Peep Show, The Amazing Digital Circus, The Mentalist, The White Lotus
-- **babble**: Cheers, Gilmore Girls, Harry Potter and the Goblet of Fire, Malcolm in the Middle, Poems of Gerard Manley Hopkins, Red Dwarf, Star Trek: The Next Generation, The Big Bang Theory, The Great Gatsby
-- **loathsome**: A Doll's House, Monty Python's Flying Circus, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -170,14 +170,14 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4941 |
-| not in either dictionary (made up, a name or a typo) | 3524 |
-| fragment of a longer word or a contraction | 3044 |
-| everyday word | 2724 |
+| an everyday word with a prefix or suffix | 4943 |
+| not in either dictionary (made up, a name or a typo) | 3536 |
+| fragment of a longer word or a contraction | 3045 |
+| everyday word | 2727 |
 | not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 718 |
+| not an English word (foreign or a name) | 720 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 423 |
+| only heard in lines with swearing | 422 |
 | rude or upsetting meaning | 369 |
 | rude or upsetting | 277 |
 | a name, not a word | 128 |
@@ -196,6 +196,15 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| nonpareil | Model of excellence or perfection of a kind; one having no equal. | Nosferatu |
+| enchantress | A woman who is considered to be dangerously seductive. | Nosferatu |
+| peasantry | The class of peasants. | Nosferatu, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| sylph | A slender graceful young woman. | Nosferatu, The Works of Edgar Allan Poe |
+| nuptial | Of or relating to a wedding. | Nosferatu |
+| errant | Straying from the right course or from accepted standards. | Nosferatu |
+| chide | Censure severely or angrily. | Nosferatu, South Park |
+| gaseous | Existing as or having characteristics of a gas. | Nosferatu, The Works of Edgar Allan Poe |
+| entreaty | Earnest or urgent request. | A Doll's House, Nosferatu, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
 | obsequious | Attempting to win favor from influential people by flattery. | Sonic the Hedgehog 3, The Lady with the Dog and Other Stories |
 | unsuitability | The quality of having the wrong properties for a specific purpose. | The Avengers |
 | phane | Any of several substructures of a more complex molecule. | Blue Is The Warmest Colour |
@@ -306,7 +315,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | sequined | Covered with beads or jewels or sequins. | Die Hard |
 | taciturn | Habitually reserved and uncommunicative. | Pride and Prejudice |
 | amiable | Disposed to please. | Pride and Prejudice |
-| skimp | Work hastily or carelessly; deal with inadequately and superficially. | It's a Wonderful Life |
+| skimp | Work hastily or carelessly; deal with inadequately and superficially. | How to Train Your Dragon, It's a Wonderful Life |
 | gesundheit | Said to someone who has just sneezed. | How the Grinch Stole Christmas, It's a Wonderful Life, QI |
 | enquire | Inquire about. | Pride and Prejudice |
 | petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |
@@ -337,12 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | cadaverous | Of or relating to a cadaver or corpse. | Batman Begins, The Works of Edgar Allan Poe |
 | foppish | Affecting extreme elegance in dress and manner. | Batman Begins |
 | amiably | In an affable manner. | Batman Begins |
-| nefarious | Extremely wicked. | Batman Begins |
-| enunciation | The articulation of speech regarded from the point of view of its intelligibility to the audience. | Batman Begins, The Works of Edgar Allan Poe |
-| preen | Clean with one's bill. | Batman Begins |
-| frenetic | Excessively agitated; distraught with fear or other violent emotion. | Batman Begins |
-| flivver | An automobile or cart, particularly one which is old and inexpensive. | Batman Begins |
-| biplane | Old fashioned airplane; has two wings one above the other. | Secondhand Lions |
-| lithe | Moving and bending with ease. | Batman Begins, The Works of Edgar Allan Poe |
-| reductive | Characterized by or causing diminution or curtailment. | Batman Begins |
-| unkempt | Not neatly combed. | Miss Congeniality |
