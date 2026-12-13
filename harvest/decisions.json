@@ -6714,7 +6714,7 @@
 "d":"rejected",
 "w":"archimedes",
 "r":"a name, not a word",
-"n":2
+"n":3
 },
 "architecturalise":{
 "d":"rejected",
@@ -7725,9 +7725,10 @@
 "r":"only in books (used for cross-references)"
 },
 "assuredly":{
-"d":"exists",
+"d":"rejected",
 "w":"assuredly",
-"r":"only in books (used for cross-references)"
+"r":"an everyday word with a prefix or suffix",
+"n":2
 },
 "assuredness":{
 "d":"rejected",
@@ -20403,7 +20404,7 @@
 "d":"rejected",
 "w":"callback",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "callen":{
 "d":"rejected",
@@ -30082,7 +30083,7 @@
 "d":"rejected",
 "w":"crease",
 "r":"everyday word",
-"n":3
+"n":4
 },
 "creasingly":{
 "d":"rejected",
@@ -45680,7 +45681,7 @@
 "d":"rejected",
 "w":"enlist",
 "r":"everyday word",
-"n":1
+"n":2
 },
 "enliven":{
 "d":"approved",
@@ -46976,6 +46977,12 @@
 "eternian":{
 "d":"rejected",
 "w":"eternian",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"ethann":{
+"d":"rejected",
+"w":"ethann",
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
@@ -49616,7 +49623,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":5
+"n":6
 },
 "fastening":{
 "d":"exists",
@@ -51914,10 +51921,13 @@
 "n":1
 },
 "fissure":{
-"d":"rejected",
+"d":"approved",
 "w":"fissure",
-"r":"only heard in lines with swearing",
-"n":2
+"seq":5088,
+"day":"2026-12-14",
+"first":"2026-12-13",
+"r":"two dictionaries agree",
+"n":1
 },
 "fist":{
 "d":"rejected",
@@ -60087,9 +60097,10 @@
 "r":"only in books (used for cross-references)"
 },
 "godchild":{
-"d":"exists",
+"d":"rejected",
 "w":"godchild",
-"r":"only in books (used for cross-references)"
+"r":"an everyday word with a prefix or suffix",
+"n":2
 },
 "goddam":{
 "d":"rejected",
@@ -66623,7 +66634,7 @@
 "d":"rejected",
 "w":"harness",
 "r":"everyday word",
-"n":8
+"n":9
 },
 "harp":{
 "d":"rejected",
@@ -84529,7 +84540,7 @@
 "d":"rejected",
 "w":"kiernan",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "kieszk":{
 "d":"exists",
@@ -85486,6 +85497,12 @@
 "kkhhuhhh":{
 "d":"rejected",
 "w":"kkhhuhhh",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
+"klaber":{
+"d":"rejected",
+"w":"klaber",
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
@@ -94002,6 +94019,12 @@
 "w":"longitudinally",
 "r":"only in books (used for cross-references)"
 },
+"longlegs":{
+"d":"rejected",
+"w":"longlegs",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "longos":{
 "d":"exists",
 "w":"longos",
@@ -97199,6 +97222,21 @@
 "d":"rejected",
 "w":"maidenpool",
 "r":"an everyday word with a prefix or suffix",
+"n":1
+},
+"maika":{
+"d":"approved",
+"w":"maika",
+"seq":5089,
+"day":"2026-12-14",
+"first":"2026-12-13",
+"r":"Wiktionary only",
+"n":1
+},
+"maila":{
+"d":"rejected",
+"w":"maila",
+"r":"not an English word (foreign or a name)",
 "n":1
 },
 "mailbox":{
@@ -101996,7 +102034,7 @@
 "d":"rejected",
 "w":"memorize",
 "r":"everyday word",
-"n":1
+"n":2
 },
 "memory-wiper":{
 "d":"rejected",
@@ -135109,6 +135147,12 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"renaldo":{
+"d":"rejected",
+"w":"renaldo",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "rename":{
 "d":"rejected",
 "w":"rename",
@@ -141454,6 +141498,12 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
+"n":1
+},
+"sallah":{
+"d":"rejected",
+"w":"sallah",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "sallow":{
@@ -182811,7 +182861,7 @@
 "d":"rejected",
 "w":"white",
 "r":"everyday word",
-"n":8
+"n":9
 },
 "white-apparelled":{
 "d":"exists",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -338,6 +338,16 @@
    "scope": "week",
    "views": 129057,
    "year": "2025"
+  },
+  "2026-12-15": {
+   "w": "teeny-weeny",
+   "line": "They seem to be... dimming the sun a tiny, <mark>teeny-weeny</mark> little bit.",
+   "src": "Project Hail Mary",
+   "kind": "film",
+   "rank": 20,
+   "scope": "week",
+   "views": 90130,
+   "year": "2026"
   }
  }
 }

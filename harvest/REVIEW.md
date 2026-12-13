@@ -1,16 +1,16 @@
-# Word review (2026-12-12)
+# Word review (2026-12-13)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4709 words (3540 confirmed by both dictionaries)
+- **Approved:** 4711 words (3541 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18868
-- **Already in the game, or only in books:** 10183 (these still get cross-references)
-- **Words used in more than one show:** 2137
+- **Rejected:** 18879
+- **Already in the game, or only in books:** 10181 (these still get cross-references)
+- **Words used in more than one show:** 2138
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -170,14 +170,14 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4943 |
-| not in either dictionary (made up, a name or a typo) | 3536 |
-| fragment of a longer word or a contraction | 3045 |
+| an everyday word with a prefix or suffix | 4946 |
+| not in either dictionary (made up, a name or a typo) | 3540 |
+| fragment of a longer word or a contraction | 3049 |
 | everyday word | 2727 |
 | not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 720 |
+| not an English word (foreign or a name) | 721 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 422 |
+| only heard in lines with swearing | 421 |
 | rude or upsetting meaning | 369 |
 | rude or upsetting | 277 |
 | a name, not a word | 128 |
@@ -196,6 +196,8 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| maika | A woman's maternal village: the place where she grew up, especially as contrasted with her new home after marr | Longlegs |
+| fissure | A long narrow depression in a surface. | House, Indiana Jones and the Dial of Destiny, The Works of Edgar Allan Poe |
 | nonpareil | Model of excellence or perfection of a kind; one having no equal. | Nosferatu |
 | enchantress | A woman who is considered to be dangerously seductive. | Nosferatu |
 | peasantry | The class of peasants. | Nosferatu, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
@@ -344,5 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | galvanize | To stimulate to action. | Batman Begins |
 | simpatico | Having a compatible temperament or pleasing qualities. | Batman Begins |
 | cadaverous | Of or relating to a cadaver or corpse. | Batman Begins, The Works of Edgar Allan Poe |
-| foppish | Affecting extreme elegance in dress and manner. | Batman Begins |
-| amiably | In an affable manner. | Batman Begins |
