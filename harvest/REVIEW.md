@@ -1,15 +1,15 @@
-# Word review (2026-12-13)
+# Word review (2026-12-14)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4711 words (3541 confirmed by both dictionaries)
+- **Approved:** 4712 words (3542 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18879
-- **Already in the game, or only in books:** 10181 (these still get cross-references)
+- **Rejected:** 18893
+- **Already in the game, or only in books:** 10180 (these still get cross-references)
 - **Words used in more than one show:** 2138
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
@@ -35,6 +35,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Sonic the Hedgehog, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Nosferatu, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
+- **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Fog, The Golden Girls, The Thick of It, Veep
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
 - **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
@@ -44,7 +45,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
-- **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Golden Girls, The Thick of It, Veep
 - **distasteful**: Boston Legal, Chicago Med, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
@@ -170,18 +170,18 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4946 |
-| not in either dictionary (made up, a name or a typo) | 3540 |
-| fragment of a longer word or a contraction | 3049 |
-| everyday word | 2727 |
+| an everyday word with a prefix or suffix | 4950 |
+| not in either dictionary (made up, a name or a typo) | 3543 |
+| fragment of a longer word or a contraction | 3050 |
+| everyday word | 2731 |
 | not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 721 |
+| not an English word (foreign or a name) | 722 |
 | an everyday object, animal or food | 509 |
 | only heard in lines with swearing | 421 |
 | rude or upsetting meaning | 369 |
 | rude or upsetting | 277 |
 | a name, not a word | 128 |
-| a misspelling, abbreviation or contraction | 88 |
+| a misspelling, abbreviation or contraction | 89 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 34 |
@@ -196,6 +196,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| trawler | A fisherman who use a trawl net. | The Fog |
 | maika | A woman's maternal village: the place where she grew up, especially as contrasted with her new home after marr | Longlegs |
 | fissure | A long narrow depression in a surface. | House, Indiana Jones and the Dial of Destiny, The Works of Edgar Allan Poe |
 | nonpareil | Model of excellence or perfection of a kind; one having no equal. | Nosferatu |
@@ -345,4 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | dolor | (poetry) painful grief. | Batman Begins |
 | galvanize | To stimulate to action. | Batman Begins |
 | simpatico | Having a compatible temperament or pleasing qualities. | Batman Begins |
-| cadaverous | Of or relating to a cadaver or corpse. | Batman Begins, The Works of Edgar Allan Poe |

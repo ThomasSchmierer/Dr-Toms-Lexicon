@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -347,6 +347,16 @@
    "rank": 20,
    "scope": "week",
    "views": 90130,
+   "year": "2026"
+  },
+  "2026-12-16": {
+   "w": "gallivant",
+   "line": "…Who even pays for everything while you're <mark>gallivanting</mark> around campus like a 30-year-old freshman? I'll…",
+   "src": "Backrooms",
+   "kind": "film",
+   "rank": 4,
+   "scope": "year",
+   "views": 11328096,
    "year": "2026"
   }
  }
