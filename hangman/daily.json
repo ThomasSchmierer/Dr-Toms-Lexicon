@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -358,6 +358,26 @@
    "scope": "year",
    "views": 11328096,
    "year": "2026"
+  },
+  "2026-12-17": {
+   "w": "hooah",
+   "line": "<mark>HOOAH</mark>!",
+   "src": "The Pitt",
+   "kind": "tv",
+   "rank": 11,
+   "scope": "year",
+   "views": 7420755,
+   "year": ""
+  },
+  "2026-12-18": {
+   "w": "philanderer",
+   "line": "To play music? For drunkards? <mark>Philanderers</mark>, who shirk their responsibilities to their families so they…",
+   "src": "Sinners",
+   "kind": "film",
+   "rank": 10,
+   "scope": "year",
+   "views": 7466592,
+   "year": "2025"
   }
  }
 }

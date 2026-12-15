@@ -1,35 +1,35 @@
-# Word review (2026-12-14)
+# Word review (2026-12-15)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4712 words (3542 confirmed by both dictionaries)
+- **Approved:** 4727 words (3548 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18893
-- **Already in the game, or only in books:** 10180 (these still get cross-references)
-- **Words used in more than one show:** 2138
+- **Rejected:** 18931
+- **Already in the game, or only in books:** 10176 (these still get cross-references)
+- **Words used in more than one show:** 2145
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
 ## Heard in the most places
 
-- **quiver**: Breaking Bad, Buffy the Vampire Slayer, Community, Evil Dead Burn, Futurama, Game of Thrones, Interview with the Vampire, Jeeves and Wooster, Last of the Summer Wine, Mrs Dalloway, Only Fools and Horses, Poems by Emily Dickinson, Red Dwarf, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The West Wing, The Works of Edgar Allan Poe
+- **quiver**: A Christmas Story, Breaking Bad, Buffy the Vampire Slayer, Community, Evil Dead Burn, Futurama, Game of Thrones, Interview with the Vampire, Jeeves and Wooster, Last of the Summer Wine, Mrs Dalloway, Only Fools and Horses, Poems by Emily Dickinson, Red Dwarf, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The West Wing, The Works of Edgar Allan Poe
 - **trifle**: A Doll's House, Casino Royale, Easy Rider, Game of Thrones, Glass Onion: A Knives Out Mystery, Heroes, House of the Dragon, Keeping Up Appearances, Only Fools and Horses, Poems by Emily Dickinson, Pride and Prejudice, Red Dwarf, The Dark Knight Rises, The Lady with the Dog and Other Stories, The Princess Bride, The Works of Edgar Allan Poe
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
+- **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
-- **sneer**: Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
-- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
@@ -43,19 +43,19 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, Nosferatu, South Park, Star Trek: The Next Generation, The Simpsons, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
 - **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
+- **dement**: Batman Begins, Dexter, Futurama, Gilmore Girls, Harry Potter and the Goblet of Fire, Homeland, Loki, Malcolm in the Middle, The Man in the High Castle, The Sopranos
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
 - **distasteful**: Boston Legal, Chicago Med, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
 - **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
+- **blurt**: A Christmas Story, Community, Futurama, Grey's Anatomy, Parks and Recreation, Pushing Daisies, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Simpsons
 - **sicko**: Boston Legal, Futurama, How the Grinch Stole Christmas, Sonic the Hedgehog 2, South Park, The Amazing Digital Circus, The Invite, The Simpsons, The Thick of It, Will Trent
+- **stifle**: A Doll's House, American Horror Story, Futurama, Gilmore Girls, Loki, South Park, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **whimper**: Blade Runner, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
 - **presumptuous**: Bridgerton, Cape Fear, Columbo, Game of Thrones, Poems by Emily Dickinson, Stranger Things, The Great Gatsby, The Importance of Being Earnest, The Rocky Horror Picture Show, The Simpsons
 - **unfathomable**: 28 Years Later, A Doll's House, Annihilation, Doctor Strange in the Multiverse of Madness, Poems of Gerard Manley Hopkins, South Park, The Crown, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe
-- **cobweb**: A Bit of Fry and Laurie, Batman Begins, Black Books, Grey's Anatomy, Poems by Emily Dickinson, Spider-Man, The Day Today, The Lady with the Dog and Other Stories, The Sopranos
-- **snicker**: Game of Thrones, M*A*S*H, Mr. Bean, Studio 60 on the Sunset Strip, The Big Bang Theory, The Golden Girls, The Simpsons, The West Wing, Wings
-- **obsess**: Batman Begins, Frasier, Gilmore Girls, Grey's Anatomy, Heroes, Peep Show, The Amazing Digital Circus, The Mentalist, The White Lotus
 
 ## Settled by a tie-break
 
@@ -170,17 +170,17 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4950 |
-| not in either dictionary (made up, a name or a typo) | 3543 |
-| fragment of a longer word or a contraction | 3050 |
-| everyday word | 2731 |
+| an everyday word with a prefix or suffix | 4958 |
+| not in either dictionary (made up, a name or a typo) | 3553 |
+| fragment of a longer word or a contraction | 3061 |
+| everyday word | 2734 |
 | not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 722 |
+| not an English word (foreign or a name) | 726 |
 | an everyday object, animal or food | 509 |
 | only heard in lines with swearing | 421 |
-| rude or upsetting meaning | 369 |
+| rude or upsetting meaning | 370 |
 | rude or upsetting | 277 |
-| a name, not a word | 128 |
+| a name, not a word | 129 |
 | a misspelling, abbreviation or contraction | 89 |
 | marked vulgar or offensive in Wiktionary | 77 |
 | body part | 51 |
@@ -196,6 +196,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| thanklessly | In a thankless manner, ungratefully. | Loki |
+| selfcongratulatory | Being in the nature of self-congratulation. | Loki |
+| clinker | A hard brick used as a paving stone. | A Christmas Story |
+| ralphie | A scruffy school child. | A Christmas Story |
+| horry | Impure; unclean; disgustingly dirty; foul. | A Christmas Story |
+| life buoy | A buoyant object (most commonly torus-shaped) that is used as a life-saving device by keeping a person afloat. | A Christmas Story |
+| revelry | Unrestrained merrymaking. | A Christmas Story |
+| bunkum | Unacceptable behavior (especially ludicrously false statements). | Loki |
+| hmph | A sound, usually made with a closed mouth pouting, indicating annoyance, indignation, disapproval, doubt, or s | A Christmas Story |
+| enchantment | A feeling of great liking for something wonderful and unusual. | Loki, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, The Works of Edgar Allan Poe |
+| bide | Dwell. | Loki, Poems of Gerard Manley Hopkins |
+| ouroboros | A serpent, dragon or worm that eats its own tail, a representation of the continuous cycle of life and death. | Loki |
+| harr | The stile that bears the hinges of a gate. | A Christmas Story |
+| dadgummit | Goddammit. | A Christmas Story |
+| hedonistic | Devoted to pleasure. | Loki |
 | trawler | A fisherman who use a trawl net. | The Fog |
 | maika | A woman's maternal village: the place where she grew up, especially as contrasted with her new home after marr | Longlegs |
 | fissure | A long narrow depression in a surface. | House, Indiana Jones and the Dial of Destiny, The Works of Edgar Allan Poe |
@@ -331,18 +346,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | occipital | Of or relating to the occiput. | Dexter |
 | pendejo | A stupid person. | Dexter |
 | tableau | A group of people attractively arranged (as if in a painting). | Dexter, The Importance of Being Earnest |
-| excision | The omission that is made when an editorial change shortens a written passage. | Dexter |
-| cathartic | Emotionally purging. | Dexter |
-| centigrade | Of or relating to a temperature scale on which the freezing point of water is 0 degrees and the boiling point  | Dexter |
-| stupendously | To a stupendous degree. | Dexter |
-| botch | Make a mess of, destroy or ruin. | Dexter |
-| stipple | Engrave by means of dots and flicks. | Dexter, Poems of Gerard Manley Hopkins |
-| vaunt | Extravagant self-praise. | Dexter, Poems of Gerard Manley Hopkins |
-| onscreen | As seen on a screen (as of television, film, or computer) rather than in real life. | Batman Begins, South Park |
-| sensuous | Taking delight in beauty. | Batman Begins, The Great Gatsby |
-| smolder | Burn slowly and without a flame. | Batman Begins |
-| nearsighted | Unable to see distant objects clearly. | Batman Begins |
-| accessorize | To furnish with accessories. | Batman Begins |
-| dolor | (poetry) painful grief. | Batman Begins |
-| galvanize | To stimulate to action. | Batman Begins |
-| simpatico | Having a compatible temperament or pleasing qualities. | Batman Begins |
