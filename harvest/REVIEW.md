@@ -1,4 +1,4 @@
-# Word review (2026-12-15)
+# Word review (2026-12-16)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
@@ -8,9 +8,9 @@ decides, so nothing waits for a person.
 - **Approved:** 4727 words (3548 confirmed by both dictionaries)
 - **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18931
-- **Already in the game, or only in books:** 10176 (these still get cross-references)
-- **Words used in more than one show:** 2145
+- **Rejected:** 18936
+- **Already in the game, or only in books:** 10175 (these still get cross-references)
+- **Words used in more than one show:** 2146
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -170,16 +170,16 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4958 |
-| not in either dictionary (made up, a name or a typo) | 3553 |
-| fragment of a longer word or a contraction | 3061 |
+| an everyday word with a prefix or suffix | 4959 |
+| not in either dictionary (made up, a name or a typo) | 3554 |
+| fragment of a longer word or a contraction | 3062 |
 | everyday word | 2734 |
 | not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 726 |
+| not an English word (foreign or a name) | 727 |
 | an everyday object, animal or food | 509 |
 | only heard in lines with swearing | 421 |
 | rude or upsetting meaning | 370 |
-| rude or upsetting | 277 |
+| rude or upsetting | 278 |
 | a name, not a word | 129 |
 | a misspelling, abbreviation or contraction | 89 |
 | marked vulgar or offensive in Wiktionary | 77 |

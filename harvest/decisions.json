@@ -8823,7 +8823,7 @@
 "d":"rejected",
 "w":"awkwafina",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "awkwardness":{
 "d":"rejected",
@@ -16479,7 +16479,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":5
+"n":6
 },
 "boogle":{
 "d":"rejected",
@@ -44047,6 +44047,12 @@
 "w":"elocution",
 "r":"already in the game (built-in)"
 },
+"elodie":{
+"d":"rejected",
+"w":"elodie",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "eloise":{
 "d":"rejected",
 "w":"eloise",
@@ -48800,7 +48806,7 @@
 "day":"2026-11-10",
 "first":"2026-11-09",
 "r":"two dictionaries agree",
-"n":2
+"n":3
 },
 "facilis":{
 "d":"exists",
@@ -51345,9 +51351,10 @@
 "n":4
 },
 "figurehead":{
-"d":"exists",
+"d":"rejected",
 "w":"figurehead",
-"r":"only in books (used for cross-references)"
+"r":"an everyday word with a prefix or suffix",
+"n":2
 },
 "figurine":{
 "d":"rejected",
@@ -53171,7 +53178,7 @@
 "d":"rejected",
 "w":"florian",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "florid":{
 "d":"approved",
@@ -65711,7 +65718,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":3
+"n":4
 },
 "hallucination":{
 "d":"approved",
@@ -66725,6 +66732,12 @@
 "w":"harmonica",
 "r":"an everyday object, animal or food",
 "n":3
+},
+"harmonie":{
+"d":"rejected",
+"w":"harmonie",
+"r":"not an English word (foreign or a name)",
+"n":1
 },
 "harmoniously":{
 "d":"rejected",
@@ -79992,7 +80005,7 @@
 "d":"rejected",
 "w":"jayden",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "jayla":{
 "d":"rejected",
@@ -87227,7 +87240,7 @@
 "d":"rejected",
 "w":"kunal",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":1
+"n":2
 },
 "kunda":{
 "d":"rejected",
@@ -134186,7 +134199,7 @@
 "d":"rejected",
 "w":"rediscover",
 "r":"an everyday word with a prefix or suffix",
-"n":2
+"n":3
 },
 "redistribute":{
 "d":"rejected",
@@ -139290,7 +139303,7 @@
 "d":"rejected",
 "w":"ronny",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":2
+"n":3
 },
 "ronson":{
 "d":"rejected",
@@ -169988,7 +170001,7 @@
 "day":"2026-11-12",
 "first":"2026-11-11",
 "r":"two dictionaries agree",
-"n":3
+"n":4
 },
 "triumph":{
 "d":"rejected",
@@ -174079,7 +174092,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"Wiktionary only",
-"n":1
+"n":2
 },
 "unflinching":{
 "d":"approved",
