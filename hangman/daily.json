@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -388,6 +388,16 @@
    "scope": "week",
    "views": 295929,
    "year": "2026"
+  },
+  "2026-12-20": {
+   "w": "chaperone",
+   "line": "Wait a minute. I was supposed to be your <mark>chaperone</mark>... but now I'm drunk.",
+   "src": "Euphoria",
+   "kind": "tv",
+   "rank": 13,
+   "scope": "year",
+   "views": 6605936,
+   "year": "2019"
   }
  }
 }

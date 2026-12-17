@@ -1,16 +1,16 @@
-# Word review (2026-12-16)
+# Word review (2026-12-17)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4727 words (3548 confirmed by both dictionaries)
-- **Settled by a tie-break:** 102 (listed below if you want to spot-check them)
+- **Approved:** 4736 words (3554 confirmed by both dictionaries)
+- **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18936
-- **Already in the game, or only in books:** 10175 (these still get cross-references)
-- **Words used in more than one show:** 2146
+- **Rejected:** 18968
+- **Already in the game, or only in books:** 10172 (these still get cross-references)
+- **Words used in more than one show:** 2158
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,6 +21,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace, X-Men
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
@@ -28,7 +29,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
-- **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
@@ -143,6 +143,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | psst | Used to call animals. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | rarefy | Lessen the density or solidity of. | Wiktionary's wording only repeats the word, so it uses WordNet's meaning |
 | rejuvenation | The process of rendering young again. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
+| sapiens | A member of this species; a human being. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | scrawny | Malnourished and weak. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | shrivel | To become wrinkled. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | siamese | Of or relating to or characteristic of Thailand or its people. | only WordNet has it, so it uses WordNet's meaning |
@@ -170,14 +171,14 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4959 |
-| not in either dictionary (made up, a name or a typo) | 3554 |
-| fragment of a longer word or a contraction | 3062 |
-| everyday word | 2734 |
+| an everyday word with a prefix or suffix | 4964 |
+| not in either dictionary (made up, a name or a typo) | 3568 |
+| fragment of a longer word or a contraction | 3070 |
+| everyday word | 2737 |
 | not a whole word in the quote | 1915 |
 | not an English word (foreign or a name) | 727 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 421 |
+| only heard in lines with swearing | 423 |
 | rude or upsetting meaning | 370 |
 | rude or upsetting | 278 |
 | a name, not a word | 129 |
@@ -196,6 +197,15 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| jagoff | An irritating, inept, or repugnant person. | Heat |
+| kamala | A small or medium-sized tree (Mallotus philippensis) in the spurge family, found in Asia and Australia. | The Marvels |
+| annihilator | A total destroyer. | The Marvels |
+| introspective | Given to examining own sensory and perceptual experiences. | Poems by Emily Dickinson, X-Men |
+| twinsies | Twins, or two people or things that are more or less identical. | The Marvels |
+| entangle | Entrap. | The Marvels, The Works of Edgar Allan Poe |
+| titular | Of or relating to a legal title to something. | Lady Bird, South Park |
+| penologist | A person who studies the theory and practice of prison management. | Heat |
+| shrift | The act of being shriven. | X-Men |
 | thanklessly | In a thankless manner, ungratefully. | Loki |
 | selfcongratulatory | Being in the nature of self-congratulation. | Loki |
 | clinker | A hard brick used as a paving stone. | A Christmas Story |
@@ -337,12 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | gesundheit | Said to someone who has just sneezed. | How the Grinch Stole Christmas, It's a Wonderful Life, QI |
 | enquire | Inquire about. | Pride and Prejudice |
 | petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |
-| reticular | Resembling or forming a network. | Dexter |
-| skelter | A gravity-based device used to store and rotate round food and drink in a first-in-first-out manner. | Dexter |
-| woodchipper | A machine for reducing wood to woodchips. | Dexter |
-| strangulation | The act of suffocating (someone) by constricting the windpipe. | Dexter |
-| catechism | A series of question put to an individual (such as a political candidate) to elicit their views. | Dexter, The Works of Edgar Allan Poe |
-| exsanguination | Bloodletting. | Dexter |
-| occipital | Of or relating to the occiput. | Dexter |
-| pendejo | A stupid person. | Dexter |
-| tableau | A group of people attractively arranged (as if in a painting). | Dexter, The Importance of Being Earnest |
