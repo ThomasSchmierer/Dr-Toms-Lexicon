@@ -87,8 +87,8 @@
   "Firefly (TV series)": "2026-11-10",
   "Godzilla Minus Zero": "2026-12-02",
   "VisionQuest": "2026-11-25",
-  "Clayface (film)": "2026-12-11",
-  "Wildwood (film)": "2026-12-11",
+  "Clayface (film)": "2026-12-18",
+  "Wildwood (film)": "2026-12-18",
   "XXX (2002 film)": "2026-12-16",
   "Godzilla Minus One": "2026-11-18",
   "Resident Evil (2026 film)": "2026-11-18",
@@ -343,7 +343,7 @@
   "The Happening (2008 film)": "2026-11-25",
   "Easy Rider": "2026-11-25",
   "Ebenezer (2026 film)": "2026-12-17",
-  "I Play Rocky": "2026-12-10",
+  "I Play Rocky": "2026-12-18",
   "Focker in-Law": "2026-11-26",
   "Hexed (2026 film)": "2026-12-10",
   "A History of Violence (film)": "2026-11-26",
@@ -424,7 +424,11 @@
   "The Marvels": "2026-12-17",
   "X-Men (film)": "2026-12-17",
   "Lady Bird (film)": "2026-12-17",
-  "Heat (1995 film)": "2026-12-17"
+  "Heat (1995 film)": "2026-12-17",
+  "The Body (TV series)": "2026-12-18",
+  "Iron Man (2008 film)": "2026-12-18",
+  "Eternals (film)": "2026-12-18",
+  "The Departed": "2026-12-18"
  },
  "books": {
   "844": "2026-11-06",

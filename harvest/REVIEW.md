@@ -1,16 +1,16 @@
-# Word review (2026-12-17)
+# Word review (2026-12-18)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4736 words (3554 confirmed by both dictionaries)
+- **Approved:** 4738 words (3556 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 18968
+- **Rejected:** 19003
 - **Already in the game, or only in books:** 10172 (these still get cross-references)
-- **Words used in more than one show:** 2158
+- **Words used in more than one show:** 2160
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -171,22 +171,22 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4964 |
-| not in either dictionary (made up, a name or a typo) | 3568 |
-| fragment of a longer word or a contraction | 3070 |
-| everyday word | 2737 |
-| not a whole word in the quote | 1915 |
-| not an English word (foreign or a name) | 727 |
+| an everyday word with a prefix or suffix | 4972 |
+| not in either dictionary (made up, a name or a typo) | 3579 |
+| fragment of a longer word or a contraction | 3076 |
+| everyday word | 2741 |
+| not a whole word in the quote | 1916 |
+| not an English word (foreign or a name) | 728 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 423 |
+| only heard in lines with swearing | 424 |
 | rude or upsetting meaning | 370 |
-| rude or upsetting | 278 |
+| rude or upsetting | 279 |
 | a name, not a word | 129 |
 | a misspelling, abbreviation or contraction | 89 |
-| marked vulgar or offensive in Wiktionary | 77 |
+| marked vulgar or offensive in Wiktionary | 78 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 34 |
-| too obscure to check in either dictionary | 17 |
+| too obscure to check in either dictionary | 18 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
 | everyday word with many meanings | 1 |
@@ -197,6 +197,8 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| embue | To wet or stain an object completely with some physical quality. | Eternals |
+| animatronics | The construction of robots to look like animals (developed for Disneyland). | Iron Man |
 | jagoff | An irritating, inept, or repugnant person. | Heat |
 | kamala | A small or medium-sized tree (Mallotus philippensis) in the spurge family, found in Asia and Australia. | The Marvels |
 | annihilator | A total destroyer. | The Marvels |
@@ -345,5 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | amiable | Disposed to please. | Pride and Prejudice |
 | skimp | Work hastily or carelessly; deal with inadequately and superficially. | How to Train Your Dragon, It's a Wonderful Life |
 | gesundheit | Said to someone who has just sneezed. | How the Grinch Stole Christmas, It's a Wonderful Life, QI |
-| enquire | Inquire about. | Pride and Prejudice |
-| petechial | Characterized by, pertaining to, or resembling petechiae (small, nonraised haemorrhages on the skin). | Dexter |

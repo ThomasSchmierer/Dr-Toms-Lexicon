@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -398,6 +398,16 @@
    "scope": "year",
    "views": 6605936,
    "year": "2019"
+  },
+  "2026-12-21": {
+   "w": "gargle",
+   "line": "Ugh, brush your teeth. What'd you, <mark>gargle</mark> diarrhea...",
+   "src": "Marty Supreme",
+   "kind": "film",
+   "rank": 14,
+   "scope": "year",
+   "views": 6262972,
+   "year": "2025"
   }
  }
 }
