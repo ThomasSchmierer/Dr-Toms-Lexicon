@@ -5836,7 +5836,7 @@
 "d":"rejected",
 "w":"antonia",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":2
+"n":3
 },
 "antro":{
 "d":"exists",
@@ -40679,6 +40679,12 @@
 "r":"everyday word",
 "n":1
 },
+"dreykov":{
+"d":"rejected",
+"w":"dreykov",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "dribble":{
 "seq":910,
 "day":"2026-11-10",
@@ -73237,7 +73243,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":2
+"n":3
 },
 "hysteresis":{
 "d":"approved",
@@ -102170,6 +102176,12 @@
 "r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
+"melina":{
+"d":"rejected",
+"w":"melina",
+"r":"not an English word (foreign or a name)",
+"n":1
+},
 "mellbe":{
 "d":"exists",
 "w":"mellbe",
@@ -116640,6 +116652,12 @@
 "d":"rejected",
 "w":"ohmygod",
 "r":"a misspelling, abbreviation or contraction",
+"n":1
+},
+"oho-kay":{
+"d":"rejected",
+"w":"oho-kay",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "ohoho":{
@@ -139437,6 +139455,12 @@
 "w":"romancer",
 "r":"only in books (used for cross-references)"
 },
+"romanoff":{
+"d":"rejected",
+"w":"romanoff",
+"r":"an everyday word with a prefix or suffix",
+"n":1
+},
 "romantical":{
 "d":"rejected",
 "w":"romantical",
@@ -150179,7 +150203,7 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":4
+"n":6
 },
 "slough":{
 "d":"rejected",
@@ -157005,7 +157029,7 @@
 "day":"2026-11-11",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
-"n":4
+"n":5
 },
 "subjugation":{
 "d":"approved",
@@ -165286,7 +165310,7 @@
 "d":"rejected",
 "w":"thaddeus",
 "r":"not in either dictionary (made up, a name or a typo)",
-"n":2
+"n":3
 },
 "thaedus":{
 "d":"rejected",
@@ -186439,7 +186463,7 @@
 "d":"rejected",
 "w":"yelena",
 "r":"not an English word (foreign or a name)",
-"n":2
+"n":3
 },
 "yella":{
 "d":"rejected",

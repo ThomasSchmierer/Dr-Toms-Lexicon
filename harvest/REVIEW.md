@@ -1,4 +1,4 @@
-# Word review (2026-12-18)
+# Word review (2026-12-19)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
@@ -8,7 +8,7 @@ decides, so nothing waits for a person.
 - **Approved:** 4738 words (3556 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19003
+- **Rejected:** 19007
 - **Already in the game, or only in books:** 10172 (these still get cross-references)
 - **Words used in more than one show:** 2160
 
@@ -171,12 +171,12 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4972 |
-| not in either dictionary (made up, a name or a typo) | 3579 |
+| an everyday word with a prefix or suffix | 4973 |
+| not in either dictionary (made up, a name or a typo) | 3581 |
 | fragment of a longer word or a contraction | 3076 |
 | everyday word | 2741 |
 | not a whole word in the quote | 1916 |
-| not an English word (foreign or a name) | 728 |
+| not an English word (foreign or a name) | 729 |
 | an everyday object, animal or food | 509 |
 | only heard in lines with swearing | 424 |
 | rude or upsetting meaning | 370 |

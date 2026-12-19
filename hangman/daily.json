@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -408,6 +408,16 @@
    "scope": "year",
    "views": 6262972,
    "year": "2025"
+  },
+  "2026-12-22": {
+   "w": "eavesdrop",
+   "line": "So gay to be <mark>eavesdropping</mark> like that.",
+   "src": "The Body",
+   "kind": "tv",
+   "rank": 4,
+   "scope": "week",
+   "views": 219392,
+   "year": ""
   }
  }
 }
