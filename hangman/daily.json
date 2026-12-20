@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -418,6 +418,16 @@
    "scope": "week",
    "views": 219392,
    "year": ""
+  },
+  "2026-12-23": {
+   "w": "squink",
+   "line": "Get up, <mark>squink</mark>.",
+   "src": "Masters of the Universe",
+   "kind": "film",
+   "rank": 18,
+   "scope": "year",
+   "views": 5037569,
+   "year": "2026"
   }
  }
 }

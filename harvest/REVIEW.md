@@ -1,16 +1,16 @@
-# Word review (2026-12-19)
+# Word review (2026-12-20)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4738 words (3556 confirmed by both dictionaries)
+- **Approved:** 4743 words (3558 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19007
+- **Rejected:** 19016
 - **Already in the game, or only in books:** 10172 (these still get cross-references)
-- **Words used in more than one show:** 2160
+- **Words used in more than one show:** 2161
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,9 +21,9 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace, X-Men
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
-- **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
@@ -171,14 +171,14 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4973 |
-| not in either dictionary (made up, a name or a typo) | 3581 |
-| fragment of a longer word or a contraction | 3076 |
-| everyday word | 2741 |
+| an everyday word with a prefix or suffix | 4976 |
+| not in either dictionary (made up, a name or a typo) | 3584 |
+| fragment of a longer word or a contraction | 3078 |
+| everyday word | 2743 |
 | not a whole word in the quote | 1916 |
 | not an English word (foreign or a name) | 729 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 424 |
+| only heard in lines with swearing | 423 |
 | rude or upsetting meaning | 370 |
 | rude or upsetting | 279 |
 | a name, not a word | 129 |
@@ -197,6 +197,11 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| zillah | A district or local division, as of a province, in India. | Wuthering Heights |
+| geegaw | A showy trifle, a toy; a showy trinket, ornament or decoration. | Wuthering Heights |
+| goodheartedness | The quality of being goodhearted. | Wuthering Heights |
+| spinsterhood | The state of being a spinster (usually an elderly unmarried woman). | Wuthering Heights |
+| unrevenged | Not revenged. | Wuthering Heights |
 | embue | To wet or stain an object completely with some physical quality. | Eternals |
 | animatronics | The construction of robots to look like animals (developed for Disneyland). | Iron Man |
 | jagoff | An irritating, inept, or repugnant person. | Heat |
@@ -342,8 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | slo-mo | To move in, or as if in, slow motion. | P-Valley |
 | unsociable | Not inclined to society or companionship. | Pride and Prejudice |
 | elopement | The act of running away with a lover (usually to get married). | Pride and Prejudice, The Lady with the Dog and Other Stories |
-| sequined | Covered with beads or jewels or sequins. | Die Hard |
-| taciturn | Habitually reserved and uncommunicative. | Pride and Prejudice |
-| amiable | Disposed to please. | Pride and Prejudice |
-| skimp | Work hastily or carelessly; deal with inadequately and superficially. | How to Train Your Dragon, It's a Wonderful Life |
-| gesundheit | Said to someone who has just sneezed. | How the Grinch Stole Christmas, It's a Wonderful Life, QI |
