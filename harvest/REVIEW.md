@@ -1,16 +1,16 @@
-# Word review (2026-12-20)
+# Word review (2026-12-21)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4743 words (3558 confirmed by both dictionaries)
+- **Approved:** 4744 words (3559 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19016
+- **Rejected:** 19036
 - **Already in the game, or only in books:** 10172 (these still get cross-references)
-- **Words used in more than one show:** 2161
+- **Words used in more than one show:** 2162
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -29,14 +29,15 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
+- **leper**: Ben-Hur, Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Fog, The Golden Girls, The Thick of It, Veep
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Sonic the Hedgehog, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Nosferatu, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
-- **leper**: Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Fog, The Golden Girls, The Thick of It, Veep
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
+- **distasteful**: Boston Legal, Chicago Med, Frank Herbert's Children of Dune, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
 - **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
@@ -46,7 +47,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **dement**: Batman Begins, Dexter, Futurama, Gilmore Girls, Harry Potter and the Goblet of Fire, Homeland, Loki, Malcolm in the Middle, The Man in the High Castle, The Sopranos
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
-- **distasteful**: Boston Legal, Chicago Med, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
 - **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
@@ -171,17 +171,17 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4976 |
-| not in either dictionary (made up, a name or a typo) | 3584 |
-| fragment of a longer word or a contraction | 3078 |
-| everyday word | 2743 |
+| an everyday word with a prefix or suffix | 4980 |
+| not in either dictionary (made up, a name or a typo) | 3591 |
+| fragment of a longer word or a contraction | 3083 |
+| everyday word | 2745 |
 | not a whole word in the quote | 1916 |
-| not an English word (foreign or a name) | 729 |
+| not an English word (foreign or a name) | 732 |
 | an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 423 |
+| only heard in lines with swearing | 421 |
 | rude or upsetting meaning | 370 |
 | rude or upsetting | 279 |
-| a name, not a word | 129 |
+| a name, not a word | 130 |
 | a misspelling, abbreviation or contraction | 89 |
 | marked vulgar or offensive in Wiktionary | 78 |
 | body part | 51 |
@@ -197,6 +197,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| charioteer | The driver of a chariot. | Ben-Hur |
 | zillah | A district or local division, as of a province, in India. | Wuthering Heights |
 | geegaw | A showy trifle, a toy; a showy trinket, ornament or decoration. | Wuthering Heights |
 | goodheartedness | The quality of being goodhearted. | Wuthering Heights |
@@ -346,4 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | benight | Overtake with darkness or night. | The Man Who Would Be King |
 | slo-mo | To move in, or as if in, slow motion. | P-Valley |
 | unsociable | Not inclined to society or companionship. | Pride and Prejudice |
-| elopement | The act of running away with a lover (usually to get married). | Pride and Prejudice, The Lady with the Dog and Other Stories |
