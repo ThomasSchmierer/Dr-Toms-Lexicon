@@ -1,16 +1,16 @@
-# Word review (2026-12-21)
+# Word review (2026-12-22)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4744 words (3559 confirmed by both dictionaries)
+- **Approved:** 4759 words (3572 confirmed by both dictionaries)
 - **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19036
-- **Already in the game, or only in books:** 10172 (these still get cross-references)
-- **Words used in more than one show:** 2162
+- **Rejected:** 19113
+- **Already in the game, or only in books:** 10165 (these still get cross-references)
+- **Words used in more than one show:** 2176
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,9 +21,9 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Millennium, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace, X-Men
-- **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
@@ -41,8 +41,10 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
+- **flaunt**: Euphoria, Millennium, Peep Show, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Steven Universe, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
 - **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, Nosferatu, South Park, Star Trek: The Next Generation, The Simpsons, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
 - **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
+- **cower**: American Horror Story, Dawson's Creek, Game of Thrones, Malcolm in the Middle, Millennium, Mrs Dalloway, The Great Gatsby, The Newsroom, The West Wing, Yes, Minister
 - **scoff**: Frankenstein, Frasier, Gilmore Girls, Invincible, QI, Spaced, Star Trek: The Next Generation, The Thick of It, The Works of Edgar Allan Poe, VisionQuest
 - **dement**: Batman Begins, Dexter, Futurama, Gilmore Girls, Harry Potter and the Goblet of Fire, Homeland, Loki, Malcolm in the Middle, The Man in the High Castle, The Sopranos
 - **chafe**: Heroes, House of the Dragon, Mrs Dalloway, Poems by Emily Dickinson, QI, The Death of Stalin, The Great Gatsby, The Importance of Being Earnest, The Mentalist, The Works of Edgar Allan Poe
@@ -54,8 +56,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **sicko**: Boston Legal, Futurama, How the Grinch Stole Christmas, Sonic the Hedgehog 2, South Park, The Amazing Digital Circus, The Invite, The Simpsons, The Thick of It, Will Trent
 - **stifle**: A Doll's House, American Horror Story, Futurama, Gilmore Girls, Loki, South Park, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 - **whimper**: Blade Runner, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
-- **presumptuous**: Bridgerton, Cape Fear, Columbo, Game of Thrones, Poems by Emily Dickinson, Stranger Things, The Great Gatsby, The Importance of Being Earnest, The Rocky Horror Picture Show, The Simpsons
-- **unfathomable**: 28 Years Later, A Doll's House, Annihilation, Doctor Strange in the Multiverse of Madness, Poems of Gerard Manley Hopkins, South Park, The Crown, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -171,18 +171,18 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 4980 |
-| not in either dictionary (made up, a name or a typo) | 3591 |
-| fragment of a longer word or a contraction | 3083 |
-| everyday word | 2745 |
+| an everyday word with a prefix or suffix | 5010 |
+| not in either dictionary (made up, a name or a typo) | 3607 |
+| fragment of a longer word or a contraction | 3098 |
+| everyday word | 2751 |
 | not a whole word in the quote | 1916 |
-| not an English word (foreign or a name) | 732 |
-| an everyday object, animal or food | 509 |
-| only heard in lines with swearing | 421 |
-| rude or upsetting meaning | 370 |
+| not an English word (foreign or a name) | 735 |
+| an everyday object, animal or food | 510 |
+| only heard in lines with swearing | 423 |
+| rude or upsetting meaning | 373 |
 | rude or upsetting | 279 |
 | a name, not a word | 130 |
-| a misspelling, abbreviation or contraction | 89 |
+| a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 78 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 34 |
@@ -197,6 +197,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| hyoid | A U-shaped bone at the base of the tongue that supports the tongue muscles. | Millennium |
+| credulous | Disposed to believe on little evidence. | Millennium |
+| sirrah | Formerly a contemptuous term of address to an inferior man or boy; often used in anger. | Millennium, Poems |
+| superfluous | More than is needed, desired, or required. | Millennium, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| vulgarian | A vulgar person (especially someone who makes a vulgar display of wealth). | The Holdovers |
+| wabbit | A rabbit. | Scrooged |
+| abominable | Unequivocally detestable. | Millennium, The Lady with the Dog and Other Stories |
+| gregarious | (of animals) tending to form a group with others of the same species. | Millennium |
+| liege | A person holding a fief; a person who owes allegiance and service to a feudal lord. | Millennium |
+| abductor | Someone who unlawfully seizes and detains a victim (usually for ransom). | Millennium |
+| dissipate | To cause to separate and go in different directions. | Millennium, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| matriarchal | Characteristic of a matriarchy. | Fantastic Four |
+| lollop | Walk clumsily and with a bounce. | Chitty Chitty Bang Bang |
+| whackjob | A crazy, possibly dangerous, person. | Guardians of the Galaxy Vol. 3 |
+| phantasmagorical | Characterized by fantastic imagery and incongruous juxtapositions; --J.C.Powys. | Chitty Chitty Bang Bang |
 | charioteer | The driver of a chariot. | Ben-Hur |
 | zillah | A district or local division, as of a province, in India. | Wuthering Heights |
 | geegaw | A showy trifle, a toy; a showy trinket, ornament or decoration. | Wuthering Heights |
@@ -332,18 +347,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | plasmapheresis | Plasma is separated from whole blood and the rest is returned to the donor. | Chicago Med |
 | imitative | Marked by or given to imitation. | Chicago Med |
 | mitral | Of or relating to or located in or near the mitral valve. | Chicago Med |
-| amnestic | Of or relating to or caused by amnesia. | Chicago Med |
-| dissociative | Tending to produce dissociation. | Chicago Med |
-| pathologic | Caused by or altered by or manifesting disease or pathology. | Chicago Med |
-| triazolam | A form of benzodiazepine (trade name Halcion) frequently prescribed as a sleeping pill; usually given to peopl | Chicago Med |
-| endogenous | Derived or originating internally. | Chicago Med |
-| heebie-jeebies | Extreme nervousness. | How the Grinch Stole Christmas |
-| ligation | (surgery) tying a duct or blood vessel with a ligature (as to prevent bleeding during surgery). | Chicago Med |
-| laryngospasm | A closure of the larynx that blocks the passage of air to the lungs. | Chicago Med |
-| litigate | Engage in legal proceedings. | You Can See Everything |
-| industriously | In an industrious manner. | Pride and Prejudice |
-| unmitigated | Not diminished or moderated in intensity or severity; sometimes used as an intensifier. | Poems of Gerard Manley Hopkins, Pride and Prejudice, The Vicar of Dibley |
-| rajah | A prince or king in India. | The Great Gatsby, The Man Who Would Be King |
-| benight | Overtake with darkness or night. | The Man Who Would Be King |
-| slo-mo | To move in, or as if in, slow motion. | P-Valley |
-| unsociable | Not inclined to society or companionship. | Pride and Prejudice |

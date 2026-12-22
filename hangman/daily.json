@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -437,6 +437,16 @@
    "rank": 19,
    "scope": "year",
    "views": 4825886,
+   "year": "2026"
+  },
+  "2026-12-25": {
+   "w": "rascally",
+   "line": "…imagined, and has done me many a <mark>rascally</mark> turn.",
+   "src": "Wuthering Heights",
+   "kind": "film",
+   "rank": 23,
+   "scope": "year",
+   "views": 4579084,
    "year": "2026"
   }
  }
