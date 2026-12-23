@@ -1,18 +1,14 @@
-# Last night's harvest (2026-12-22)
+# Last night's harvest (2026-12-23)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| You Can See Everything | 1 | 20 | [you-can-see-everything.csv](you-can-see-everything.csv) |
-| Thunderbolts* | 1 | 24 | [thunderbolts.csv](thunderbolts.csv) |
-| Home Alone | 1 | 26 | [home-alone.csv](home-alone.csv) |
-| Rocky (film) | 2 | 19 | [rocky-film.csv](rocky-film.csv) |
-| Strike (TV series) | 1 | 3 | [strike-tv-series.csv](strike-tv-series.csv) |
-| Millennium (TV series) | 1 | 104 | [millennium-tv-series.csv](millennium-tv-series.csv) |
-| The Santa Clause | 1 | 3 | [the-santa-clause.csv](the-santa-clause.csv) |
-| The Holdovers | 1 | 22 | [the-holdovers.csv](the-holdovers.csv) |
-| Chitty Chitty Bang Bang | 1 | 25 | [chitty-chitty-bang-bang.csv](chitty-chitty-bang-bang.csv) |
-| Fantastic Four (2005 film) | 1 | 32 | [fantastic-four-2005-film.csv](fantastic-four-2005-film.csv) |
-| Guardians of the Galaxy Vol. 3 | 1 | 17 | [guardians-of-the-galaxy-vol-3.csv](guardians-of-the-galaxy-vol-3.csv) |
-| Scrooged | 1 | 16 | [scrooged.csv](scrooged.csv) |
+| The Odyssey (2026 film) | 1 | 23 | [the-odyssey-2026-film.csv](the-odyssey-2026-film.csv) |
+| Obsession (2025 film) | 1 | 21 | [obsession-2025-film.csv](obsession-2025-film.csv) |
+| XXX (2002 film) | 1 | 16 | [xxx-2002-film.csv](xxx-2002-film.csv) |
+| The Gilded Age (TV series) | 1 | 24 | [the-gilded-age-tv-series.csv](the-gilded-age-tv-series.csv) |
+| The Angry Birds Movie 3 | 1 | 6 | [the-angry-birds-movie-3.csv](the-angry-birds-movie-3.csv) |
+| The Witch (2015 film) | 1 | 53 | [the-witch-2015-film.csv](the-witch-2015-film.csv) |
+| Jumanji (1995 film) | 1 | 41 | [jumanji-1995-film.csv](jumanji-1995-film.csv) |
+| Empire of the Sun | 1 | 6 | [empire-of-the-sun.csv](empire-of-the-sun.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).

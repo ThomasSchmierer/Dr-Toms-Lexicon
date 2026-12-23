@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -448,6 +448,16 @@
    "scope": "year",
    "views": 4579084,
    "year": "2026"
+  },
+  "2026-12-26": {
+   "w": "beguile",
+   "line": "…He charms this three-headed dog, Cerberus. He <mark>beguiles</mark> Hades until finally... he's allowed to take…",
+   "src": "Hamnet",
+   "kind": "film",
+   "rank": 24,
+   "scope": "year",
+   "views": 4478823,
+   "year": "2025"
   }
  }
 }
