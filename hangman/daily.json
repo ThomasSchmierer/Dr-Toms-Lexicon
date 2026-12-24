@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -458,6 +458,16 @@
    "scope": "year",
    "views": 4478823,
    "year": "2025"
+  },
+  "2026-12-27": {
+   "w": "immobilize",
+   "line": "…The most important of all predators. They <mark>immobilize</mark> and feed on the weak, bringing balance…",
+   "src": "Stranger Things",
+   "kind": "tv",
+   "rank": 25,
+   "scope": "year",
+   "views": 4469049,
+   "year": "2016"
   }
  }
 }

@@ -1,16 +1,16 @@
-# Word review (2026-12-23)
+# Word review (2026-12-24)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4768 words (3579 confirmed by both dictionaries)
-- **Settled by a tie-break:** 103 (listed below if you want to spot-check them)
+- **Approved:** 4784 words (3586 confirmed by both dictionaries)
+- **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19154
-- **Already in the game, or only in books:** 10159 (these still get cross-references)
-- **Words used in more than one show:** 2180
+- **Rejected:** 19293
+- **Already in the game, or only in books:** 10154 (these still get cross-references)
+- **Words used in more than one show:** 2189
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -24,6 +24,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Millennium, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace, X-Men
+- **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Good, the Bad and the Ugly, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, The Witch, Top Gear, VisionQuest
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
@@ -31,7 +32,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
 - **leper**: Ben-Hur, Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Fog, The Golden Girls, The Thick of It, Veep
-- **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
 - **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, Nosferatu, South Park, Star Trek: The Next Generation, The Simpsons, The Witch, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
@@ -39,6 +39,8 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Nosferatu, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
 - **flunk**: Breaking Bad, Buffy the Vampire Slayer, Community, Dawson's Creek, Frasier, Grey's Anatomy, M*A*S*H, Malcolm in the Middle, Spider-Man, The Golden Girls, The Simpsons
 - **distasteful**: Boston Legal, Chicago Med, Frank Herbert's Children of Dune, Game of Thrones, Poems of Gerard Manley Hopkins, Rumpole of the Bailey, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe, To Catch a Predator
+- **whimper**: Blade Runner, Dirty Harry, Doctor Strange in the Multiverse of Madness, Futurama, Game of Thrones, Grey's Anatomy, The Golden Girls, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, Top Gear
+- **snicker**: Game of Thrones, M*A*S*H, Mr. Bean, Studio 60 on the Sunset Strip, Sully, The Big Bang Theory, The Golden Girls, The Simpsons, The West Wing, Wings
 - **babble**: Cheers, Gilmore Girls, Harry Potter and the Goblet of Fire, Malcolm in the Middle, Poems of Gerard Manley Hopkins, Red Dwarf, Star Trek: The Next Generation, The Big Bang Theory, The Great Gatsby, The Witch
 - **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
@@ -54,8 +56,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
 - **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
 - **blurt**: A Christmas Story, Community, Futurama, Grey's Anatomy, Parks and Recreation, Pushing Daisies, The Great Gatsby, The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Simpsons
-- **sicko**: Boston Legal, Futurama, How the Grinch Stole Christmas, Sonic the Hedgehog 2, South Park, The Amazing Digital Circus, The Invite, The Simpsons, The Thick of It, Will Trent
-- **stifle**: A Doll's House, American Horror Story, Futurama, Gilmore Girls, Loki, South Park, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
 
 ## Settled by a tie-break
 
@@ -133,6 +133,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | nutso | Crazy, insane. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | objectification | The act or process of objectifying something intangible. | the dictionaries disagreed, so it uses Wiktionary's meaning for how the word is used in the quote |
 | octuplet | A group of eight things, particularly. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
+| oinker | Someone or something that oinks. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | onesie | Any of various one-piece attires. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
 | paleolithic | Of or relating to the second period of the Stone Age (following the eolithic). | only WordNet has it, so it uses WordNet's meaning |
 | perdu | Stationed in an exposed or hazardous position; hidden in ambush. Originally as sentinel perdu. | several meanings and the quote doesn't show which, so it uses Wiktionary's main one |
@@ -171,22 +172,22 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5020 |
-| not in either dictionary (made up, a name or a typo) | 3617 |
-| fragment of a longer word or a contraction | 3107 |
-| everyday word | 2758 |
-| not a whole word in the quote | 1916 |
-| not an English word (foreign or a name) | 738 |
+| an everyday word with a prefix or suffix | 5039 |
+| not in either dictionary (made up, a name or a typo) | 3670 |
+| fragment of a longer word or a contraction | 3133 |
+| everyday word | 2766 |
+| not a whole word in the quote | 1917 |
+| not an English word (foreign or a name) | 759 |
 | an everyday object, animal or food | 511 |
-| only heard in lines with swearing | 423 |
-| rude or upsetting meaning | 373 |
-| rude or upsetting | 279 |
-| a name, not a word | 131 |
+| only heard in lines with swearing | 425 |
+| rude or upsetting meaning | 376 |
+| rude or upsetting | 281 |
+| a name, not a word | 132 |
 | a misspelling, abbreviation or contraction | 90 |
-| marked vulgar or offensive in Wiktionary | 78 |
+| marked vulgar or offensive in Wiktionary | 79 |
 | body part | 51 |
-| a name (only capitalised in the dictionary) | 34 |
-| too obscure to check in either dictionary | 18 |
+| a name (only capitalised in the dictionary) | 35 |
+| too obscure to check in either dictionary | 19 |
 | only a spelling variant or form of another word | 5 |
 | a contraction | 2 |
 | everyday word with many meanings | 1 |
@@ -197,6 +198,22 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| debby | Like a debutante. | American Sniper |
+| signor | Used as an Italian courtesy title; can be prefixed to the name or used separately. | For a Few Dollars More |
+| indio | A member of one of various indigenous peoples in the Americas, Pacific, and East Asia formerly subject to Spai | For a Few Dollars More |
+| amass | Collect or gather. | The Good, the Bad and the Ugly |
+| oinker | Someone or something that oinks. | Dirty Harry |
+| ribeye | A run batted in. | Sully |
+| bivouac | Live in or as if in a tent. | The Good, the Bad and the Ugly, The Works of Edgar Allan Poe |
+| credential | A document attesting to the truth of certain stated facts. | Dirty Harry |
+| pano | A panoramic image. | For a Few Dollars More |
+| flyspeck | A tiny dark speck made by the excrement of a fly. | The Good, the Bad and the Ugly |
+| doo-wop | A genre (usually a cappella) of Black vocal-harmony music of the 1950s that evolved in New York City from gosp | Gran Torino |
+| dadgummed | . | Unforgiven |
+| shido | A minor penalty in judo. | Letters from Iwo Jima |
+| prowler | Someone who prowls or sneaks about; usually with unlawful intentions. | Dirty Harry |
+| nerine | Any of various plants of the genus Nerine, native to South Africa, used ornamentally, and toxic to many mammal | Invictus |
+| madge | The barn owl. | Play Misty for Me |
 | yestermorn | During the morning of yesterday; yesterday morning. | The Witch |
 | prithee | Please; used to make a question or request more polite or more forceful. | Poems by Emily Dickinson, The Witch |
 | impute | Attribute or credit to. | The Witch |
@@ -331,19 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | decryption | The activity of making clear or converting from code into plain text. | Chicago Med |
 | transcarbamylase | Any transferase that catalyzes the transfer of a carbamyl group. | Chicago Med |
 | pulsatility | The state or quality of being pulsatile. | Chicago Med |
-| self-flagellation | Self-punishment inflicted by whipping. | Chicago Med |
-| ketosis | An abnormal increase of ketone bodies in the blood as in diabetes mellitus. | Chicago Med |
-| somatic | Affecting or characteristic of the body as opposed to the mind or spirit. | Chicago Med |
-| coagulopathic | Of or relating to coagulopathy. | Chicago Med |
-| musketeer | A foot soldier armed with a musket. | Abbott Elementary |
-| gizzard | Thick-walled muscular pouch below the crop in many birds and reptiles for grinding food. | Get Him to the Greek, How the Grinch Stole Christmas |
-| sedative | Tending to soothe or tranquilize. | Chicago Med, Studio 60 on the Sunset Strip, The Great Gatsby |
-| germophobe | One who suffers from germophobia. | Chicago Med |
-| frazzle | Wear away by rubbing. | How the Grinch Stole Christmas |
-| flirtatious | Like a coquette. | You Can See Everything |
-| grinch | A person who is aggressively intent on ruining the Christmas holidays for others. | How the Grinch Stole Christmas, The Grinch |
-| thrombectomy | Surgical removal of a blood clot (thrombus) from a blood vessel. | Chicago Med |
-| benzo | A divalent radical formed by the removal of two adjacent hydrogen atoms from a benzene ring. | Chicago Med |
-| transcranial | Passing through the cranium. | Chicago Med |
-| abruption | An instance of sudden interruption. | Chicago Med |
-| loosey-goosey | Relaxed. | How the Grinch Stole Christmas |
