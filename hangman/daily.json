@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -468,6 +468,16 @@
    "scope": "year",
    "views": 4469049,
    "year": "2016"
+  },
+  "2026-12-28": {
+   "w": "deference",
+   "line": "…loyalty, perhaps, but not your willingness to give me <mark>deference</mark> in a time of war.",
+   "src": "House of the Dragon",
+   "kind": "tv",
+   "rank": 27,
+   "scope": "year",
+   "views": 4384293,
+   "year": ""
   }
  }
 }

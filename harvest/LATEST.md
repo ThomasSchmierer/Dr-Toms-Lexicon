@@ -1,26 +1,19 @@
-# Last night's harvest (2026-12-24)
+# Last night's harvest (2026-12-25)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| Ebenezer (2026 film) | 1 | 3 | [ebenezer-2026-film.csv](ebenezer-2026-film.csv) |
-| Unforgiven | 1 | 27 | [unforgiven.csv](unforgiven.csv) |
-| Gran Torino | 1 | 20 | [gran-torino.csv](gran-torino.csv) |
-| Million Dollar Baby | 1 | 12 | [million-dollar-baby.csv](million-dollar-baby.csv) |
-| The Good, the Bad and the Ugly | 1 | 22 | [the-good-the-bad-and-the-ugly.csv](the-good-the-bad-and-the-ugly.csv) |
-| Mystic River (film) | 1 | 8 | [mystic-river-film.csv](mystic-river-film.csv) |
-| Dirty Harry | 1 | 35 | [dirty-harry.csv](dirty-harry.csv) |
-| American Sniper (film) | 1 | 10 | [american-sniper-film.csv](american-sniper-film.csv) |
-| A Fistful of Dollars | 1 | 16 | [a-fistful-of-dollars.csv](a-fistful-of-dollars.csv) |
-| The Outlaw Josey Wales | 1 | 22 | [the-outlaw-josey-wales.csv](the-outlaw-josey-wales.csv) |
-| Play Misty for Me | 1 | 7 | [play-misty-for-me.csv](play-misty-for-me.csv) |
-| Letters from Iwo Jima | 1 | 22 | [letters-from-iwo-jima.csv](letters-from-iwo-jima.csv) |
-| Invictus (film) | 1 | 17 | [invictus-film.csv](invictus-film.csv) |
-| Sully (film) | 1 | 7 | [sully-film.csv](sully-film.csv) |
-| Red One (film) | 1 | 7 | [red-one-film.csv](red-one-film.csv) |
-| Sudden Impact | 1 | 20 | [sudden-impact.csv](sudden-impact.csv) |
-| Heartbreak Ridge | 1 | 18 | [heartbreak-ridge.csv](heartbreak-ridge.csv) |
-| High Plains Drifter | 1 | 5 | [high-plains-drifter.csv](high-plains-drifter.csv) |
-| In the Line of Fire | 1 | 9 | [in-the-line-of-fire.csv](in-the-line-of-fire.csv) |
-| For a Few Dollars More | 1 | 18 | [for-a-few-dollars-more.csv](for-a-few-dollars-more.csv) |
+| The Body (TV series) | 1 | 11 | [the-body-tv-series.csv](the-body-tv-series.csv) |
+| I Play Rocky | 1 | 7 | [i-play-rocky.csv](i-play-rocky.csv) |
+| Die Hard (film) | 1 | 15 | [die-hard-film.csv](die-hard-film.csv) |
+| Miracle on 34th Street (1994 film) | 1 | 4 | [miracle-on-34th-street-1994-film.csv](miracle-on-34th-street-1994-film.csv) |
+| Flags of Our Fathers (film) | 1 | 19 | [flags-of-our-fathers-film.csv](flags-of-our-fathers-film.csv) |
+| Magnum Force | 1 | 8 | [magnum-force.csv](magnum-force.csv) |
+| The Northman | 1 | 9 | [the-northman.csv](the-northman.csv) |
+| Four Christmases | 1 | 6 | [four-christmases.csv](four-christmases.csv) |
+| Die Hard 2: Die Harder | 1 | 8 | [die-hard-2-die-harder.csv](die-hard-2-die-harder.csv) |
+| Paddington in Peru | 1 | 6 | [paddington-in-peru.csv](paddington-in-peru.csv) |
+| Home Alone 4 | 1 | 11 | [home-alone-4.csv](home-alone-4.csv) |
+| Trouble with the Curve | 1 | 0 | [trouble-with-the-curve.csv](trouble-with-the-curve.csv) |
+| Changeling (film) | 1 | 10 | [changeling-film.csv](changeling-film.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).
