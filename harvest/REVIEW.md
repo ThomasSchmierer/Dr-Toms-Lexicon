@@ -1,16 +1,16 @@
-# Word review (2026-12-25)
+# Word review (2026-12-26)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4792 words (3591 confirmed by both dictionaries)
+- **Approved:** 4808 words (3602 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19327
-- **Already in the game, or only in books:** 10150 (these still get cross-references)
-- **Words used in more than one show:** 2194
+- **Rejected:** 19441
+- **Already in the game, or only in books:** 10140 (these still get cross-references)
+- **Words used in more than one show:** 2209
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,19 +21,19 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Northman, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Good, the Bad and the Ugly, The Santa Clause 2, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Millennium, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
 - **elude**: Blackadder, House of the Dragon, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Red Dwarf, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Day Today, The Great Gatsby, The Works of Edgar Allan Poe, Will & Grace, X-Men
-- **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Good, the Bad and the Ugly, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, The Witch, Top Gear, VisionQuest
+- **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos, Uncle Buck
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
+- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Harry Potter and the Philosopher's Stone, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
 - **euphemism**: Breaking Bad, Bunheads, Frasier, Heroes, House, Spaced, Star Trek: The Next Generation, The Big Bang Theory, The Day Today, The Gentlemen, The Great Gatsby, Wings
 - **leper**: Ben-Hur, Blackadder, Dawson's Creek, Poems of Gerard Manley Hopkins, Primetime, Seinfeld, The Crown, The Dark Knight, The Fog, The Golden Girls, The Thick of It, Veep
-- **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos
-- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **naught**: Casino Royale, Glass Onion: A Knives Out Mystery, House of the Dragon, Nosferatu, South Park, Star Trek: The Next Generation, The Simpsons, The Witch, The Works of Edgar Allan Poe, Top Gear, Yes, Minister
 - **imbecile**: Blackadder, Boston Legal, Buffy the Vampire Slayer, Game of Thrones, QI, Red Dwarf, Sonic the Hedgehog, Spider-Man, The Newsroom, The Works of Edgar Allan Poe, Top Gear
 - **insufferable**: Arrested Development, Buffy the Vampire Slayer, Frasier, Gilmore Girls, Grey's Anatomy, Nosferatu, Peep Show, The Big Bang Theory, The Lady with the Dog and Other Stories, The Rookie, The Works of Edgar Allan Poe
@@ -45,6 +45,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **babble**: Cheers, Gilmore Girls, Harry Potter and the Goblet of Fire, Malcolm in the Middle, Poems of Gerard Manley Hopkins, Red Dwarf, Star Trek: The Next Generation, The Big Bang Theory, The Great Gatsby, The Witch
 - **loathsome**: A Doll's House, Monty Python's Flying Circus, Nosferatu, Poems of Gerard Manley Hopkins, Seinfeld, Sonic the Hedgehog 3, The Lady with the Dog and Other Stories, The Simpsons, The Thick of It, The Works of Edgar Allan Poe
 - **clench**: America's Next Top Model, Get Him to the Greek, House, QI, The Avengers, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The West Wing, The Works of Edgar Allan Poe
+- **affront**: Ben-Hur, Buffy the Vampire Slayer, Grey's Anatomy, Poems by Emily Dickinson, The Gentlemen, The Great Gatsby, The Santa Clause 2, The Simpsons, The West Wing, The Works of Edgar Allan Poe
 - **erupt**: Buffy the Vampire Slayer, Fawlty Towers, Frasier, Futurama, Seinfeld, South Park, The Crown, The Golden Girls, The Simpsons, Top Gear
 - **flaunt**: Euphoria, Millennium, Peep Show, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Steven Universe, The Big Bang Theory, The Thick of It, The Works of Edgar Allan Poe
 - **murmur**: Chicago Med, M*A*S*H, Monty Python's Flying Circus, Mrs Dalloway, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Simpsons, The Works of Edgar Allan Poe
@@ -55,7 +56,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **vindictive**: America's Next Top Model, Boston Legal, Dawson's Creek, Oppenheimer, Peep Show, Red Dwarf, The Crown, The Golden Girls, The West Wing, Veep
 - **flinch**: Dawson's Creek, Grey's Anatomy, House, Malcolm in the Middle, Obsession, Poems of Gerard Manley Hopkins, The Crown, The Day Today, The Great Gatsby, The Handmaid's Tale
 - **squirm**: Dawson's Creek, Evil Dead Rise, Futurama, Interview with the Vampire, QI, Star Trek: The Next Generation, Steven Universe, The Lady with the Dog and Other Stories, The Simpsons, Twin Peaks
-- **cleave**: Dark, Gladiator, House, House of the Dragon, Poems of Gerard Manley Hopkins, Seinfeld, The Hunger Games, The Simpsons, The Works of Edgar Allan Poe, Top Gear
 
 ## Settled by a tie-break
 
@@ -172,17 +172,17 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5048 |
-| not in either dictionary (made up, a name or a typo) | 3683 |
-| fragment of a longer word or a contraction | 3139 |
-| everyday word | 2768 |
+| an everyday word with a prefix or suffix | 5071 |
+| not in either dictionary (made up, a name or a typo) | 3726 |
+| fragment of a longer word or a contraction | 3164 |
+| everyday word | 2774 |
 | not a whole word in the quote | 1917 |
-| not an English word (foreign or a name) | 761 |
-| an everyday object, animal or food | 512 |
-| only heard in lines with swearing | 424 |
+| not an English word (foreign or a name) | 769 |
+| an everyday object, animal or food | 513 |
+| only heard in lines with swearing | 430 |
 | rude or upsetting meaning | 376 |
-| rude or upsetting | 281 |
-| a name, not a word | 133 |
+| rude or upsetting | 282 |
+| a name, not a word | 134 |
 | a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 79 |
 | body part | 51 |
@@ -198,6 +198,22 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| pupal | Of the insects in the chrysalis (cocoon) or post larval stage. | Gremlins |
+| deagle | Desert Eagle (a type of pistol). | Gremlins |
+| tryna | Future modal indicating intent. | Harry Potter and the Philosopher's Stone |
+| snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Philosopher's Stone |
+| abominate | Find repugnant. | Meet Me in St. Louis |
+| meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| monopolize | Have and control fully and exclusively. | Meet Me in St. Louis, The Great Gatsby |
+| levitation | The phenomenon of a person or thing rising into the air by apparently supernatural means. | Harry Potter and the Philosopher's Stone |
+| ensnare | Take or catch as if in a snare or trap. | Harry Potter and the Philosopher's Stone |
+| fetter | Restrain with fetters. | A Christmas Carol, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| skag | Street names for heroin. | Uncle Buck |
+| hyphen | A punctuation mark (-) used between parts of a compound word or between the syllables of a word when the word  | Poems of Gerard Manley Hopkins, Uncle Buck |
+| quidditch | Muggle quidditch. | Harry Potter and the Philosopher's Stone |
+| mogwai | A kind of demon held to be harmful to humans. | Gremlins |
+| fib | Tell a relatively insignificant lie. | Meet Me in St. Louis |
+| conk | Informal term for the nose. | Gremlins |
 | astrakhan | The fur of young lambs. | Magnum Force |
 | amazement | The feeling that accompanies something extremely surprising. | The Importance of Being Earnest, The Lady with the Dog and Other Stories, The Northman, The Works of Edgar Allan Poe |
 | brutalizer | One who brutalizes. | Changeling |
@@ -254,7 +270,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | unrevenged | Not revenged. | Wuthering Heights |
 | embue | To wet or stain an object completely with some physical quality. | Eternals |
 | animatronics | The construction of robots to look like animals (developed for Disneyland). | Iron Man |
-| jagoff | An irritating, inept, or repugnant person. | Heat |
+| jagoff | An irritating, inept, or repugnant person. | Bad Santa, Heat |
 | kamala | A small or medium-sized tree (Mallotus philippensis) in the spurge family, found in Asia and Australia. | The Marvels |
 | annihilator | A total destroyer. | The Marvels |
 | introspective | Given to examining own sensory and perceptual experiences. | Poems by Emily Dickinson, X-Men |
@@ -332,19 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | embolization | A nonsurgical, minimally invasive procedure that affects the selective occlusion of blood vessels by purposely | Chicago Med |
 | credo | Any system of principles or beliefs. | Chicago Med, Peep Show, Poems of Gerard Manley Hopkins, Veep |
 | demyelination | Loss of the myelin covering of some nerve fibers resulting in their impaired function. | Chicago Med |
-| intubator | A person who performs intubation. | Chicago Med |
-| appendicitis | Inflammation of the vermiform appendix. | Chicago Med, The Great Gatsby |
-| microcephaly | An abnormally small head and underdeveloped brain. | Chicago Med |
-| contraindication | (medicine) a reason that makes it inadvisable to prescribe a particular drug or employ a particular procedure  | Chicago Med |
-| insufficiency | A lack of competence. | Chicago Med |
-| carboxyhemoglobin | The stable complex of carbon monoxide with hemoglobin; it prevents the normal complexing with oxygen and thus  | Chicago Med |
-| jazzercise | A form of aerobic exercise based on jazz dance. | How the Grinch Stole Christmas |
-| recluse | One who lives in solitude. | How the Grinch Stole Christmas, Poems by Emily Dickinson |
-| derringer | A pocket pistol of large caliber with a short barrel. | Chicago Med |
-| synesthesia | A sensation that normally occurs in one sense modality occurs when another modality is stimulated. | Chicago Med |
-| nursling | An infant considered in relation to its nurse. | Chicago Med |
-| surah | Soft twilled silk. | Chicago Med |
-| ambo | A platform raised above the surrounding level to give prominence to the person on it. | Chicago Med |
-| trach | A tracheotomy or tracheostomy. | Chicago Med |
-| gravid | In an advanced stage of pregnancy. | Chicago Med |
-| punctual | Acting or arriving or performed exactly at the time appointed. | Poems by Emily Dickinson, Strike, The Importance of Being Earnest |

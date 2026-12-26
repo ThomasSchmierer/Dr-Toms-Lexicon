@@ -1,19 +1,21 @@
-# Last night's harvest (2026-12-25)
+# Last night's harvest (2026-12-26)
 
 | Source | Pages | Candidate words | Spreadsheet |
 |---|---|---|---|
-| The Body (TV series) | 1 | 11 | [the-body-tv-series.csv](the-body-tv-series.csv) |
-| I Play Rocky | 1 | 7 | [i-play-rocky.csv](i-play-rocky.csv) |
-| Die Hard (film) | 1 | 15 | [die-hard-film.csv](die-hard-film.csv) |
-| Miracle on 34th Street (1994 film) | 1 | 4 | [miracle-on-34th-street-1994-film.csv](miracle-on-34th-street-1994-film.csv) |
-| Flags of Our Fathers (film) | 1 | 19 | [flags-of-our-fathers-film.csv](flags-of-our-fathers-film.csv) |
-| Magnum Force | 1 | 8 | [magnum-force.csv](magnum-force.csv) |
-| The Northman | 1 | 9 | [the-northman.csv](the-northman.csv) |
-| Four Christmases | 1 | 6 | [four-christmases.csv](four-christmases.csv) |
-| Die Hard 2: Die Harder | 1 | 8 | [die-hard-2-die-harder.csv](die-hard-2-die-harder.csv) |
-| Paddington in Peru | 1 | 6 | [paddington-in-peru.csv](paddington-in-peru.csv) |
-| Home Alone 4 | 1 | 11 | [home-alone-4.csv](home-alone-4.csv) |
-| Trouble with the Curve | 1 | 0 | [trouble-with-the-curve.csv](trouble-with-the-curve.csv) |
-| Changeling (film) | 1 | 10 | [changeling-film.csv](changeling-film.csv) |
+| Dune (2021 film) | 1 | 45 | [dune-2021-film.csv](dune-2021-film.csv) |
+| Love Actually | 1 | 22 | [love-actually.csv](love-actually.csv) |
+| National Lampoon's Christmas Vacation | 1 | 52 | [national-lampoon-s-christmas-vacation.csv](national-lampoon-s-christmas-vacation.csv) |
+| A Christmas Story | 1 | 54 | [a-christmas-story.csv](a-christmas-story.csv) |
+| Harry Potter and the Philosopher's Stone (film) | 1 | 64 | [harry-potter-and-the-philosopher-s-stone-film.csv](harry-potter-and-the-philosopher-s-stone-film.csv) |
+| Gremlins | 1 | 21 | [gremlins.csv](gremlins.csv) |
+| Krampus (film) | 1 | 10 | [krampus-film.csv](krampus-film.csv) |
+| The Santa Clause 2 | 1 | 29 | [the-santa-clause-2.csv](the-santa-clause-2.csv) |
+| Scrooge (1951 film) | 1 | 6 | [scrooge-1951-film.csv](scrooge-1951-film.csv) |
+| Bad Santa | 1 | 32 | [bad-santa.csv](bad-santa.csv) |
+| Christmas with the Kranks | 1 | 8 | [christmas-with-the-kranks.csv](christmas-with-the-kranks.csv) |
+| Uncle Buck | 1 | 40 | [uncle-buck.csv](uncle-buck.csv) |
+| A Christmas Story Christmas | 1 | 2 | [a-christmas-story-christmas.csv](a-christmas-story-christmas.csv) |
+| Meet Me in St. Louis | 1 | 33 | [meet-me-in-st-louis.csv](meet-me-in-st-louis.csv) |
+| A Christmas Carol (2009 film) | 1 | 23 | [a-christmas-carol-2009-film.csv](a-christmas-carol-2009-film.csv) |
 
 Still queued: 0 show(s). New words are checked and added to the game automatically after each harvest; see [REVIEW.md](REVIEW.md).

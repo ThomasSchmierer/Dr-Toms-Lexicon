@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
- "screen_titles_found": 660,
+ "screen_titles_found": 672,
  "titles": [
   {
    "title": "The Odyssey (2026 film)",
    "wikiquote": "The Odyssey (2026 film)",
    "kind": "film",
    "description": "Film by Christopher Nolan",
-   "views_week": 211009,
-   "views_year": 29099785,
-   "week_rank": 7,
+   "views_week": 223648,
+   "views_year": 29139184,
+   "week_rank": 6,
    "year_rank": 1,
    "rank": 1,
-   "views": 29099785
+   "views": 29139184
   },
   {
    "title": "Obsession (2025 film)",
    "wikiquote": "Obsession (2025 film)",
    "kind": "film",
    "description": "Film by Curry Barker",
-   "views_week": 137045,
-   "views_year": 19512985,
-   "week_rank": 15,
+   "views_week": 139780,
+   "views_year": 19533215,
+   "week_rank": 21,
    "year_rank": 2,
    "rank": 2,
-   "views": 19512985
+   "views": 19533215
   },
   {
    "title": "Project Hail Mary (film)",
    "wikiquote": "Project Hail Mary",
    "kind": "film",
    "description": "2026 film by Phil Lord and Christopher Miller",
-   "views_week": 96335,
-   "views_year": 13029104,
-   "week_rank": 30,
+   "views_week": 102849,
+   "views_year": 13047163,
+   "week_rank": 32,
    "year_rank": 3,
    "rank": 3,
-   "views": 13029104
+   "views": 13047163
   },
   {
    "title": "XXX (2002 film)",
    "wikiquote": "XXX (2002 film)",
    "kind": "film",
    "description": "American action film directed by Rob Cohen",
-   "views_week": 487988,
-   "views_year": 11268666,
+   "views_week": 484470,
+   "views_year": 11337788,
    "week_rank": 2,
    "year_rank": 5,
    "rank": 4,
-   "views": 11268666
+   "views": 11337788
   },
   {
    "title": "Backrooms (film)",
    "wikiquote": "Backrooms",
    "kind": "film",
    "description": "2026 film by Kane Parsons",
-   "views_week": 68489,
+   "views_week": 60435,
    "views_year": 11431747,
-   "week_rank": 41,
+   "week_rank": 52,
    "year_rank": 4,
    "rank": 5,
    "views": 11431747
@@ -82,7 +82,7 @@
    "description": "2025 film by Paul Thomas Anderson",
    "views_week": 46654,
    "views_year": 8471194,
-   "week_rank": 67,
+   "week_rank": 64,
    "year_rank": 7,
    "rank": 7,
    "views": 8471194
@@ -92,12 +92,12 @@
    "wikiquote": "You Can See Everything",
    "kind": "film",
    "description": "2026 documentary film by Nathan Fielder and Lance Oppenheim",
-   "views_week": 217845,
-   "views_year": 7525313,
-   "week_rank": 4,
+   "views_week": 208160,
+   "views_year": 7550954,
+   "week_rank": 7,
    "year_rank": 10,
    "rank": 8,
-   "views": 7525313
+   "views": 7550954
   },
   {
    "title": "The Housemaid (2025 film)",
@@ -106,7 +106,7 @@
    "description": "2025 film by Paul Feig",
    "views_week": 35655,
    "views_year": 7758326,
-   "week_rank": 79,
+   "week_rank": 78,
    "year_rank": 8,
    "rank": 9,
    "views": 7758326
@@ -116,9 +116,9 @@
    "wikiquote": "Disclosure Day",
    "kind": "film",
    "description": "2026 film by Steven Spielberg",
-   "views_week": 40664,
+   "views_week": 33383,
    "views_year": 7615748,
-   "week_rank": 73,
+   "week_rank": 87,
    "year_rank": 9,
    "rank": 10,
    "views": 7615748
@@ -130,7 +130,7 @@
    "description": "American medical television drama series",
    "views_week": 18399,
    "views_year": 7439154,
-   "week_rank": 104,
+   "week_rank": 116,
    "year_rank": 12,
    "rank": 11,
    "views": 7439154
@@ -173,12 +173,12 @@
    "wikiquote": "Resident Evil (2026 film)",
    "kind": "film",
    "description": "Film by Zach Cregger",
-   "views_week": 65796,
-   "views_year": 5729592,
-   "week_rank": 47,
+   "views_week": 67208,
+   "views_year": 5739575,
+   "week_rank": 49,
    "year_rank": 15,
    "rank": 15,
-   "views": 5729592
+   "views": 5739575
   },
   {
    "title": "Toy Story 5",
@@ -196,12 +196,12 @@
    "wikiquote": "Clayface (film)",
    "kind": "film",
    "description": "2026 DC Studios film",
-   "views_week": 93653,
-   "views_year": 4733609,
-   "week_rank": 33,
+   "views_week": 91433,
+   "views_year": 4745619,
+   "week_rank": 39,
    "year_rank": 20,
    "rank": 17,
-   "views": 4733609
+   "views": 4745619
   },
   {
    "title": "The Devil Wears Prada 2",
@@ -218,7 +218,7 @@
    "title": "Masters of the Universe (2026 film)",
    "wikiquote": "Masters of the Universe (2026 film)",
    "kind": "film",
-   "description": "Film by Travis Knight",
+   "description": "2026 American film by Travis Knight",
    "views_week": 0,
    "views_year": 5037569,
    "year_rank": 18,
@@ -230,9 +230,9 @@
    "wikiquote": "Digger (2026 film)",
    "kind": "film",
    "description": "Film by Alejandro G. Iñárritu",
-   "views_week": 67934,
+   "views_week": 58589,
    "views_year": 4691167,
-   "week_rank": 44,
+   "week_rank": 53,
    "year_rank": 21,
    "rank": 20,
    "views": 4691167
@@ -321,7 +321,7 @@
    "description": "2026 film by David Robert Mitchell",
    "views_week": 25853,
    "views_year": 4144217,
-   "week_rank": 91,
+   "week_rank": 100,
    "year_rank": 29,
    "rank": 28,
    "views": 4144217
@@ -342,24 +342,12 @@
    "wikiquote": "VisionQuest",
    "kind": "tv",
    "description": "2026 Marvel Studios television miniseries",
-   "views_week": 72676,
+   "views_week": 58257,
    "views_year": 3717234,
-   "week_rank": 40,
+   "week_rank": 54,
    "year_rank": 33,
    "rank": 30,
    "views": 3717234
-  },
-  {
-   "title": "Dune (2021 film)",
-   "wikiquote": "Dune (2021 film)",
-   "kind": "film",
-   "description": "Film by Denis Villeneuve",
-   "views_week": 510806,
-   "views_year": 1898408,
-   "week_rank": 1,
-   "year_rank": 60,
-   "rank": 31,
-   "views": 1898408
   },
   {
    "title": "Bridgerton",
@@ -369,8 +357,20 @@
    "views_week": 0,
    "views_year": 3898042,
    "year_rank": 30,
-   "rank": 32,
+   "rank": 31,
    "views": 3898042
+  },
+  {
+   "title": "Dune (2021 film)",
+   "wikiquote": "Dune (2021 film)",
+   "kind": "film",
+   "description": "Film by Denis Villeneuve",
+   "views_week": 485087,
+   "views_year": 1949263,
+   "week_rank": 1,
+   "year_rank": 60,
+   "rank": 32,
+   "views": 1949263
   },
   {
    "title": "The Mandalorian and Grogu",
@@ -399,9 +399,9 @@
    "wikiquote": "Interstellar (film)",
    "kind": "film",
    "description": "2014 film by Christopher Nolan",
-   "views_week": 52052,
+   "views_week": 42887,
    "views_year": 3468298,
-   "week_rank": 59,
+   "week_rank": 70,
    "year_rank": 34,
    "rank": 35,
    "views": 3468298
@@ -411,12 +411,24 @@
    "wikiquote": "Street Fighter (2026 film)",
    "kind": "film",
    "description": "Film by Kitao Sakurai",
-   "views_week": 23073,
+   "views_week": 15895,
    "views_year": 3446237,
-   "week_rank": 94,
+   "week_rank": 121,
    "year_rank": 35,
    "rank": 36,
    "views": 3446237
+  },
+  {
+   "title": "Coyote vs. Acme",
+   "wikiquote": "Coyote vs. Acme",
+   "kind": "film",
+   "description": "2026 film by Dave Green",
+   "views_week": 69779,
+   "views_year": 3188073,
+   "week_rank": 47,
+   "year_rank": 38,
+   "rank": 37,
+   "views": 3188073
   },
   {
    "title": "Mortal Kombat II (film)",
@@ -426,32 +438,20 @@
    "views_week": 0,
    "views_year": 3431113,
    "year_rank": 36,
-   "rank": 37,
-   "views": 3431113
-  },
-  {
-   "title": "Coyote vs. Acme",
-   "wikiquote": "Coyote vs. Acme",
-   "kind": "film",
-   "description": "2026 film by Dave Green",
-   "views_week": 59619,
-   "views_year": 3177913,
-   "week_rank": 50,
-   "year_rank": 38,
    "rank": 38,
-   "views": 3177913
+   "views": 3431113
   },
   {
    "title": "The Body (TV series)",
    "wikiquote": "The Body (TV series)",
    "kind": "tv",
    "description": "American television series",
-   "views_week": 171534,
-   "views_year": 2682374,
-   "week_rank": 10,
+   "views_week": 162775,
+   "views_year": 2699319,
+   "week_rank": 15,
    "year_rank": 49,
    "rank": 39,
-   "views": 2682374
+   "views": 2699319
   },
   {
    "title": "The Sheep Detectives",
@@ -471,7 +471,7 @@
    "description": "2026 film by Lance Oppenheim",
    "views_week": 16324,
    "views_year": 3161189,
-   "week_rank": 109,
+   "week_rank": 120,
    "year_rank": 39,
    "rank": 41,
    "views": 3161189
@@ -481,21 +481,21 @@
    "wikiquote": "MobLand",
    "kind": "tv",
    "description": "2025 British crime drama television series",
-   "views_week": 76877,
-   "views_year": 2904282,
-   "week_rank": 38,
+   "views_week": 75210,
+   "views_year": 2914412,
+   "week_rank": 44,
    "year_rank": 44,
    "rank": 42,
-   "views": 2904282
+   "views": 2914412
   },
   {
    "title": "The Rookie",
    "wikiquote": "The Rookie",
    "kind": "tv",
    "description": "American television series (2018–present)",
-   "views_week": 48104,
+   "views_week": 40873,
    "views_year": 3012343,
-   "week_rank": 65,
+   "week_rank": 73,
    "year_rank": 41,
    "rank": 43,
    "views": 3012343
@@ -512,6 +512,18 @@
    "views": 3073981
   },
   {
+   "title": "Wildwood (film)",
+   "wikiquote": "Wildwood (film)",
+   "kind": "film",
+   "description": "2026 animated film by Travis Knight",
+   "views_week": 94919,
+   "views_year": 2554300,
+   "week_rank": 36,
+   "year_rank": 52,
+   "rank": 45,
+   "views": 2554300
+  },
+  {
    "title": "KPop Demon Hunters",
    "wikiquote": "KPop Demon Hunters",
    "kind": "film",
@@ -519,7 +531,7 @@
    "views_week": 0,
    "views_year": 2922497,
    "year_rank": 42,
-   "rank": 45,
+   "rank": 46,
    "views": 2922497
   },
   {
@@ -530,29 +542,17 @@
    "views_week": 0,
    "views_year": 2916645,
    "year_rank": 43,
-   "rank": 46,
-   "views": 2916645
-  },
-  {
-   "title": "Wildwood (film)",
-   "wikiquote": "Wildwood (film)",
-   "kind": "film",
-   "description": "2026 animated film by Travis Knight",
-   "views_week": 93901,
-   "views_year": 2540505,
-   "week_rank": 32,
-   "year_rank": 52,
    "rank": 47,
-   "views": 2540505
+   "views": 2916645
   },
   {
    "title": "The Invite",
    "wikiquote": "The Invite",
    "kind": "film",
    "description": "2026 film by Olivia Wilde",
-   "views_week": 58814,
+   "views_week": 49536,
    "views_year": 2670546,
-   "week_rank": 53,
+   "week_rank": 62,
    "year_rank": 50,
    "rank": 48,
    "views": 2670546
@@ -602,6 +602,18 @@
    "views": 2715256
   },
   {
+   "title": "Ebenezer (2026 film)",
+   "wikiquote": "Ebenezer (2026 film)",
+   "kind": "film",
+   "description": "2026 film by Ti West",
+   "views_week": 134440,
+   "views_year": 2079907,
+   "week_rank": 23,
+   "year_rank": 58,
+   "rank": 53,
+   "views": 2079907
+  },
+  {
    "title": "Zootopia 2",
    "wikiquote": "Zootopia 2",
    "kind": "film",
@@ -609,20 +621,8 @@
    "views_week": 0,
    "views_year": 2611123,
    "year_rank": 51,
-   "rank": 53,
-   "views": 2611123
-  },
-  {
-   "title": "Ebenezer (2026 film)",
-   "wikiquote": "Ebenezer (2026 film)",
-   "kind": "film",
-   "description": "2026 film by Ti West",
-   "views_week": 126346,
-   "views_year": 2057665,
-   "week_rank": 18,
-   "year_rank": 58,
    "rank": 54,
-   "views": 2057665
+   "views": 2611123
   },
   {
    "title": "Scary Movie (2026 film)",
@@ -669,6 +669,18 @@
    "views": 2163259
   },
   {
+   "title": "Home Alone",
+   "wikiquote": "Home Alone",
+   "kind": "film",
+   "description": "1990 film by Chris Columbus",
+   "views_week": 317716,
+   "views_year": 880911,
+   "week_rank": 4,
+   "year_rank": 103,
+   "rank": 59,
+   "views": 880911
+  },
+  {
    "title": "Peaky Blinders",
    "wikiquote": "Peaky Blinders (TV series)",
    "kind": "tv",
@@ -676,7 +688,7 @@
    "views_week": 0,
    "views_year": 2088361,
    "year_rank": 57,
-   "rank": 59,
+   "rank": 60,
    "views": 2088361
   },
   {
@@ -684,12 +696,12 @@
    "wikiquote": "I Play Rocky",
    "kind": "film",
    "description": "2026 film by Peter Farrelly",
-   "views_week": 149448,
-   "views_year": 1475372,
-   "week_rank": 13,
+   "views_week": 146317,
+   "views_year": 1494188,
+   "week_rank": 19,
    "year_rank": 75,
-   "rank": 60,
-   "views": 1475372
+   "rank": 61,
+   "views": 1494188
   },
   {
    "title": "Fallout (American TV series)",
@@ -699,7 +711,7 @@
    "views_week": 0,
    "views_year": 2051868,
    "year_rank": 59,
-   "rank": 61,
+   "rank": 62,
    "views": 2051868
   },
   {
@@ -707,24 +719,48 @@
    "wikiquote": "Thunderbolts*",
    "kind": "film",
    "description": "2025 Marvel Studios film",
-   "views_week": 190965,
-   "views_year": 1229241,
-   "week_rank": 9,
+   "views_week": 181871,
+   "views_year": 1248825,
+   "week_rank": 13,
    "year_rank": 89,
-   "rank": 62,
-   "views": 1229241
+   "rank": 63,
+   "views": 1248825
+  },
+  {
+   "title": "Once Upon a Time in Hollywood",
+   "wikiquote": "Once Upon a Time in Hollywood",
+   "kind": "film",
+   "description": "2019 film by Quentin Tarantino",
+   "views_week": 128677,
+   "views_year": 1411638,
+   "week_rank": 24,
+   "year_rank": 79,
+   "rank": 64,
+   "views": 1411638
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "wikiquote": "It's a Wonderful Life",
+   "kind": "film",
+   "description": "1946 American film directed by Frank Capra",
+   "views_week": 346272,
+   "views_year": 519949,
+   "week_rank": 3,
+   "year_rank": 141,
+   "rank": 65,
+   "views": 519949
   },
   {
    "title": "The Gilded Age (TV series)",
    "wikiquote": "The Gilded Age (TV series)",
    "kind": "tv",
    "description": "American historical drama television series",
-   "views_week": 192421,
-   "views_year": 1125021,
-   "week_rank": 8,
+   "views_week": 190305,
+   "views_year": 1140359,
+   "week_rank": 12,
    "year_rank": 94,
-   "rank": 63,
-   "views": 1125021
+   "rank": 66,
+   "views": 1140359
   },
   {
    "title": "Nuremberg (2025 film)",
@@ -734,7 +770,7 @@
    "views_week": 0,
    "views_year": 1886638,
    "year_rank": 61,
-   "rank": 64,
+   "rank": 67,
    "views": 1886638
   },
   {
@@ -745,7 +781,7 @@
    "views_week": 0,
    "views_year": 1877617,
    "year_rank": 62,
-   "rank": 65,
+   "rank": 68,
    "views": 1877617
   },
   {
@@ -756,7 +792,7 @@
    "views_week": 0,
    "views_year": 1853673,
    "year_rank": 63,
-   "rank": 66,
+   "rank": 69,
    "views": 1853673
   },
   {
@@ -767,31 +803,19 @@
    "views_week": 0,
    "views_year": 1791607,
    "year_rank": 64,
-   "rank": 67,
+   "rank": 70,
    "views": 1791607
-  },
-  {
-   "title": "Once Upon a Time in Hollywood",
-   "wikiquote": "Once Upon a Time in Hollywood",
-   "kind": "film",
-   "description": "2019 film by Quentin Tarantino",
-   "views_week": 102450,
-   "views_year": 1376992,
-   "week_rank": 29,
-   "year_rank": 81,
-   "rank": 68,
-   "views": 1376992
   },
   {
    "title": "Practical Magic 2",
    "wikiquote": "Practical Magic 2",
    "kind": "film",
    "description": "2026 film by Susanne Bier",
-   "views_week": 36373,
+   "views_week": 27785,
    "views_year": 1622279,
-   "week_rank": 74,
+   "week_rank": 95,
    "year_rank": 67,
-   "rank": 69,
+   "rank": 71,
    "views": 1622279
   },
   {
@@ -802,20 +826,8 @@
    "views_week": 0,
    "views_year": 1723093,
    "year_rank": 65,
-   "rank": 70,
+   "rank": 72,
    "views": 1723093
-  },
-  {
-   "title": "Home Alone",
-   "wikiquote": "Home Alone",
-   "kind": "film",
-   "description": "1990 film by Chris Columbus",
-   "views_week": 235663,
-   "views_year": 779244,
-   "week_rank": 3,
-   "year_rank": 109,
-   "rank": 71,
-   "views": 779244
   },
   {
    "title": "Whalefall (film)",
@@ -825,7 +837,7 @@
    "views_week": 0,
    "views_year": 1686162,
    "year_rank": 66,
-   "rank": 72,
+   "rank": 73,
    "views": 1686162
   },
   {
@@ -835,10 +847,22 @@
    "description": "2023 film by Christopher Nolan",
    "views_week": 7386,
    "views_year": 1567159,
-   "week_rank": 113,
+   "week_rank": 123,
    "year_rank": 68,
-   "rank": 73,
+   "rank": 74,
    "views": 1567159
+  },
+  {
+   "title": "Love Actually",
+   "wikiquote": "Love Actually",
+   "kind": "film",
+   "description": "2003 film by Richard Curtis",
+   "views_week": 256500,
+   "views_year": 548799,
+   "week_rank": 5,
+   "year_rank": 139,
+   "rank": 75,
+   "views": 548799
   },
   {
    "title": "Sentimental Value",
@@ -848,7 +872,7 @@
    "views_week": 0,
    "views_year": 1557210,
    "year_rank": 69,
-   "rank": 74,
+   "rank": 76,
    "views": 1557210
   },
   {
@@ -859,7 +883,7 @@
    "views_week": 0,
    "views_year": 1542785,
    "year_rank": 70,
-   "rank": 75,
+   "rank": 77,
    "views": 1542785
   },
   {
@@ -870,7 +894,7 @@
    "views_week": 0,
    "views_year": 1511721,
    "year_rank": 71,
-   "rank": 76,
+   "rank": 78,
    "views": 1511721
   },
   {
@@ -881,7 +905,7 @@
    "views_week": 0,
    "views_year": 1509913,
    "year_rank": 72,
-   "rank": 77,
+   "rank": 79,
    "views": 1509913
   },
   {
@@ -892,7 +916,7 @@
    "views_week": 0,
    "views_year": 1502814,
    "year_rank": 73,
-   "rank": 78,
+   "rank": 80,
    "views": 1502814
   },
   {
@@ -903,8 +927,20 @@
    "views_week": 0,
    "views_year": 1501456,
    "year_rank": 74,
-   "rank": 79,
+   "rank": 81,
    "views": 1501456
+  },
+  {
+   "title": "Eyes Wide Shut",
+   "wikiquote": "Eyes Wide Shut",
+   "kind": "film",
+   "description": "1999 film by Stanley Kubrick",
+   "views_week": 27737,
+   "views_year": 1323569,
+   "week_rank": 97,
+   "year_rank": 85,
+   "rank": 82,
+   "views": 1323569
   },
   {
    "title": "I, Robot (film)",
@@ -914,7 +950,7 @@
    "views_week": 0,
    "views_year": 1433082,
    "year_rank": 76,
-   "rank": 80,
+   "rank": 83,
    "views": 1433082
   },
   {
@@ -925,7 +961,7 @@
    "views_week": 0,
    "views_year": 1419087,
    "year_rank": 77,
-   "rank": 81,
+   "rank": 84,
    "views": 1419087
   },
   {
@@ -936,20 +972,8 @@
    "views_week": 0,
    "views_year": 1414034,
    "year_rank": 78,
-   "rank": 82,
+   "rank": 85,
    "views": 1414034
-  },
-  {
-   "title": "Eyes Wide Shut",
-   "wikiquote": "Eyes Wide Shut",
-   "kind": "film",
-   "description": "1999 film by Stanley Kubrick",
-   "views_week": 25255,
-   "views_year": 1312739,
-   "week_rank": 93,
-   "year_rank": 86,
-   "rank": 83,
-   "views": 1312739
   },
   {
    "title": "The Amazing Digital Circus",
@@ -958,8 +982,8 @@
    "description": "Australian animated web series",
    "views_week": 0,
    "views_year": 1405137,
-   "year_rank": 79,
-   "rank": 84,
+   "year_rank": 80,
+   "rank": 86,
    "views": 1405137
   },
   {
@@ -969,8 +993,8 @@
    "description": "2021 American television series",
    "views_week": 0,
    "views_year": 1377220,
-   "year_rank": 80,
-   "rank": 85,
+   "year_rank": 81,
+   "rank": 87,
    "views": 1377220
   },
   {
@@ -981,7 +1005,7 @@
    "views_week": 0,
    "views_year": 1369684,
    "year_rank": 82,
-   "rank": 86,
+   "rank": 88,
    "views": 1369684
   },
   {
@@ -992,20 +1016,8 @@
    "views_week": 0,
    "views_year": 1350533,
    "year_rank": 83,
-   "rank": 87,
+   "rank": 89,
    "views": 1350533
-  },
-  {
-   "title": "Love Actually",
-   "wikiquote": "Love Actually",
-   "kind": "film",
-   "description": "2003 film by Richard Curtis",
-   "views_week": 215260,
-   "views_year": 488254,
-   "week_rank": 6,
-   "year_rank": 144,
-   "rank": 88,
-   "views": 488254
   },
   {
    "title": "Frankenstein (2025 film)",
@@ -1015,7 +1027,7 @@
    "views_week": 0,
    "views_year": 1325212,
    "year_rank": 84,
-   "rank": 89,
+   "rank": 90,
    "views": 1325212
   },
   {
@@ -1025,8 +1037,8 @@
    "description": "2025 film by Francis Lawrence",
    "views_week": 0,
    "views_year": 1319789,
-   "year_rank": 85,
-   "rank": 90,
+   "year_rank": 86,
+   "rank": 91,
    "views": 1319789
   },
   {
@@ -1037,7 +1049,7 @@
    "views_week": 0,
    "views_year": 1306065,
    "year_rank": 87,
-   "rank": 91,
+   "rank": 92,
    "views": 1306065
   },
   {
@@ -1048,20 +1060,8 @@
    "views_week": 0,
    "views_year": 1298065,
    "year_rank": 88,
-   "rank": 92,
-   "views": 1298065
-  },
-  {
-   "title": "It's a Wonderful Life",
-   "wikiquote": "It's a Wonderful Life",
-   "kind": "film",
-   "description": "1946 American film directed by Frank Capra",
-   "views_week": 215474,
-   "views_year": 373172,
-   "week_rank": 5,
-   "year_rank": 164,
    "rank": 93,
-   "views": 373172
+   "views": 1298065
   },
   {
    "title": "The Rocky Horror Picture Show",
@@ -1108,16 +1108,28 @@
    "views": 1144998
   },
   {
-   "title": "Hexed (2026 film)",
-   "wikiquote": "Hexed (2026 film)",
+   "title": "The Polar Express (film)",
+   "wikiquote": "The Polar Express (film)",
    "kind": "film",
-   "description": "2026 film by Fawn Veerasunthorn and Jason Hand",
-   "views_week": 53510,
-   "views_year": 914232,
-   "week_rank": 58,
-   "year_rank": 101,
+   "description": "2004 film by Robert Zemeckis",
+   "views_week": 199453,
+   "views_year": 347120,
+   "week_rank": 8,
+   "year_rank": 170,
    "rank": 98,
-   "views": 914232
+   "views": 347120
+  },
+  {
+   "title": "Die Hard",
+   "wikiquote": "Die Hard (film)",
+   "kind": "film",
+   "description": "1988 film by John McTiernan",
+   "views_week": 197161,
+   "views_year": 336454,
+   "week_rank": 9,
+   "year_rank": 174,
+   "rank": 99,
+   "views": 336454
   },
   {
    "title": "Hope (2026 film)",
@@ -1127,7 +1139,7 @@
    "views_week": 0,
    "views_year": 1098930,
    "year_rank": 95,
-   "rank": 99,
+   "rank": 100,
    "views": 1098930
   },
   {
@@ -1135,12 +1147,24 @@
    "wikiquote": "Rocky (film)",
    "kind": "film",
    "description": "1976 film by John G. Avildsen",
-   "views_week": 123744,
-   "views_year": 597173,
-   "week_rank": 21,
-   "year_rank": 131,
-   "rank": 100,
-   "views": 597173
+   "views_week": 120948,
+   "views_year": 612236,
+   "week_rank": 28,
+   "year_rank": 129,
+   "rank": 101,
+   "views": 612236
+  },
+  {
+   "title": "Hexed (2026 film)",
+   "wikiquote": "Hexed (2026 film)",
+   "kind": "film",
+   "description": "2026 film by Fawn Veerasunthorn and Jason Hand",
+   "views_week": 44985,
+   "views_year": 914232,
+   "week_rank": 66,
+   "year_rank": 101,
+   "rank": 102,
+   "views": 914232
   },
   {
    "title": "F1 (film)",
@@ -1150,7 +1174,7 @@
    "views_week": 0,
    "views_year": 1092010,
    "year_rank": 96,
-   "rank": 101,
+   "rank": 103,
    "views": 1092010
   },
   {
@@ -1161,7 +1185,7 @@
    "views_week": 0,
    "views_year": 1069434,
    "year_rank": 97,
-   "rank": 102,
+   "rank": 104,
    "views": 1069434
   },
   {
@@ -1172,7 +1196,7 @@
    "views_week": 0,
    "views_year": 1059962,
    "year_rank": 98,
-   "rank": 103,
+   "rank": 105,
    "views": 1059962
   },
   {
@@ -1180,12 +1204,12 @@
    "wikiquote": "Deadpool & Wolverine",
    "kind": "film",
    "description": "2024 Marvel Studios film",
-   "views_week": 113047,
-   "views_year": 602252,
-   "week_rank": 23,
-   "year_rank": 129,
-   "rank": 104,
-   "views": 602252
+   "views_week": 109265,
+   "views_year": 614067,
+   "week_rank": 29,
+   "year_rank": 128,
+   "rank": 106,
+   "views": 614067
   },
   {
    "title": "Tenet",
@@ -1195,8 +1219,20 @@
    "views_week": 0,
    "views_year": 1031312,
    "year_rank": 99,
-   "rank": 105,
+   "rank": 107,
    "views": 1031312
+  },
+  {
+   "title": "National Lampoon's Christmas Vacation",
+   "wikiquote": "National Lampoon's Christmas Vacation",
+   "kind": "film",
+   "description": "1989 film by Jeremiah S. Chechik",
+   "views_week": 181444,
+   "views_year": 303529,
+   "week_rank": 14,
+   "year_rank": 184,
+   "rank": 108,
+   "views": 303529
   },
   {
    "title": "The Handmaid's Tale (TV series)",
@@ -1206,20 +1242,32 @@
    "views_week": 0,
    "views_year": 1004435,
    "year_rank": 100,
-   "rank": 106,
+   "rank": 109,
    "views": 1004435
   },
   {
-   "title": "The Polar Express (film)",
-   "wikiquote": "The Polar Express (film)",
+   "title": "A Christmas Story",
+   "wikiquote": "A Christmas Story",
    "kind": "film",
-   "description": "2004 film by Robert Zemeckis",
-   "views_week": 164565,
-   "views_year": 296901,
-   "week_rank": 12,
-   "year_rank": 183,
-   "rank": 107,
-   "views": 296901
+   "description": "1983 film by Bob Clark",
+   "views_week": 192468,
+   "views_year": 219302,
+   "week_rank": 11,
+   "year_rank": 191,
+   "rank": 110,
+   "views": 219302
+  },
+  {
+   "title": "Unforgiven",
+   "wikiquote": "Unforgiven",
+   "kind": "film",
+   "description": "1992 film by Clint Eastwood",
+   "views_week": 193489,
+   "views_year": 193489,
+   "week_rank": 10,
+   "year_rank": 193,
+   "rank": 111,
+   "views": 193489
   },
   {
    "title": "Wake Up Dead Man",
@@ -1229,8 +1277,20 @@
    "views_week": 0,
    "views_year": 903996,
    "year_rank": 102,
-   "rank": 108,
+   "rank": 112,
    "views": 903996
+  },
+  {
+   "title": "Elf (film)",
+   "wikiquote": "Elf (film)",
+   "kind": "film",
+   "description": "2003 film by Jon Favreau",
+   "views_week": 150254,
+   "views_year": 277026,
+   "week_rank": 17,
+   "year_rank": 187,
+   "rank": 113,
+   "views": 277026
   },
   {
    "title": "Georgie & Mandy's First Marriage",
@@ -1239,21 +1299,9 @@
    "description": "2024 television sitcom series",
    "views_week": 0,
    "views_year": 860974,
-   "year_rank": 103,
-   "rank": 109,
+   "year_rank": 104,
+   "rank": 114,
    "views": 860974
-  },
-  {
-   "title": "Die Hard",
-   "wikiquote": "Die Hard (film)",
-   "kind": "film",
-   "description": "1988 film by John McTiernan",
-   "views_week": 143725,
-   "views_year": 273148,
-   "week_rank": 14,
-   "year_rank": 184,
-   "rank": 110,
-   "views": 273148
   },
   {
    "title": "Heroes (American TV series)",
@@ -1262,8 +1310,8 @@
    "description": "American television series (2006–2010)",
    "views_week": 0,
    "views_year": 846438,
-   "year_rank": 104,
-   "rank": 111,
+   "year_rank": 105,
+   "rank": 115,
    "views": 846438
   },
   {
@@ -1273,8 +1321,8 @@
    "description": "Marvel Studios animated series",
    "views_week": 0,
    "views_year": 835786,
-   "year_rank": 105,
-   "rank": 112,
+   "year_rank": 106,
+   "rank": 116,
    "views": 835786
   },
   {
@@ -1282,36 +1330,24 @@
    "wikiquote": "The Avengers (2012 film)",
    "kind": "film",
    "description": "Marvel Studios film",
-   "views_week": 104790,
-   "views_year": 416524,
-   "week_rank": 28,
-   "year_rank": 149,
-   "rank": 113,
-   "views": 416524
-  },
-  {
-   "title": "Unforgiven",
-   "wikiquote": "Unforgiven",
-   "kind": "film",
-   "description": "1992 film by Clint Eastwood",
-   "views_week": 165890,
-   "views_year": 165890,
-   "week_rank": 11,
-   "year_rank": 191,
-   "rank": 114,
-   "views": 165890
+   "views_week": 100234,
+   "views_year": 427544,
+   "week_rank": 33,
+   "year_rank": 148,
+   "rank": 117,
+   "views": 427544
   },
   {
    "title": "Shang-Chi and the Legend of the Ten Rings",
    "wikiquote": "Shang-Chi and the Legend of the Ten Rings",
    "kind": "film",
    "description": "2021 Marvel Studios film",
-   "views_week": 106248,
-   "views_year": 402025,
-   "week_rank": 27,
-   "year_rank": 155,
-   "rank": 115,
-   "views": 402025
+   "views_week": 103284,
+   "views_year": 413362,
+   "week_rank": 31,
+   "year_rank": 152,
+   "rank": 118,
+   "views": 413362
   },
   {
    "title": "People We Meet on Vacation (film)",
@@ -1320,8 +1356,8 @@
    "description": "2026 film by Brett Haley",
    "views_week": 0,
    "views_year": 812408,
-   "year_rank": 106,
-   "rank": 116,
+   "year_rank": 107,
+   "rank": 119,
    "views": 812408
   },
   {
@@ -1331,9 +1367,21 @@
    "description": "2022 superhero film by Matt Reeves",
    "views_week": 0,
    "views_year": 809343,
-   "year_rank": 107,
-   "rank": 117,
+   "year_rank": 108,
+   "rank": 120,
    "views": 809343
+  },
+  {
+   "title": "How the Grinch Stole Christmas (2000 film)",
+   "wikiquote": "How the Grinch Stole Christmas (2000 film)",
+   "kind": "film",
+   "description": "Film by Ron Howard",
+   "views_week": 138657,
+   "views_year": 251286,
+   "week_rank": 22,
+   "year_rank": 189,
+   "rank": 121,
+   "views": 251286
   },
   {
    "title": "The Prestige",
@@ -1342,21 +1390,21 @@
    "description": "2006 film by Christopher Nolan",
    "views_week": 0,
    "views_year": 794917,
-   "year_rank": 108,
-   "rank": 118,
+   "year_rank": 109,
+   "rank": 122,
    "views": 794917
   },
   {
-   "title": "National Lampoon's Christmas Vacation",
-   "wikiquote": "National Lampoon's Christmas Vacation",
+   "title": "The Holiday",
+   "wikiquote": "The Holiday",
    "kind": "film",
-   "description": "1989 film by Jeremiah S. Chechik",
-   "views_week": 132007,
-   "views_year": 244851,
-   "week_rank": 16,
-   "year_rank": 186,
-   "rank": 119,
-   "views": 244851
+   "description": "2006 film by Nancy Meyers",
+   "views_week": 122641,
+   "views_year": 275794,
+   "week_rank": 27,
+   "year_rank": 188,
+   "rank": 123,
+   "views": 275794
   },
   {
    "title": "Cape Fear (1991 film)",
@@ -1366,8 +1414,44 @@
    "views_week": 0,
    "views_year": 760762,
    "year_rank": 110,
-   "rank": 120,
+   "rank": 124,
    "views": 760762
+  },
+  {
+   "title": "No Time to Die",
+   "wikiquote": "No Time To Die",
+   "kind": "film",
+   "description": "2021 James Bond film by Cary Joji Fukunaga",
+   "views_week": 13043,
+   "views_year": 708462,
+   "week_rank": 122,
+   "year_rank": 116,
+   "rank": 125,
+   "views": 708462
+  },
+  {
+   "title": "Gran Torino",
+   "wikiquote": "Gran Torino",
+   "kind": "film",
+   "description": "2008 film by Clint Eastwood",
+   "views_week": 150323,
+   "views_year": 150323,
+   "week_rank": 16,
+   "year_rank": 195,
+   "rank": 126,
+   "views": 150323
+  },
+  {
+   "title": "The Good, the Bad and the Ugly",
+   "wikiquote": "The Good, the Bad and the Ugly",
+   "kind": "film",
+   "description": "1966 film directed by Sergio Leone",
+   "views_week": 149091,
+   "views_year": 149091,
+   "week_rank": 18,
+   "year_rank": 196,
+   "rank": 127,
+   "views": 149091
   },
   {
    "title": "Interview with the Vampire (TV series)",
@@ -1377,20 +1461,8 @@
    "views_week": 0,
    "views_year": 733046,
    "year_rank": 111,
-   "rank": 121,
+   "rank": 128,
    "views": 733046
-  },
-  {
-   "title": "Elf (film)",
-   "wikiquote": "Elf (film)",
-   "kind": "film",
-   "description": "2003 film by Jon Favreau",
-   "views_week": 122991,
-   "views_year": 239199,
-   "week_rank": 22,
-   "year_rank": 187,
-   "rank": 122,
-   "views": 239199
   },
   {
    "title": "Inception",
@@ -1400,7 +1472,7 @@
    "views_week": 0,
    "views_year": 727504,
    "year_rank": 112,
-   "rank": 123,
+   "rank": 129,
    "views": 727504
   },
   {
@@ -1411,7 +1483,7 @@
    "views_week": 0,
    "views_year": 725430,
    "year_rank": 113,
-   "rank": 124,
+   "rank": 130,
    "views": 725430
   },
   {
@@ -1422,8 +1494,20 @@
    "views_week": 0,
    "views_year": 720802,
    "year_rank": 114,
-   "rank": 125,
+   "rank": 131,
    "views": 720802
+  },
+  {
+   "title": "Million Dollar Baby",
+   "wikiquote": "Million Dollar Baby",
+   "kind": "film",
+   "description": "2004 film by Clint Eastwood",
+   "views_week": 142586,
+   "views_year": 142586,
+   "week_rank": 20,
+   "year_rank": 197,
+   "rank": 132,
+   "views": 142586
   },
   {
    "title": "9 to 5 (film)",
@@ -1433,7 +1517,7 @@
    "views_week": 0,
    "views_year": 709375,
    "year_rank": 115,
-   "rank": 126,
+   "rank": 133,
    "views": 709375
   },
   {
@@ -1443,21 +1527,22 @@
    "description": "American crime drama television series (1999–2007)",
    "views_week": 19166,
    "views_year": 626900,
-   "week_rank": 100,
+   "week_rank": 113,
    "year_rank": 127,
-   "rank": 127,
+   "rank": 134,
    "views": 626900
   },
   {
-   "title": "No Time to Die",
-   "wikiquote": "No Time To Die",
+   "title": "Nosferatu (2024 film)",
+   "wikiquote": "Nosferatu (2024 film)",
    "kind": "film",
-   "description": "2021 James Bond film by Cary Joji Fukunaga",
-   "views_week": 0,
-   "views_year": 695419,
-   "year_rank": 116,
-   "rank": 128,
-   "views": 695419
+   "description": "Film by Robert Eggers",
+   "views_week": 123192,
+   "views_year": 204512,
+   "week_rank": 26,
+   "year_rank": 192,
+   "rank": 135,
+   "views": 204512
   },
   {
    "title": "Steps (film)",
@@ -1467,7 +1552,7 @@
    "views_week": 0,
    "views_year": 681690,
    "year_rank": 117,
-   "rank": 129,
+   "rank": 136,
    "views": 681690
   },
   {
@@ -1478,7 +1563,7 @@
    "views_week": 0,
    "views_year": 680771,
    "year_rank": 118,
-   "rank": 130,
+   "rank": 137,
    "views": 680771
   },
   {
@@ -1489,20 +1574,8 @@
    "views_week": 0,
    "views_year": 679115,
    "year_rank": 119,
-   "rank": 131,
+   "rank": 138,
    "views": 679115
-  },
-  {
-   "title": "The Holiday",
-   "wikiquote": "The Holiday",
-   "kind": "film",
-   "description": "2006 film by Nancy Meyers",
-   "views_week": 107284,
-   "views_year": 249271,
-   "week_rank": 26,
-   "year_rank": 185,
-   "rank": 132,
-   "views": 249271
   },
   {
    "title": "The Running Man (2025 film)",
@@ -1512,7 +1585,7 @@
    "views_week": 0,
    "views_year": 672886,
    "year_rank": 120,
-   "rank": 133,
+   "rank": 139,
    "views": 672886
   },
   {
@@ -1523,20 +1596,8 @@
    "views_week": 0,
    "views_year": 663695,
    "year_rank": 121,
-   "rank": 134,
+   "rank": 140,
    "views": 663695
-  },
-  {
-   "title": "Doctor Strange in the Multiverse of Madness",
-   "wikiquote": "Doctor Strange in the Multiverse of Madness",
-   "kind": "film",
-   "description": "2022 Marvel Studios film",
-   "views_week": 65152,
-   "views_year": 402416,
-   "week_rank": 49,
-   "year_rank": 154,
-   "rank": 135,
-   "views": 402416
   },
   {
    "title": "Song Sung Blue (2025 film)",
@@ -1546,20 +1607,8 @@
    "views_week": 0,
    "views_year": 659545,
    "year_rank": 122,
-   "rank": 136,
+   "rank": 141,
    "views": 659545
-  },
-  {
-   "title": "How the Grinch Stole Christmas (2000 film)",
-   "wikiquote": "How the Grinch Stole Christmas (2000 film)",
-   "kind": "film",
-   "description": "Film by Ron Howard",
-   "views_week": 110998,
-   "views_year": 213236,
-   "week_rank": 24,
-   "year_rank": 188,
-   "rank": 137,
-   "views": 213236
   },
   {
    "title": "Pillion (film)",
@@ -1569,20 +1618,8 @@
    "views_week": 0,
    "views_year": 655715,
    "year_rank": 123,
-   "rank": 138,
+   "rank": 142,
    "views": 655715
-  },
-  {
-   "title": "Gran Torino",
-   "wikiquote": "Gran Torino",
-   "kind": "film",
-   "description": "2008 film by Clint Eastwood",
-   "views_week": 130493,
-   "views_year": 130493,
-   "week_rank": 17,
-   "year_rank": 193,
-   "rank": 139,
-   "views": 130493
   },
   {
    "title": "Mayday (2026 film)",
@@ -1592,7 +1629,7 @@
    "views_week": 0,
    "views_year": 646670,
    "year_rank": 124,
-   "rank": 140,
+   "rank": 143,
    "views": 646670
   },
   {
@@ -1603,7 +1640,7 @@
    "views_week": 0,
    "views_year": 645953,
    "year_rank": 125,
-   "rank": 141,
+   "rank": 144,
    "views": 645953
   },
   {
@@ -1614,44 +1651,44 @@
    "views_week": 0,
    "views_year": 644278,
    "year_rank": 126,
-   "rank": 142,
+   "rank": 145,
    "views": 644278
   },
   {
-   "title": "Blade Runner 2049",
-   "wikiquote": "Blade Runner 2049",
+   "title": "The Muppet Christmas Carol",
+   "wikiquote": "The Muppet Christmas Carol",
    "kind": "film",
-   "description": "2017 film by Denis Villeneuve",
-   "views_week": 51337,
-   "views_year": 421493,
-   "week_rank": 60,
-   "year_rank": 148,
-   "rank": 143,
-   "views": 421493
+   "description": "1992 Christmas musical film by Brian Henson",
+   "views_week": 105829,
+   "views_year": 219758,
+   "week_rank": 30,
+   "year_rank": 190,
+   "rank": 146,
+   "views": 219758
   },
   {
-   "title": "The Good, the Bad and the Ugly",
-   "wikiquote": "The Good, the Bad and the Ugly",
+   "title": "The Angry Birds Movie 3",
+   "wikiquote": "The Angry Birds Movie 3",
    "kind": "film",
-   "description": "1966 film directed by Sergio Leone",
-   "views_week": 124561,
-   "views_year": 124561,
-   "week_rank": 19,
-   "year_rank": 194,
-   "rank": 144,
-   "views": 124561
+   "description": "2026 film by John Rice",
+   "views_week": 126393,
+   "views_year": 126393,
+   "week_rank": 25,
+   "year_rank": 198,
+   "rank": 147,
+   "views": 126393
   },
   {
-   "title": "Million Dollar Baby",
-   "wikiquote": "Million Dollar Baby",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "wikiquote": "Doctor Strange in the Multiverse of Madness",
    "kind": "film",
-   "description": "2004 film by Clint Eastwood",
-   "views_week": 124475,
-   "views_year": 124475,
-   "week_rank": 20,
-   "year_rank": 195,
-   "rank": 145,
-   "views": 124475
+   "description": "2022 Marvel Studios film",
+   "views_week": 54451,
+   "views_year": 402416,
+   "week_rank": 59,
+   "year_rank": 156,
+   "rank": 148,
+   "views": 402416
   },
   {
    "title": "Evil Dead Rise",
@@ -1660,21 +1697,9 @@
    "description": "2023 film by Lee Cronin",
    "views_week": 0,
    "views_year": 612142,
-   "year_rank": 128,
-   "rank": 146,
+   "year_rank": 130,
+   "rank": 149,
    "views": 612142
-  },
-  {
-   "title": "The Marvels",
-   "wikiquote": "The Marvels",
-   "kind": "film",
-   "description": "2023 Marvel Studios film",
-   "views_week": 67379,
-   "views_year": 340507,
-   "week_rank": 45,
-   "year_rank": 171,
-   "rank": 147,
-   "views": 340507
   },
   {
    "title": "Steel Magnolias",
@@ -1683,9 +1708,21 @@
    "description": "1989 American film by Herbert Ross",
    "views_week": 0,
    "views_year": 601351,
-   "year_rank": 130,
-   "rank": 148,
+   "year_rank": 131,
+   "rank": 150,
    "views": 601351
+  },
+  {
+   "title": "Blade Runner 2049",
+   "wikiquote": "Blade Runner 2049",
+   "kind": "film",
+   "description": "2017 film by Denis Villeneuve",
+   "views_week": 43377,
+   "views_year": 421493,
+   "week_rank": 69,
+   "year_rank": 150,
+   "rank": 151,
+   "views": 421493
   },
   {
    "title": "Scary Movie",
@@ -1695,7 +1732,7 @@
    "views_week": 0,
    "views_year": 593359,
    "year_rank": 132,
-   "rank": 149,
+   "rank": 152,
    "views": 593359
   },
   {
@@ -1706,7 +1743,7 @@
    "views_week": 0,
    "views_year": 592051,
    "year_rank": 133,
-   "rank": 150,
+   "rank": 153,
    "views": 592051
   },
   {
@@ -1717,20 +1754,8 @@
    "views_week": 0,
    "views_year": 584786,
    "year_rank": 134,
-   "rank": 151,
+   "rank": 154,
    "views": 584786
-  },
-  {
-   "title": "Strike (TV series)",
-   "wikiquote": "Strike (TV series)",
-   "kind": "tv",
-   "description": "British crime drama series (2017–)",
-   "views_week": 68388,
-   "views_year": 304359,
-   "week_rank": 42,
-   "year_rank": 181,
-   "rank": 152,
-   "views": 304359
   },
   {
    "title": "11.22.63",
@@ -1740,7 +1765,7 @@
    "views_week": 0,
    "views_year": 574910,
    "year_rank": 135,
-   "rank": 153,
+   "rank": 155,
    "views": 574910
   },
   {
@@ -1751,8 +1776,20 @@
    "views_week": 0,
    "views_year": 564450,
    "year_rank": 136,
-   "rank": 154,
+   "rank": 156,
    "views": 564450
+  },
+  {
+   "title": "The Marvels",
+   "wikiquote": "The Marvels",
+   "kind": "film",
+   "description": "2023 Marvel Studios film",
+   "views_week": 55601,
+   "views_year": 340507,
+   "week_rank": 56,
+   "year_rank": 172,
+   "rank": 157,
+   "views": 340507
   },
   {
    "title": "The Mentalist",
@@ -1762,32 +1799,8 @@
    "views_week": 0,
    "views_year": 551429,
    "year_rank": 137,
-   "rank": 155,
+   "rank": 158,
    "views": 551429
-  },
-  {
-   "title": "Iron Man (2008 film)",
-   "wikiquote": "Iron Man (2008 film)",
-   "kind": "film",
-   "description": "Marvel Studios film",
-   "views_week": 59487,
-   "views_year": 312914,
-   "week_rank": 51,
-   "year_rank": 177,
-   "rank": 156,
-   "views": 312914
-  },
-  {
-   "title": "Nosferatu (2024 film)",
-   "wikiquote": "Nosferatu (2024 film)",
-   "kind": "film",
-   "description": "Film by Robert Eggers",
-   "views_week": 95589,
-   "views_year": 167514,
-   "week_rank": 31,
-   "year_rank": 190,
-   "rank": 157,
-   "views": 167514
   },
   {
    "title": "South Park",
@@ -1797,20 +1810,8 @@
    "views_week": 0,
    "views_year": 549010,
    "year_rank": 138,
-   "rank": 158,
-   "views": 549010
-  },
-  {
-   "title": "The Angry Birds Movie 3",
-   "wikiquote": "The Angry Birds Movie 3",
-   "kind": "film",
-   "description": "2026 film by John Rice",
-   "views_week": 107558,
-   "views_year": 107558,
-   "week_rank": 25,
-   "year_rank": 198,
    "rank": 159,
-   "views": 107558
+   "views": 549010
   },
   {
    "title": "It – Welcome to Derry",
@@ -1819,21 +1820,33 @@
    "description": "American supernatural horror television series",
    "views_week": 0,
    "views_year": 536582,
-   "year_rank": 139,
+   "year_rank": 140,
    "rank": 160,
    "views": 536582
   },
   {
-   "title": "In a Holidaze",
-   "wikiquote": "In a Holidaze",
+   "title": "The Grinch (film)",
+   "wikiquote": "The Grinch (film)",
    "kind": "film",
-   "description": "2026 Christmas film",
-   "views_week": 36215,
-   "views_year": 380848,
-   "week_rank": 76,
-   "year_rank": 160,
+   "description": "2018 Illumination film",
+   "views_week": 92663,
+   "views_year": 159454,
+   "week_rank": 38,
+   "year_rank": 194,
    "rank": 161,
-   "views": 380848
+   "views": 159454
+  },
+  {
+   "title": "Strike (TV series)",
+   "wikiquote": "Strike (TV series)",
+   "kind": "tv",
+   "description": "British crime drama series (2017–)",
+   "views_week": 55339,
+   "views_year": 304359,
+   "week_rank": 57,
+   "year_rank": 183,
+   "rank": 162,
+   "views": 304359
   },
   {
    "title": "Office Romance (2026 film)",
@@ -1842,9 +1855,21 @@
    "description": "2026 film by Ol Parker",
    "views_week": 0,
    "views_year": 519705,
-   "year_rank": 140,
-   "rank": 162,
+   "year_rank": 142,
+   "rank": 163,
    "views": 519705
+  },
+  {
+   "title": "Iron Man (2008 film)",
+   "wikiquote": "Iron Man (2008 film)",
+   "kind": "film",
+   "description": "Marvel Studios film",
+   "views_week": 50179,
+   "views_year": 312914,
+   "week_rank": 61,
+   "year_rank": 179,
+   "rank": 164,
+   "views": 312914
   },
   {
    "title": "Toy Story 4",
@@ -1853,8 +1878,8 @@
    "description": "2019 film by Josh Cooley",
    "views_week": 0,
    "views_year": 509434,
-   "year_rank": 141,
-   "rank": 163,
+   "year_rank": 143,
+   "rank": 165,
    "views": 509434
   },
   {
@@ -1865,21 +1890,9 @@
    "views_week": 41407,
    "views_year": 340918,
    "week_rank": 71,
-   "year_rank": 170,
-   "rank": 164,
+   "year_rank": 171,
+   "rank": 166,
    "views": 340918
-  },
-  {
-   "title": "Focker In-Law",
-   "wikiquote": "Focker In-Law",
-   "kind": "film",
-   "description": "2026 film by John Hamburg",
-   "views_week": 51202,
-   "views_year": 299949,
-   "week_rank": 61,
-   "year_rank": 182,
-   "rank": 165,
-   "views": 299949
   },
   {
    "title": "28 Days Later",
@@ -1888,8 +1901,8 @@
    "description": "2002 film by Danny Boyle",
    "views_week": 0,
    "views_year": 502020,
-   "year_rank": 142,
-   "rank": 166,
+   "year_rank": 144,
+   "rank": 167,
    "views": 502020
   },
   {
@@ -1899,45 +1912,81 @@
    "description": "2021 American television sitcom)",
    "views_week": 0,
    "views_year": 500052,
-   "year_rank": 143,
-   "rank": 167,
+   "year_rank": 145,
+   "rank": 168,
    "views": 500052
+  },
+  {
+   "title": "Dirty Harry",
+   "wikiquote": "Dirty Harry",
+   "kind": "film",
+   "description": "1971 film by Don Siegel",
+   "views_week": 99823,
+   "views_year": 99823,
+   "week_rank": 34,
+   "year_rank": 202,
+   "rank": 169,
+   "views": 99823
+  },
+  {
+   "title": "Miracle on 34th Street",
+   "wikiquote": "Miracle on 34th Street (1947 film)",
+   "kind": "film",
+   "description": "1947 film by George Seaton",
+   "views_week": 99252,
+   "views_year": 99252,
+   "week_rank": 35,
+   "year_rank": 203,
+   "rank": 170,
+   "views": 99252
+  },
+  {
+   "title": "In a Holidaze",
+   "wikiquote": "In a Holidaze",
+   "kind": "film",
+   "description": "2026 Christmas film",
+   "views_week": 27893,
+   "views_year": 380848,
+   "week_rank": 94,
+   "year_rank": 161,
+   "rank": 171,
+   "views": 380848
+  },
+  {
+   "title": "Mystic River (film)",
+   "wikiquote": "Mystic River (film)",
+   "kind": "film",
+   "description": "2003 American drama film directed by Clint Eastwood",
+   "views_week": 93662,
+   "views_year": 101716,
+   "week_rank": 37,
+   "year_rank": 200,
+   "rank": 172,
+   "views": 101716
+  },
+  {
+   "title": "Focker In-Law",
+   "wikiquote": "Focker In-Law",
+   "kind": "film",
+   "description": "2026 film by John Hamburg",
+   "views_week": 43480,
+   "views_year": 299949,
+   "week_rank": 67,
+   "year_rank": 185,
+   "rank": 173,
+   "views": 299949
   },
   {
    "title": "X-Men (film)",
    "wikiquote": "X-Men (film)",
    "kind": "film",
    "description": "2000 film",
-   "views_week": 44750,
+   "views_week": 36251,
    "views_year": 309684,
-   "week_rank": 68,
-   "year_rank": 179,
-   "rank": 168,
+   "week_rank": 76,
+   "year_rank": 181,
+   "rank": 174,
    "views": 309684
-  },
-  {
-   "title": "The Muppet Christmas Carol",
-   "wikiquote": "The Muppet Christmas Carol",
-   "kind": "film",
-   "description": "1992 Christmas musical film by Brian Henson",
-   "views_week": 74501,
-   "views_year": 188430,
-   "week_rank": 39,
-   "year_rank": 189,
-   "rank": 169,
-   "views": 188430
-  },
-  {
-   "title": "A Christmas Story",
-   "wikiquote": "A Christmas Story",
-   "kind": "film",
-   "description": "1983 film by Bob Clark",
-   "views_week": 91861,
-   "views_year": 111127,
-   "week_rank": 34,
-   "year_rank": 197,
-   "rank": 170,
-   "views": 111127
   },
   {
    "title": "Dawson's Creek",
@@ -1946,21 +1995,9 @@
    "description": "American teen drama television series (1998–2003)",
    "views_week": 0,
    "views_year": 454313,
-   "year_rank": 145,
-   "rank": 171,
+   "year_rank": 146,
+   "rank": 175,
    "views": 454313
-  },
-  {
-   "title": "The Grinch (film)",
-   "wikiquote": "The Grinch (film)",
-   "kind": "film",
-   "description": "2018 Illumination film",
-   "views_week": 78184,
-   "views_year": 136473,
-   "week_rank": 37,
-   "year_rank": 192,
-   "rank": 172,
-   "views": 136473
   },
   {
    "title": "Can This Love Be Translated?",
@@ -1969,9 +2006,21 @@
    "description": "2026 South Korean television series",
    "views_week": 0,
    "views_year": 439673,
-   "year_rank": 146,
-   "rank": 173,
+   "year_rank": 147,
+   "rank": 176,
    "views": 439673
+  },
+  {
+   "title": "Home Alone 3",
+   "wikiquote": "Home Alone 3",
+   "kind": "film",
+   "description": "1997 film by Raja Gosnell",
+   "views_week": 84128,
+   "views_year": 100932,
+   "week_rank": 40,
+   "year_rank": 201,
+   "rank": 177,
+   "views": 100932
   },
   {
    "title": "Dunkirk (2017 film)",
@@ -1980,21 +2029,9 @@
    "description": "2017 film by Christopher Nolan",
    "views_week": 0,
    "views_year": 426496,
-   "year_rank": 147,
-   "rank": 174,
+   "year_rank": 149,
+   "rank": 178,
    "views": 426496
-  },
-  {
-   "title": "Dirty Harry",
-   "wikiquote": "Dirty Harry",
-   "kind": "film",
-   "description": "1971 film by Don Siegel",
-   "views_week": 83147,
-   "views_year": 83147,
-   "week_rank": 35,
-   "year_rank": 201,
-   "rank": 175,
-   "views": 83147
   },
   {
    "title": "Memento (film)",
@@ -2003,9 +2040,21 @@
    "description": "2000 film by Christopher Nolan",
    "views_week": 0,
    "views_year": 415166,
-   "year_rank": 150,
-   "rank": 176,
+   "year_rank": 151,
+   "rank": 179,
    "views": 415166
+  },
+  {
+   "title": "Jingle All the Way",
+   "wikiquote": "Jingle All the Way (1996 film)",
+   "kind": "film",
+   "description": "1996 film by Brian Levant",
+   "views_week": 79436,
+   "views_year": 97102,
+   "week_rank": 42,
+   "year_rank": 205,
+   "rank": 180,
+   "views": 97102
   },
   {
    "title": "Friday the 13th (1980 film)",
@@ -2014,8 +2063,8 @@
    "description": "1980 slasher film by Sean S. Cunningham",
    "views_week": 0,
    "views_year": 412718,
-   "year_rank": 151,
-   "rank": 177,
+   "year_rank": 153,
+   "rank": 181,
    "views": 412718
   },
   {
@@ -2025,8 +2074,8 @@
    "description": "1995 film by John Lasseter",
    "views_week": 0,
    "views_year": 411937,
-   "year_rank": 152,
-   "rank": 178,
+   "year_rank": 154,
+   "rank": 182,
    "views": 411937
   },
   {
@@ -2036,21 +2085,21 @@
    "description": "2026 animated film",
    "views_week": 0,
    "views_year": 410018,
-   "year_rank": 153,
-   "rank": 179,
+   "year_rank": 155,
+   "rank": 183,
    "views": 410018
   },
   {
-   "title": "Mystic River (film)",
-   "wikiquote": "Mystic River (film)",
+   "title": "A Fistful of Dollars",
+   "wikiquote": "A Fistful of Dollars",
    "kind": "film",
-   "description": "2003 American drama film directed by Clint Eastwood",
-   "views_week": 78552,
-   "views_year": 86606,
-   "week_rank": 36,
-   "year_rank": 200,
-   "rank": 180,
-   "views": 86606
+   "description": "1964 film directed by Sergio Leone",
+   "views_week": 81081,
+   "views_year": 81081,
+   "week_rank": 41,
+   "year_rank": 206,
+   "rank": 184,
+   "views": 81081
   },
   {
    "title": "The Mandalorian",
@@ -2059,8 +2108,8 @@
    "description": "American television series",
    "views_week": 0,
    "views_year": 395887,
-   "year_rank": 156,
-   "rank": 181,
+   "year_rank": 157,
+   "rank": 185,
    "views": 395887
   },
   {
@@ -2070,8 +2119,8 @@
    "description": "2023 American animated film",
    "views_week": 0,
    "views_year": 395358,
-   "year_rank": 157,
-   "rank": 182,
+   "year_rank": 158,
+   "rank": 186,
    "views": 395358
   },
   {
@@ -2081,9 +2130,21 @@
    "description": "2019 film by Rian Johnson",
    "views_week": 0,
    "views_year": 393081,
-   "year_rank": 158,
-   "rank": 183,
+   "year_rank": 159,
+   "rank": 187,
    "views": 393081
+  },
+  {
+   "title": "The Santa Clause",
+   "wikiquote": "The Santa Clause",
+   "kind": "film",
+   "description": "1994 film by John Pasquin",
+   "views_week": 78245,
+   "views_year": 78245,
+   "week_rank": 43,
+   "year_rank": 207,
+   "rank": 188,
+   "views": 78245
   },
   {
    "title": "Lost Highway (film)",
@@ -2092,8 +2153,8 @@
    "description": "1997 film by David Lynch",
    "views_week": 0,
    "views_year": 389924,
-   "year_rank": 159,
-   "rank": 184,
+   "year_rank": 160,
+   "rank": 189,
    "views": 389924
   },
   {
@@ -2103,8 +2164,8 @@
    "description": "2017 German science-fiction television series",
    "views_week": 0,
    "views_year": 379572,
-   "year_rank": 161,
-   "rank": 185,
+   "year_rank": 162,
+   "rank": 190,
    "views": 379572
   },
   {
@@ -2114,9 +2175,21 @@
    "description": "2002 film by Sam Raimi",
    "views_week": 0,
    "views_year": 376718,
-   "year_rank": 162,
-   "rank": 186,
+   "year_rank": 163,
+   "rank": 191,
    "views": 376718
+  },
+  {
+   "title": "The Nightmare Before Christmas",
+   "wikiquote": "The Nightmare Before Christmas",
+   "kind": "film",
+   "description": "1993 film by Henry Selick",
+   "views_week": 19622,
+   "views_year": 295551,
+   "week_rank": 110,
+   "year_rank": 186,
+   "rank": 192,
+   "views": 295551
   },
   {
    "title": "Blade Runner",
@@ -2125,8 +2198,8 @@
    "description": "1982 film by Ridley Scott",
    "views_week": 0,
    "views_year": 373543,
-   "year_rank": 163,
-   "rank": 187,
+   "year_rank": 164,
+   "rank": 193,
    "views": 373543
   },
   {
@@ -2137,8 +2210,20 @@
    "views_week": 0,
    "views_year": 370095,
    "year_rank": 165,
-   "rank": 188,
+   "rank": 194,
    "views": 370095
+  },
+  {
+   "title": "The Holdovers",
+   "wikiquote": "The Holdovers",
+   "kind": "film",
+   "description": "2023 film by Alexander Payne",
+   "views_week": 73199,
+   "views_year": 73199,
+   "week_rank": 45,
+   "year_rank": 209,
+   "rank": 195,
+   "views": 73199
   },
   {
    "title": "Coraline (film)",
@@ -2148,8 +2233,20 @@
    "views_week": 0,
    "views_year": 365749,
    "year_rank": 166,
-   "rank": 189,
+   "rank": 196,
    "views": 365749
+  },
+  {
+   "title": "The Witch (2015 film)",
+   "wikiquote": "The Witch (2015 film)",
+   "kind": "film",
+   "description": "Film by Robert Eggers",
+   "views_week": 72931,
+   "views_year": 72931,
+   "week_rank": 46,
+   "year_rank": 210,
+   "rank": 197,
+   "views": 72931
   },
   {
    "title": "Moana (2016 film)",
@@ -2159,7 +2256,7 @@
    "views_week": 0,
    "views_year": 363380,
    "year_rank": 167,
-   "rank": 190,
+   "rank": 198,
    "views": 363380
   },
   {
@@ -2170,7 +2267,7 @@
    "views_week": 0,
    "views_year": 362455,
    "year_rank": 168,
-   "rank": 191,
+   "rank": 199,
    "views": 362455
   },
   {
@@ -2181,20 +2278,20 @@
    "views_week": 0,
    "views_year": 354794,
    "year_rank": 169,
-   "rank": 192,
+   "rank": 200,
    "views": 354794
   },
   {
-   "title": "Miracle on 34th Street",
-   "wikiquote": "Miracle on 34th Street (1947 film)",
+   "title": "The Outlaw Josey Wales",
+   "wikiquote": "The Outlaw Josey Wales",
    "kind": "film",
-   "description": "1947 film by George Seaton",
-   "views_week": 68380,
-   "views_year": 68380,
-   "week_rank": 43,
-   "year_rank": 205,
-   "rank": 193,
-   "views": 68380
+   "description": "1976 film by Clint Eastwood",
+   "views_week": 69160,
+   "views_year": 69160,
+   "week_rank": 48,
+   "year_rank": 211,
+   "rank": 201,
+   "views": 69160
   },
   {
    "title": "The Gentlemen (2019 film)",
@@ -2203,21 +2300,21 @@
    "description": "Crime comedy film by Guy Ritchie",
    "views_week": 0,
    "views_year": 338902,
-   "year_rank": 172,
-   "rank": 194,
+   "year_rank": 173,
+   "rank": 202,
    "views": 338902
   },
   {
-   "title": "A Fistful of Dollars",
-   "wikiquote": "A Fistful of Dollars",
+   "title": "Jumanji (film)",
+   "wikiquote": "Jumanji (1995 film)",
    "kind": "film",
-   "description": "1964 film directed by Sergio Leone",
-   "views_week": 67159,
-   "views_year": 67159,
-   "week_rank": 46,
-   "year_rank": 206,
-   "rank": 195,
-   "views": 67159
+   "description": "1995 film directed by Joe Johnston",
+   "views_week": 66442,
+   "views_year": 66442,
+   "week_rank": 50,
+   "year_rank": 212,
+   "rank": 203,
+   "views": 66442
   },
   {
    "title": "Hellraiser",
@@ -2226,8 +2323,8 @@
    "description": "1987 film by Clive Barker",
    "views_week": 0,
    "views_year": 327216,
-   "year_rank": 173,
-   "rank": 196,
+   "year_rank": 175,
+   "rank": 204,
    "views": 327216
   },
   {
@@ -2237,9 +2334,9 @@
    "description": "2014 film by Clint Eastwood",
    "views_week": 65256,
    "views_year": 65256,
-   "week_rank": 48,
-   "year_rank": 207,
-   "rank": 197,
+   "week_rank": 51,
+   "year_rank": 213,
+   "rank": 205,
    "views": 65256
   },
   {
@@ -2249,8 +2346,8 @@
    "description": "1955 film by Elia Kazan",
    "views_week": 0,
    "views_year": 325243,
-   "year_rank": 174,
-   "rank": 198,
+   "year_rank": 176,
+   "rank": 206,
    "views": 325243
   },
   {
@@ -2260,8 +2357,8 @@
    "description": "2024 film by Mike Flanagan",
    "views_week": 0,
    "views_year": 321878,
-   "year_rank": 175,
-   "rank": 199,
+   "year_rank": 177,
+   "rank": 207,
    "views": 321878
   },
   {
@@ -2271,21 +2368,9 @@
    "description": "2010 film by Lee Unkrich",
    "views_week": 0,
    "views_year": 321424,
-   "year_rank": 176,
-   "rank": 200,
+   "year_rank": 178,
+   "rank": 208,
    "views": 321424
-  },
-  {
-   "title": "Home Alone 3",
-   "wikiquote": "Home Alone 3",
-   "kind": "film",
-   "description": "1997 film by Raja Gosnell",
-   "views_week": 59145,
-   "views_year": 75949,
-   "week_rank": 52,
-   "year_rank": 202,
-   "rank": 201,
-   "views": 75949
   },
   {
    "title": "The Shining (film)",
@@ -2294,8 +2379,8 @@
    "description": "1980 film by Stanley Kubrick",
    "views_week": 0,
    "views_year": 310520,
-   "year_rank": 178,
-   "rank": 202,
+   "year_rank": 180,
+   "rank": 209,
    "views": 310520
   },
   {
@@ -2305,93 +2390,69 @@
    "description": "James Bond film by Martin Campbell",
    "views_week": 0,
    "views_year": 308799,
-   "year_rank": 180,
-   "rank": 203,
+   "year_rank": 182,
+   "rank": 210,
    "views": 308799
   },
   {
-   "title": "Jingle All the Way",
-   "wikiquote": "Jingle All the Way (1996 film)",
+   "title": "Red One (film)",
+   "wikiquote": "Red One (film)",
    "kind": "film",
-   "description": "1996 film by Brian Levant",
-   "views_week": 57293,
-   "views_year": 74959,
-   "week_rank": 56,
-   "year_rank": 203,
-   "rank": 204,
-   "views": 74959
+   "description": "2024 film by Jake Kasdan",
+   "views_week": 55269,
+   "views_year": 63776,
+   "week_rank": 58,
+   "year_rank": 214,
+   "rank": 211,
+   "views": 63776
+  },
+  {
+   "title": "Miracle on 34th Street (1994 film)",
+   "wikiquote": "Miracle on 34th Street (1994 film)",
+   "kind": "film",
+   "description": "1994 film by Les Mayfield",
+   "views_week": 56365,
+   "views_year": 56365,
+   "week_rank": 55,
+   "year_rank": 215,
+   "rank": 212,
+   "views": 56365
+  },
+  {
+   "title": "Scrooged",
+   "wikiquote": "Scrooged",
+   "kind": "film",
+   "description": "1988 film by Richard Donner",
+   "views_week": 53510,
+   "views_year": 53510,
+   "week_rank": 60,
+   "year_rank": 216,
+   "rank": 213,
+   "views": 53510
   },
   {
    "title": "Eternals (film)",
    "wikiquote": "Eternals (film)",
    "kind": "film",
    "description": "2021 Marvel Studios film",
-   "views_week": 55206,
+   "views_week": 46189,
    "views_year": 74573,
-   "week_rank": 57,
-   "year_rank": 204,
-   "rank": 205,
+   "week_rank": 65,
+   "year_rank": 208,
+   "rank": 214,
    "views": 74573
-  },
-  {
-   "title": "The Outlaw Josey Wales",
-   "wikiquote": "The Outlaw Josey Wales",
-   "kind": "film",
-   "description": "1976 film by Clint Eastwood",
-   "views_week": 58448,
-   "views_year": 58448,
-   "week_rank": 54,
-   "year_rank": 209,
-   "rank": 206,
-   "views": 58448
-  },
-  {
-   "title": "The Santa Clause",
-   "wikiquote": "The Santa Clause",
-   "kind": "film",
-   "description": "1994 film by John Pasquin",
-   "views_week": 58344,
-   "views_year": 58344,
-   "week_rank": 55,
-   "year_rank": 210,
-   "rank": 207,
-   "views": 58344
   },
   {
    "title": "Loki (TV series)",
    "wikiquote": "Loki (TV series)",
    "kind": "tv",
    "description": "2021 Marvel Studios television series",
-   "views_week": 48542,
+   "views_week": 37853,
    "views_year": 97295,
-   "week_rank": 64,
-   "year_rank": 199,
-   "rank": 208,
+   "week_rank": 74,
+   "year_rank": 204,
+   "rank": 215,
    "views": 97295
-  },
-  {
-   "title": "The Holdovers",
-   "wikiquote": "The Holdovers",
-   "kind": "film",
-   "description": "2023 film by Alexander Payne",
-   "views_week": 50419,
-   "views_year": 50419,
-   "week_rank": 62,
-   "year_rank": 211,
-   "rank": 209,
-   "views": 50419
-  },
-  {
-   "title": "The Witch (2015 film)",
-   "wikiquote": "The Witch (2015 film)",
-   "kind": "film",
-   "description": "Film by Robert Eggers",
-   "views_week": 49359,
-   "views_year": 49359,
-   "week_rank": 63,
-   "year_rank": 213,
-   "rank": 210,
-   "views": 49359
   },
   {
    "title": "Play Misty for Me",
@@ -2400,34 +2461,34 @@
    "description": "1971 psychological thriller film by Clint Eastwood",
    "views_week": 47497,
    "views_year": 47497,
-   "week_rank": 66,
-   "year_rank": 214,
-   "rank": 211,
+   "week_rank": 63,
+   "year_rank": 219,
+   "rank": 216,
    "views": 47497
   },
   {
-   "title": "Jumanji (film)",
-   "wikiquote": "Jumanji (1995 film)",
+   "title": "The Italian Job",
+   "wikiquote": "The Italian Job (1969 film)",
    "kind": "film",
-   "description": "1995 film directed by Joe Johnston",
-   "views_week": 44429,
-   "views_year": 44429,
-   "week_rank": 69,
-   "year_rank": 216,
-   "rank": 212,
-   "views": 44429
+   "description": "1969 British film by Peter Collinson",
+   "views_week": 27989,
+   "views_year": 108485,
+   "week_rank": 93,
+   "year_rank": 199,
+   "rank": 217,
+   "views": 108485
   },
   {
-   "title": "Black Widow (2021 film)",
-   "wikiquote": "Black Widow (2021 film)",
+   "title": "The Northman",
+   "wikiquote": "The Northman",
    "kind": "film",
-   "description": "Marvel Studios film",
-   "views_week": 42718,
-   "views_year": 49988,
-   "week_rank": 70,
-   "year_rank": 212,
-   "rank": 213,
-   "views": 49988
+   "description": "2022 film by Robert Eggers",
+   "views_week": 43383,
+   "views_year": 43383,
+   "week_rank": 68,
+   "year_rank": 220,
+   "rank": 218,
+   "views": 43383
   },
   {
    "title": "Letters from Iwo Jima",
@@ -2437,45 +2498,69 @@
    "views_week": 41053,
    "views_year": 41053,
    "week_rank": 72,
-   "year_rank": 217,
-   "rank": 214,
+   "year_rank": 221,
+   "rank": 219,
    "views": 41053
   },
   {
-   "title": "Red One (film)",
-   "wikiquote": "Red One (film)",
+   "title": "Black Widow (2021 film)",
+   "wikiquote": "Black Widow (2021 film)",
    "kind": "film",
-   "description": "2024 film by Jake Kasdan",
-   "views_week": 36301,
-   "views_year": 44808,
-   "week_rank": 75,
-   "year_rank": 215,
-   "rank": 215,
-   "views": 44808
-  },
-  {
-   "title": "Gifted (2017 film)",
-   "wikiquote": "Gifted",
-   "kind": "film",
-   "description": "2017 film by Marc Webb",
-   "views_week": 16361,
-   "views_year": 116861,
-   "week_rank": 108,
-   "year_rank": 196,
-   "rank": 216,
-   "views": 116861
-  },
-  {
-   "title": "Scrooged",
-   "wikiquote": "Scrooged",
-   "kind": "film",
-   "description": "1988 film by Richard Donner",
-   "views_week": 35861,
-   "views_year": 35861,
-   "week_rank": 78,
+   "description": "Marvel Studios film",
+   "views_week": 34766,
+   "views_year": 49988,
+   "week_rank": 82,
    "year_rank": 218,
-   "rank": 217,
-   "views": 35861
+   "rank": 220,
+   "views": 49988
+  },
+  {
+   "title": "Home Alone 4",
+   "wikiquote": "Home Alone 4",
+   "kind": "film",
+   "description": "2002 film by Rod Daniel",
+   "views_week": 37531,
+   "views_year": 37531,
+   "week_rank": 75,
+   "year_rank": 222,
+   "rank": 221,
+   "views": 37531
+  },
+  {
+   "title": "Last Christmas (film)",
+   "wikiquote": "Last Christmas (film)",
+   "kind": "film",
+   "description": "2019 film by Paul Feig",
+   "views_week": 33030,
+   "views_year": 50188,
+   "week_rank": 89,
+   "year_rank": 217,
+   "rank": 222,
+   "views": 50188
+  },
+  {
+   "title": "Die Hard 2",
+   "wikiquote": "Die Hard 2: Die Harder",
+   "kind": "film",
+   "description": "1990 film by Renny Harlin",
+   "views_week": 35147,
+   "views_year": 35147,
+   "week_rank": 79,
+   "year_rank": 223,
+   "rank": 223,
+   "views": 35147
+  },
+  {
+   "title": "Four Christmases",
+   "wikiquote": "Four Christmases",
+   "kind": "film",
+   "description": "2008 American Christmas comedy drama film",
+   "views_week": 35045,
+   "views_year": 35045,
+   "week_rank": 80,
+   "year_rank": 224,
+   "rank": 224,
+   "views": 35045
   },
   {
    "title": "Sudden Impact",
@@ -2484,9 +2569,9 @@
    "description": "1983 film by Clint Eastwood",
    "views_week": 34806,
    "views_year": 34806,
-   "week_rank": 80,
-   "year_rank": 220,
-   "rank": 218,
+   "week_rank": 81,
+   "year_rank": 225,
+   "rank": 225,
    "views": 34806
   },
   {
@@ -2496,9 +2581,9 @@
    "description": "2016 film by Clint Eastwood",
    "views_week": 34638,
    "views_year": 34638,
-   "week_rank": 81,
-   "year_rank": 221,
-   "rank": 219,
+   "week_rank": 83,
+   "year_rank": 226,
+   "rank": 226,
    "views": 34638
   },
   {
@@ -2508,9 +2593,9 @@
    "description": "2009 biographical sports drama film",
    "views_week": 34559,
    "views_year": 34559,
-   "week_rank": 82,
-   "year_rank": 222,
-   "rank": 220,
+   "week_rank": 84,
+   "year_rank": 227,
+   "rank": 227,
    "views": 34559
   },
   {
@@ -2520,9 +2605,9 @@
    "description": "Television series",
    "views_week": 34095,
    "views_year": 34095,
-   "week_rank": 83,
-   "year_rank": 223,
-   "rank": 221,
+   "week_rank": 85,
+   "year_rank": 228,
+   "rank": 228,
    "views": 34095
   },
   {
@@ -2532,9 +2617,9 @@
    "description": "1973 film by Clint Eastwood",
    "views_week": 33992,
    "views_year": 33992,
-   "week_rank": 84,
-   "year_rank": 224,
-   "rank": 222,
+   "week_rank": 86,
+   "year_rank": 229,
+   "rank": 229,
    "views": 33992
   },
   {
@@ -2544,9 +2629,9 @@
    "description": "1986 American war film by Clint Eastwood",
    "views_week": 33138,
    "views_year": 33138,
-   "week_rank": 85,
-   "year_rank": 226,
-   "rank": 223,
+   "week_rank": 88,
+   "year_rank": 231,
+   "rank": 230,
    "views": 33138
   },
   {
@@ -2556,22 +2641,10 @@
    "description": "1965 film directed by Sergio Leone",
    "views_week": 32402,
    "views_year": 32402,
-   "week_rank": 86,
-   "year_rank": 227,
-   "rank": 224,
+   "week_rank": 90,
+   "year_rank": 233,
+   "rank": 231,
    "views": 32402
-  },
-  {
-   "title": "Miracle on 34th Street (1994 film)",
-   "wikiquote": "Miracle on 34th Street (1994 film)",
-   "kind": "film",
-   "description": "1994 film by Les Mayfield",
-   "views_week": 32073,
-   "views_year": 32073,
-   "week_rank": 87,
-   "year_rank": 228,
-   "rank": 225,
-   "views": 32073
   },
   {
    "title": "In the Line of Fire",
@@ -2580,10 +2653,34 @@
    "description": "1993 political action thriller film by Wolfgang Petersen",
    "views_week": 31511,
    "views_year": 31511,
-   "week_rank": 88,
-   "year_rank": 229,
-   "rank": 226,
+   "week_rank": 91,
+   "year_rank": 234,
+   "rank": 232,
    "views": 31511
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone (film)",
+   "wikiquote": "Harry Potter and the Philosopher's Stone (film)",
+   "kind": "film",
+   "description": "2001 film by Chris Columbus",
+   "views_week": 29799,
+   "views_year": 29799,
+   "week_rank": 92,
+   "year_rank": 236,
+   "rank": 233,
+   "views": 29799
+  },
+  {
+   "title": "Gremlins",
+   "wikiquote": "Gremlins",
+   "kind": "film",
+   "description": "1984 film by Joe Dante",
+   "views_week": 27746,
+   "views_year": 27746,
+   "week_rank": 96,
+   "year_rank": 238,
+   "rank": 234,
+   "views": 27746
   },
   {
    "title": "Flags of Our Fathers (film)",
@@ -2592,9 +2689,9 @@
    "description": "2006 film by Clint Eastwood",
    "views_week": 27422,
    "views_year": 27422,
-   "week_rank": 89,
-   "year_rank": 230,
-   "rank": 227,
+   "week_rank": 98,
+   "year_rank": 239,
+   "rank": 235,
    "views": 27422
   },
   {
@@ -2604,58 +2701,118 @@
    "description": "1973 American film",
    "views_week": 26463,
    "views_year": 26463,
-   "week_rank": 90,
-   "year_rank": 231,
-   "rank": 228,
+   "week_rank": 99,
+   "year_rank": 240,
+   "rank": 236,
    "views": 26463
   },
   {
-   "title": "The Northman",
-   "wikiquote": "The Northman",
+   "title": "Krampus (film)",
+   "wikiquote": "Krampus (film)",
    "kind": "film",
-   "description": "2022 film by Robert Eggers",
-   "views_week": 25757,
-   "views_year": 25757,
-   "week_rank": 92,
-   "year_rank": 232,
-   "rank": 229,
-   "views": 25757
-  },
-  {
-   "title": "Pride & Prejudice (2005 film)",
-   "wikiquote": "Pride and Prejudice (2005 film)",
-   "kind": "film",
-   "description": "2005 film by Joe Wright",
-   "views_week": 14429,
-   "views_year": 59685,
-   "week_rank": 112,
-   "year_rank": 208,
-   "rank": 230,
-   "views": 59685
-  },
-  {
-   "title": "Last Christmas (film)",
-   "wikiquote": "Last Christmas (film)",
-   "kind": "film",
-   "description": "2019 film by Paul Feig",
-   "views_week": 18614,
-   "views_year": 35772,
+   "description": "2015 film by Michael Dougherty",
+   "views_week": 23817,
+   "views_year": 32560,
    "week_rank": 103,
-   "year_rank": 219,
-   "rank": 231,
-   "views": 35772
+   "year_rank": 232,
+   "rank": 237,
+   "views": 32560
   },
   {
-   "title": "Four Christmases",
-   "wikiquote": "Four Christmases",
+   "title": "The Santa Clause 2",
+   "wikiquote": "The Santa Clause 2",
    "kind": "film",
-   "description": "2008 American Christmas comedy drama film",
-   "views_week": 21215,
-   "views_year": 21215,
-   "week_rank": 95,
-   "year_rank": 233,
-   "rank": 232,
-   "views": 21215
+   "description": "2002 film by Michael Lembeck",
+   "views_week": 23880,
+   "views_year": 23880,
+   "week_rank": 101,
+   "year_rank": 241,
+   "rank": 238,
+   "views": 23880
+  },
+  {
+   "title": "Scrooge (1951 film)",
+   "wikiquote": "Scrooge (1951 film)",
+   "kind": "film",
+   "description": "1951 film by Brian Desmond Hurst",
+   "views_week": 23875,
+   "views_year": 23875,
+   "week_rank": 102,
+   "year_rank": 242,
+   "rank": 239,
+   "views": 23875
+  },
+  {
+   "title": "Bad Santa",
+   "wikiquote": "Bad Santa",
+   "kind": "film",
+   "description": "2003 film directed by Terry Zwigoff",
+   "views_week": 23691,
+   "views_year": 23691,
+   "week_rank": 104,
+   "year_rank": 243,
+   "rank": 240,
+   "views": 23691
+  },
+  {
+   "title": "Christmas with the Kranks",
+   "wikiquote": "Christmas with the Kranks",
+   "kind": "film",
+   "description": "2004 film by Joe Roth",
+   "views_week": 21317,
+   "views_year": 29941,
+   "week_rank": 107,
+   "year_rank": 235,
+   "rank": 241,
+   "views": 29941
+  },
+  {
+   "title": "Uncle Buck",
+   "wikiquote": "Uncle Buck",
+   "kind": "film",
+   "description": "1989 film by John Hughes",
+   "views_week": 20813,
+   "views_year": 29425,
+   "week_rank": 109,
+   "year_rank": 237,
+   "rank": 242,
+   "views": 29425
+  },
+  {
+   "title": "A Christmas Story Christmas",
+   "wikiquote": "A Christmas Story Christmas",
+   "kind": "film",
+   "description": "2022 film by Clay Kaytis",
+   "views_week": 22239,
+   "views_year": 22239,
+   "week_rank": 105,
+   "year_rank": 244,
+   "rank": 243,
+   "views": 22239
+  },
+  {
+   "title": "Meet Me in St. Louis",
+   "wikiquote": "Meet Me in St. Louis",
+   "kind": "film",
+   "description": "1944 American musical film by Vincente Minnelli",
+   "views_week": 21622,
+   "views_year": 21622,
+   "week_rank": 106,
+   "year_rank": 245,
+   "rank": 244,
+   "views": 21622
+  },
+  {
+   "title": "A Christmas Carol (2009 film)",
+   "wikiquote": "A Christmas Carol (2009 film)",
+   "kind": "film",
+   "description": "2009 film by Robert Zemeckis",
+   "views_week": 20974,
+   "views_year": 20974,
+   "week_rank": 108,
+   "year_rank": 246,
+   "rank": 245,
+   "views": 20974
   },
   {
    "title": "Sweetpea (TV series)",
@@ -2664,22 +2821,10 @@
    "description": "2024 British dark comedy-drama television series",
    "views_week": 16961,
    "views_year": 33202,
-   "week_rank": 106,
-   "year_rank": 225,
-   "rank": 233,
+   "week_rank": 118,
+   "year_rank": 230,
+   "rank": 246,
    "views": 33202
-  },
-  {
-   "title": "Die Hard 2",
-   "wikiquote": "Die Hard 2: Die Harder",
-   "kind": "film",
-   "description": "1990 film by Renny Harlin",
-   "views_week": 19462,
-   "views_year": 19462,
-   "week_rank": 96,
-   "year_rank": 234,
-   "rank": 234,
-   "views": 19462
   },
   {
    "title": "Millennium (TV series)",
@@ -2688,9 +2833,9 @@
    "description": "American television series",
    "views_week": 19319,
    "views_year": 19319,
-   "week_rank": 97,
-   "year_rank": 235,
-   "rank": 235,
+   "week_rank": 111,
+   "year_rank": 247,
+   "rank": 247,
    "views": 19319
   },
   {
@@ -2700,22 +2845,10 @@
    "description": "2024 film by Dougal Wilson",
    "views_week": 19268,
    "views_year": 19268,
-   "week_rank": 98,
-   "year_rank": 236,
-   "rank": 236,
+   "week_rank": 112,
+   "year_rank": 248,
+   "rank": 248,
    "views": 19268
-  },
-  {
-   "title": "Home Alone 4",
-   "wikiquote": "Home Alone 4",
-   "kind": "film",
-   "description": "2002 film by Rod Daniel",
-   "views_week": 19169,
-   "views_year": 19169,
-   "week_rank": 99,
-   "year_rank": 237,
-   "rank": 237,
-   "views": 19169
   },
   {
    "title": "Trouble with the Curve",
@@ -2724,9 +2857,9 @@
    "description": "2012 film by Robert Lorenz",
    "views_week": 19164,
    "views_year": 19164,
-   "week_rank": 101,
-   "year_rank": 238,
-   "rank": 238,
+   "week_rank": 114,
+   "year_rank": 249,
+   "rank": 249,
    "views": 19164
   },
   {
@@ -2736,58 +2869,10 @@
    "description": "2008 film by Clint Eastwood",
    "views_week": 18632,
    "views_year": 18632,
-   "week_rank": 102,
-   "year_rank": 239,
-   "rank": 239,
+   "week_rank": 115,
+   "year_rank": 250,
+   "rank": 250,
    "views": 18632
-  },
-  {
-   "title": "Chitty Chitty Bang Bang",
-   "wikiquote": "Chitty Chitty Bang Bang",
-   "kind": "film",
-   "description": "1968 musical fantasy film by Ken Hughes",
-   "views_week": 17030,
-   "views_year": 17030,
-   "week_rank": 105,
-   "year_rank": 240,
-   "rank": 240,
-   "views": 17030
-  },
-  {
-   "title": "Empire of the Sun (film)",
-   "wikiquote": "Empire of the Sun",
-   "kind": "film",
-   "description": "1987 film by Steven Spielberg",
-   "views_week": 16797,
-   "views_year": 16797,
-   "week_rank": 107,
-   "year_rank": 241,
-   "rank": 241,
-   "views": 16797
-  },
-  {
-   "title": "Fantastic Four (2005 film)",
-   "wikiquote": "Fantastic Four (2005 film)",
-   "kind": "film",
-   "description": "2005 film by Tim Story",
-   "views_week": 16131,
-   "views_year": 16131,
-   "week_rank": 110,
-   "year_rank": 242,
-   "rank": 242,
-   "views": 16131
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 3",
-   "wikiquote": "Guardians of the Galaxy Vol. 3",
-   "kind": "film",
-   "description": "2023 Marvel Studios film",
-   "views_week": 15473,
-   "views_year": 15473,
-   "week_rank": 111,
-   "year_rank": 243,
-   "rank": 243,
-   "views": 15473
   }
  ]
 }

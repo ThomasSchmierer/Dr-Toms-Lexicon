@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -477,6 +477,16 @@
    "rank": 27,
    "scope": "year",
    "views": 4384293,
+   "year": ""
+  },
+  "2026-12-29": {
+   "w": "upend",
+   "line": "…Who could have imagined that so very much would be <mark>upended</mark> by one unassuming maid?",
+   "src": "Bridgerton",
+   "kind": "tv",
+   "rank": 30,
+   "scope": "year",
+   "views": 3898042,
    "year": ""
   }
  }
