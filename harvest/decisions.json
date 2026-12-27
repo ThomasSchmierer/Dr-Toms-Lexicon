@@ -3396,6 +3396,12 @@
 "w":"alakban",
 "r":"only in books (used for cross-references)"
 },
+"alakina":{
+"d":"rejected",
+"w":"alakina",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "alakj":{
 "d":"exists",
 "w":"alakj",
@@ -52679,6 +52685,12 @@
 "r":"not an English word (foreign or a name)",
 "n":1
 },
+"fionnula":{
+"d":"rejected",
+"w":"fionnula",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "fionnulla":{
 "d":"rejected",
 "w":"fionnulla",
@@ -100443,6 +100455,12 @@
 "r":"an everyday word with a prefix or suffix",
 "n":1
 },
+"marlish":{
+"d":"rejected",
+"w":"marlish",
+"r":"not in either dictionary (made up, a name or a typo)",
+"n":1
+},
 "marmaduke":{
 "d":"rejected",
 "w":"marmaduke",
@@ -125952,6 +125970,12 @@
 "w":"photocopy",
 "r":"an everyday word with a prefix or suffix",
 "n":7
+},
+"photosensitive":{
+"d":"rejected",
+"w":"photosensitive",
+"r":"an everyday word with a prefix or suffix",
+"n":1
 },
 "photoshoot":{
 "d":"rejected",
@@ -155960,7 +155984,7 @@
 "d":"rejected",
 "w":"sprout",
 "r":"everyday word",
-"n":2
+"n":3
 },
 "spud":{
 "seq":411,

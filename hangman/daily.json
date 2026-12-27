@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -488,6 +488,16 @@
    "scope": "year",
    "views": 3898042,
    "year": ""
+  },
+  "2026-12-30": {
+   "w": "absolution",
+   "line": "…I don't give a damn about your honor. You want <mark>absolution</mark>? Go catch some spies.",
+   "src": "Dune",
+   "kind": "film",
+   "rank": 2,
+   "scope": "week",
+   "views": 454161,
+   "year": "2021"
   }
  }
 }
