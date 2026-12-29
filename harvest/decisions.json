@@ -10675,12 +10675,16 @@
 "day":"2026-11-12",
 "first":"2026-11-11",
 "r":"two dictionaries agree",
-"n":1
+"n":2
 },
 "barbarous":{
-"d":"exists",
+"d":"approved",
 "w":"barbarous",
-"r":"only in books (used for cross-references)"
+"seq":5197,
+"day":"2026-12-31",
+"first":"2026-12-29",
+"r":"two dictionaries agree",
+"n":1
 },
 "barbecue":{
 "d":"rejected",
@@ -12058,6 +12062,12 @@
 "first":"2026-11-10",
 "r":"two dictionaries agree",
 "n":2
+},
+"bedouin":{
+"d":"rejected",
+"w":"bedouin",
+"r":"a name (only capitalised in the dictionary)",
+"n":1
 },
 "bedpan":{
 "d":"rejected",
@@ -40792,9 +40802,13 @@
 "n":1
 },
 "doughty":{
-"d":"exists",
+"d":"approved",
 "w":"doughty",
-"r":"only in books (used for cross-references)"
+"seq":5196,
+"day":"2026-12-31",
+"first":"2026-12-29",
+"r":"Wiktionary only",
+"n":1
 },
 "doughy":{
 "d":"rejected",
@@ -41859,7 +41873,7 @@
 "d":"rejected",
 "w":"dryden",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "dryly":{
 "d":"approved",
@@ -53656,7 +53670,7 @@
 "d":"rejected",
 "w":"flatter",
 "r":"everyday word",
-"n":1
+"n":2
 },
 "flattery":{
 "d":"rejected",
@@ -66701,7 +66715,7 @@
 "d":"rejected",
 "w":"half-witted",
 "r":"an everyday word with a prefix or suffix",
-"n":1
+"n":2
 },
 "halfback":{
 "d":"rejected",
@@ -67943,6 +67957,12 @@
 "d":"rejected",
 "w":"harish",
 "r":"an everyday word with a prefix or suffix",
+"n":1
+},
+"harith":{
+"d":"rejected",
+"w":"harith",
+"r":"not in either dictionary (made up, a name or a typo)",
 "n":1
 },
 "harken":{
@@ -78844,7 +78864,7 @@
 "d":"rejected",
 "w":"insubordinate",
 "r":"an everyday word with a prefix or suffix",
-"n":4
+"n":5
 },
 "insubordination":{
 "d":"approved",
@@ -101174,7 +101194,7 @@
 "d":"rejected",
 "w":"mate",
 "r":"everyday word",
-"n":5
+"n":6
 },
 "materialistic":{
 "d":"approved",
@@ -104212,7 +104232,7 @@
 "d":"rejected",
 "w":"mend",
 "r":"everyday word",
-"n":7
+"n":8
 },
 "mendel":{
 "d":"rejected",
@@ -133267,9 +133287,10 @@
 "r":"only in books (used for cross-references)"
 },
 "quaintness":{
-"d":"exists",
+"d":"rejected",
 "w":"quaintness",
-"r":"only in books (used for cross-references)"
+"r":"an everyday word with a prefix or suffix",
+"n":2
 },
 "quake":{
 "d":"rejected",
@@ -133603,7 +133624,7 @@
 "d":"rejected",
 "w":"quicksand",
 "r":"an everyday word with a prefix or suffix",
-"n":7
+"n":8
 },
 "quicksilvery":{
 "d":"exists",
@@ -149259,6 +149280,12 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"two dictionaries agree",
+"n":1
+},
+"shereef":{
+"d":"rejected",
+"w":"shereef",
+"r":"an everyday word with a prefix or suffix",
 "n":1
 },
 "sherilyn":{
@@ -172782,6 +172809,12 @@
 "day":"2026-11-12",
 "first":"2026-11-10",
 "r":"Wiktionary only",
+"n":1
+},
+"tribesman":{
+"d":"rejected",
+"w":"tribesman",
+"r":"an everyday word with a prefix or suffix",
 "n":1
 },
 "tribulation":{

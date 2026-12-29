@@ -5,12 +5,12 @@ uncommon English word, it isn't rude, a name or a fragment, and the two dictiona
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4817 words (3610 confirmed by both dictionaries)
+- **Approved:** 4819 words (3611 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19530
-- **Already in the game, or only in books:** 10139 (these still get cross-references)
-- **Words used in more than one show:** 2217
+- **Rejected:** 19535
+- **Already in the game, or only in books:** 10136 (these still get cross-references)
+- **Words used in more than one show:** 2220
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -172,8 +172,8 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5091 |
-| not in either dictionary (made up, a name or a typo) | 3749 |
+| an everyday word with a prefix or suffix | 5094 |
+| not in either dictionary (made up, a name or a typo) | 3750 |
 | fragment of a longer word or a contraction | 3188 |
 | everyday word | 2783 |
 | not a whole word in the quote | 1917 |
@@ -186,7 +186,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 79 |
 | body part | 51 |
-| a name (only capitalised in the dictionary) | 35 |
+| a name (only capitalised in the dictionary) | 36 |
 | too obscure to check in either dictionary | 20 |
 | only a spelling variant or form of another word | 6 |
 | a contraction | 2 |
@@ -198,6 +198,8 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| barbarous | (of persons or their actions) able or disposed to inflict pain or suffering. | Lawrence of Arabia, Poems of Gerard Manley Hopkins, The Lady with the Dog and Other Stories |
+| doughty | A person who is bold or brave. | Lawrence of Arabia, The Works of Edgar Allan Poe |
 | filch | Make off with belongings of others. | Harry Potter and the Prisoner of Azkaban |
 | obliviate | To forget; to wipe from existence. | Harry Potter and the Chamber of Secrets |
 | duplicitous | Marked by deliberate deceptiveness especially by pretending one set of feelings and acting under the influence | Kingdom of the Planet of the Apes |
@@ -346,5 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | hooman | A human being. | Sonic the Hedgehog 3 |
 | reposit | Put (something) in a place for storage. | Sin City |
 | throb | An instance of rapid strong pulsation (of the heart). | Sin City, The Great Gatsby, The Lady with the Dog and Other Stories |
-| yenta | (Yiddish) a woman who talks too much; a gossip unable to keep a secret; a woman who spreads rumors and scandal | Fiddler on the Roof |
-| malaise | Physical discomfort (as mild sickness or depression). | Chicago Med |
