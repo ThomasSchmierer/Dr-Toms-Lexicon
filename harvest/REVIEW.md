@@ -1,16 +1,16 @@
-# Word review (2026-12-27)
+# Word review (2026-12-29)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4808 words (3602 confirmed by both dictionaries)
+- **Approved:** 4817 words (3610 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19445
-- **Already in the game, or only in books:** 10140 (these still get cross-references)
-- **Words used in more than one show:** 2209
+- **Rejected:** 19530
+- **Already in the game, or only in books:** 10139 (these still get cross-references)
+- **Words used in more than one show:** 2217
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -172,23 +172,23 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5072 |
-| not in either dictionary (made up, a name or a typo) | 3729 |
-| fragment of a longer word or a contraction | 3164 |
-| everyday word | 2774 |
+| an everyday word with a prefix or suffix | 5091 |
+| not in either dictionary (made up, a name or a typo) | 3749 |
+| fragment of a longer word or a contraction | 3188 |
+| everyday word | 2783 |
 | not a whole word in the quote | 1917 |
-| not an English word (foreign or a name) | 769 |
-| an everyday object, animal or food | 513 |
+| not an English word (foreign or a name) | 774 |
+| an everyday object, animal or food | 516 |
 | only heard in lines with swearing | 430 |
-| rude or upsetting meaning | 376 |
+| rude or upsetting meaning | 378 |
 | rude or upsetting | 282 |
-| a name, not a word | 134 |
+| a name, not a word | 136 |
 | a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 79 |
 | body part | 51 |
 | a name (only capitalised in the dictionary) | 35 |
 | too obscure to check in either dictionary | 20 |
-| only a spelling variant or form of another word | 5 |
+| only a spelling variant or form of another word | 6 |
 | a contraction | 2 |
 | everyday word with many meanings | 1 |
 | marked offensive in WordNet | 1 |
@@ -198,12 +198,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| filch | Make off with belongings of others. | Harry Potter and the Prisoner of Azkaban |
+| obliviate | To forget; to wipe from existence. | Harry Potter and the Chamber of Secrets |
+| duplicitous | Marked by deliberate deceptiveness especially by pretending one set of feelings and acting under the influence | Kingdom of the Planet of the Apes |
+| shoo | Drive away by crying `shoo!'. | The Magnificent Seven |
+| lawgiver | A maker of laws; someone who gives a code of laws. | Kingdom of the Planet of the Apes |
+| tatty | Showing signs of wear and tear. | Harry Potter and the Chamber of Secrets |
+| wishy-washy | Weak in willpower, courage or vitality. | Harry Potter and the Prisoner of Azkaban |
+| cannula | A small flexible tube inserted into a body cavity for draining off fluid or introducing medication. | Call The Midwife |
+| basilisk | (classical mythology) a serpent (or lizard or dragon) able to kill with its breath or glance. | Harry Potter and the Chamber of Secrets |
 | pupal | Of the insects in the chrysalis (cocoon) or post larval stage. | Gremlins |
 | deagle | Desert Eagle (a type of pistol). | Gremlins |
-| tryna | Future modal indicating intent. | Harry Potter and the Philosopher's Stone |
+| tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Philosopher's Stone |
 | snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Philosopher's Stone |
 | abominate | Find repugnant. | Meet Me in St. Louis |
-| meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
+| meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, Harry Potter and the Prisoner of Azkaban, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
 | monopolize | Have and control fully and exclusively. | Meet Me in St. Louis, The Great Gatsby |
 | levitation | The phenomenon of a person or thing rising into the air by apparently supernatural means. | Harry Potter and the Philosopher's Stone |
 | ensnare | Take or catch as if in a snare or trap. | Harry Potter and the Philosopher's Stone |
@@ -339,12 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | throb | An instance of rapid strong pulsation (of the heart). | Sin City, The Great Gatsby, The Lady with the Dog and Other Stories |
 | yenta | (Yiddish) a woman who talks too much; a gossip unable to keep a secret; a woman who spreads rumors and scandal | Fiddler on the Roof |
 | malaise | Physical discomfort (as mild sickness or depression). | Chicago Med |
-| ketoacidosis | Acidosis with an accumulation of ketone bodies; occurs primarily in diabetes mellitus. | Chicago Med |
-| complementarity | A relation between two opposite states or principles that together exhaust the possibilities. | Chicago Med |
-| holosystolic | Comprising all of the systole. | Chicago Med |
-| convo | A conversation. | Abbott Elementary |
-| orthorexia | A fixation with healthy or righteous eating. | Chicago Med |
-| molluscum | Any skin disease characterized by soft pulpy nodules. | Chicago Med |
-| embolization | A nonsurgical, minimally invasive procedure that affects the selective occlusion of blood vessels by purposely | Chicago Med |
-| credo | Any system of principles or beliefs. | Chicago Med, Peep Show, Poems of Gerard Manley Hopkins, Veep |
-| demyelination | Loss of the myelin covering of some nerve fibers resulting in their impaired function. | Chicago Med |
