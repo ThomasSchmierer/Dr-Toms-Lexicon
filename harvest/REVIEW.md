@@ -1,16 +1,16 @@
-# Word review (2026-12-29)
+# Word review (2026-12-31)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4819 words (3611 confirmed by both dictionaries)
+- **Approved:** 4831 words (3617 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19535
-- **Already in the game, or only in books:** 10136 (these still get cross-references)
-- **Words used in more than one show:** 2220
+- **Rejected:** 19606
+- **Already in the game, or only in books:** 10130 (these still get cross-references)
+- **Words used in more than one show:** 2233
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -21,6 +21,7 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Northman, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
+- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Good, the Bad and the Ugly, The Santa Clause 2, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Millennium, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
@@ -28,7 +29,6 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **wallow**: Ghosts, Heroes, How the Grinch Stole Christmas, Interview with the Vampire, Peep Show, Poems of Gerard Manley Hopkins, South Park, Steel Magnolias, The Golden Girls, The Princess Bride, The Witch, Top Gear, VisionQuest
 - **suffocate**: Gilmore Girls, Grey's Anatomy, Heroes, QI, Spaced, Steven Universe, Succession, The Gentlemen, The Good Place, The Lady with the Dog and Other Stories, The Sopranos, Uncle Buck
 - **scuse**: Breaking Bad, Dad's Army, Lanterns, Red Dwarf, Sonic the Hedgehog 3, The Godfather, The Simpsons, The Sopranos, The Thick of It, The Young Ones, Top Gear, Withnail and I
-- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Goblet of Fire, Harry Potter and the Philosopher's Stone, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **charade**: American Horror Story, Community, Dad's Army, Dawson's Creek, Eyes Wide Shut, Frasier, M*A*S*H, South Park, The Big Bang Theory, The Death of Stalin, The Golden Girls, The Lady with the Dog and Other Stories
 - **gibberish**: Blade Runner, Dead Poets Society, Futurama, Gilmore Girls, Halloween, QI, Seinfeld, Sports Night, The Great Gatsby, The Sopranos, The Thick of It, Top Gear
 - **urinate**: 30 Rock, American Horror Story, Blackadder, Buffy the Vampire Slayer, Deadpool & Wolverine, Grey's Anatomy, Mad Men, Sherlock, The Golden Girls, The Simpsons, The Thick of It, Twin Peaks
@@ -172,17 +172,17 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5094 |
-| not in either dictionary (made up, a name or a typo) | 3750 |
-| fragment of a longer word or a contraction | 3188 |
-| everyday word | 2783 |
-| not a whole word in the quote | 1917 |
-| not an English word (foreign or a name) | 774 |
-| an everyday object, animal or food | 516 |
-| only heard in lines with swearing | 430 |
+| an everyday word with a prefix or suffix | 5107 |
+| not in either dictionary (made up, a name or a typo) | 3770 |
+| fragment of a longer word or a contraction | 3207 |
+| everyday word | 2789 |
+| not a whole word in the quote | 1918 |
+| not an English word (foreign or a name) | 784 |
+| an everyday object, animal or food | 517 |
+| only heard in lines with swearing | 428 |
 | rude or upsetting meaning | 378 |
-| rude or upsetting | 282 |
-| a name, not a word | 136 |
+| rude or upsetting | 283 |
+| a name, not a word | 138 |
 | a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 79 |
 | body part | 51 |
@@ -198,9 +198,21 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| opportune | Suitable or at a time that is suitable or advantageous especially for a particular purpose. | Harry Potter and the Deathly Hallows – Part 2, Poems of Gerard Manley Hopkins |
+| numpty | An idiot, dolt or fool. | Harry Potter and the Deathly Hallows – Part 2, The Gentlemen |
+| alchemilla | Any member of the genus Alchemilla of herbaceous perennial plants. | Birdman |
+| woolsey | A material made of cotton and wool. | One Flew Over the Cuckoo's Nest |
+| diadem | An ornamental jeweled headdress signifying sovereignty. | Harry Potter and the Deathly Hallows – Part 2, Poems by Emily Dickinson |
+| horcrux | In Harry Potter, an object in which a wizard has concealed a part of their soul through magic, rendering them  | Harry Potter and the Deathly Hallows – Part 2 |
+| impedimenta | Any structure that makes progress difficult. | Harry Potter and the Order of the Phoenix |
+| inexhaustible | That cannot be entirely consumed or used up. | Harry Potter and the Deathly Hallows – Part 2, The Great Gatsby, The Lady with the Dog and Other Stories |
+| mundungus | Offal; waste animal product; organic matter unfit for consumption. | Harry Potter and the Deathly Hallows – Part 2 |
+| mettle | The courage to carry on. | Bicentennial Man |
+| wandlore | The study of magic wands and their creation. | Harry Potter and the Deathly Hallows – Part 2 |
+| pyrotechnics | (music) brilliance of display (as in the performance of music). | Harry Potter and the Deathly Hallows – Part 2 |
 | barbarous | (of persons or their actions) able or disposed to inflict pain or suffering. | Lawrence of Arabia, Poems of Gerard Manley Hopkins, The Lady with the Dog and Other Stories |
 | doughty | A person who is bold or brave. | Lawrence of Arabia, The Works of Edgar Allan Poe |
-| filch | Make off with belongings of others. | Harry Potter and the Prisoner of Azkaban |
+| filch | Make off with belongings of others. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Prisoner of Azkaban |
 | obliviate | To forget; to wipe from existence. | Harry Potter and the Chamber of Secrets |
 | duplicitous | Marked by deliberate deceptiveness especially by pretending one set of feelings and acting under the influence | Kingdom of the Planet of the Apes |
 | shoo | Drive away by crying `shoo!'. | The Magnificent Seven |
@@ -208,11 +220,11 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | tatty | Showing signs of wear and tear. | Harry Potter and the Chamber of Secrets |
 | wishy-washy | Weak in willpower, courage or vitality. | Harry Potter and the Prisoner of Azkaban |
 | cannula | A small flexible tube inserted into a body cavity for draining off fluid or introducing medication. | Call The Midwife |
-| basilisk | (classical mythology) a serpent (or lizard or dragon) able to kill with its breath or glance. | Harry Potter and the Chamber of Secrets |
+| basilisk | (classical mythology) a serpent (or lizard or dragon) able to kill with its breath or glance. | Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix |
 | pupal | Of the insects in the chrysalis (cocoon) or post larval stage. | Gremlins |
 | deagle | Desert Eagle (a type of pistol). | Gremlins |
-| tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Philosopher's Stone |
-| snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Philosopher's Stone |
+| tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
+| snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
 | abominate | Find repugnant. | Meet Me in St. Louis |
 | meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, Harry Potter and the Prisoner of Azkaban, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
 | monopolize | Have and control fully and exclusively. | Meet Me in St. Louis, The Great Gatsby |
@@ -299,7 +311,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | revelry | Unrestrained merrymaking. | A Christmas Story |
 | bunkum | Unacceptable behavior (especially ludicrously false statements). | Loki |
 | hmph | A sound, usually made with a closed mouth pouting, indicating annoyance, indignation, disapproval, doubt, or s | A Christmas Story |
-| enchantment | A feeling of great liking for something wonderful and unusual. | Loki, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, The Works of Edgar Allan Poe |
+| enchantment | A feeling of great liking for something wonderful and unusual. | Harry Potter and the Deathly Hallows – Part 2, Loki, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, The Works of Edgar Allan Poe |
 | bide | Dwell. | Loki, Poems of Gerard Manley Hopkins |
 | ouroboros | A serpent, dragon or worm that eats its own tail, a representation of the continuous cycle of life and death. | Loki |
 | harr | The stile that bears the hinges of a gate. | A Christmas Story |
@@ -336,15 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | telenovela | A television soap opera presented as a miniseries. | Sonic the Hedgehog 3 |
 | unflappable | Not easily perturbed or excited or upset; marked by extreme calm and composure. | The Avengers |
 | numero | The sign ⟨ № ⟩. | Spaceballs |
-| echidna | A burrowing monotreme mammal covered with spines and having a long snout and claws for hunting ants and termit | Sonic the Hedgehog 2 |
-| conga | A Latin American dance of 3 steps and a kick by people in single file. | Sonic the Hedgehog 3 |
-| hakeem | A Muslim physician. | Godzilla vs. Kong |
-| tase | To operate a taser or electroshock stun gun, by using it against a subject. | Sonic the Hedgehog 2 |
-| shellie | A small or miniature shell. | Sin City |
-| stereoscopic | Of or relating to a stereoscope. | The Avengers |
-| zapper | An electrical device that can injure or kill by means of electric currents. | Sonic the Hedgehog 3 |
-| snivelly | Having a runny nose. | Sonic the Hedgehog |
-| bodacious | Incorrigible. | Sonic the Hedgehog 3 |
-| hooman | A human being. | Sonic the Hedgehog 3 |
-| reposit | Put (something) in a place for storage. | Sin City |
-| throb | An instance of rapid strong pulsation (of the heart). | Sin City, The Great Gatsby, The Lady with the Dog and Other Stories |

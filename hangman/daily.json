@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -518,6 +518,16 @@
    "scope": "year",
    "views": 3486211,
    "year": "2014"
+  },
+  "2027-01-02": {
+   "w": "choom",
+   "line": "…How about Batman and Robin? Ping! Pow! <mark>Choom</mark>! Zoom! Down goes you, down goes your…",
+   "src": "Once Upon a Time in Hollywood",
+   "kind": "film",
+   "rank": 7,
+   "scope": "week",
+   "views": 223943,
+   "year": "2019"
   }
  }
 }
