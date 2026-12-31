@@ -5,12 +5,12 @@ uncommon English word, it isn't rude, a name or a fragment, and the two dictiona
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4831 words (3617 confirmed by both dictionaries)
+- **Approved:** 4840 words (3621 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19606
-- **Already in the game, or only in books:** 10130 (these still get cross-references)
-- **Words used in more than one show:** 2233
+- **Rejected:** 19632
+- **Already in the game, or only in books:** 10129 (these still get cross-references)
+- **Words used in more than one show:** 2238
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -172,16 +172,16 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5107 |
-| not in either dictionary (made up, a name or a typo) | 3770 |
-| fragment of a longer word or a contraction | 3207 |
-| everyday word | 2789 |
+| an everyday word with a prefix or suffix | 5109 |
+| not in either dictionary (made up, a name or a typo) | 3778 |
+| fragment of a longer word or a contraction | 3218 |
+| everyday word | 2791 |
 | not a whole word in the quote | 1918 |
-| not an English word (foreign or a name) | 784 |
+| not an English word (foreign or a name) | 786 |
 | an everyday object, animal or food | 517 |
 | only heard in lines with swearing | 428 |
 | rude or upsetting meaning | 378 |
-| rude or upsetting | 283 |
+| rude or upsetting | 284 |
 | a name, not a word | 138 |
 | a misspelling, abbreviation or contraction | 90 |
 | marked vulgar or offensive in Wiktionary | 79 |
@@ -198,6 +198,15 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| parti | The basic, central, or main concept, drawing, or scheme of an architectural design. | Harry Potter and the Half-Blood Prince |
+| reacquaint | Familiarize anew. | Harry Potter and the Half-Blood Prince |
+| dimbo | A dimwit or idiot. | Harry Potter and the Half-Blood Prince |
+| ampoule | A small bottle that contains a drug (especially a sealed sterile container for injection by needle). | Harry Potter and the Half-Blood Prince |
+| quintain | An object (generally a post or plank on a support) set up as a target to be tilted at in jousting, or otherwis | Seven Pounds |
+| bezoar | A mass, usually of hair or undigested vegetable matter, found in a human or animal's intestines, similar to a  | Harry Potter and the Half-Blood Prince |
+| mawkishness | Insincere pathos. | Harry Potter and the Half-Blood Prince |
+| passus | A section of a long narrative poem; a canto. | Harry Potter and the Half-Blood Prince |
+| tentacular | Of or relating to or resembling tentacles. | Harry Potter and the Half-Blood Prince |
 | opportune | Suitable or at a time that is suitable or advantageous especially for a particular purpose. | Harry Potter and the Deathly Hallows – Part 2, Poems of Gerard Manley Hopkins |
 | numpty | An idiot, dolt or fool. | Harry Potter and the Deathly Hallows – Part 2, The Gentlemen |
 | alchemilla | Any member of the genus Alchemilla of herbaceous perennial plants. | Birdman |
@@ -224,7 +233,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | pupal | Of the insects in the chrysalis (cocoon) or post larval stage. | Gremlins |
 | deagle | Desert Eagle (a type of pistol). | Gremlins |
 | tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
-| snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
+| snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Half-Blood Prince, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
 | abominate | Find repugnant. | Meet Me in St. Louis |
 | meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, Harry Potter and the Prisoner of Azkaban, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
 | monopolize | Have and control fully and exclusively. | Meet Me in St. Louis, The Great Gatsby |
@@ -339,12 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | elucidate | Make clear and (more) comprehensible. | Sin City |
 | anthropomorphic | Suggesting human characteristics for animals or inanimate things. | Sonic the Hedgehog 3 |
 | jalopy | A car that is old and unreliable. | Sonic the Hedgehog |
-| shiitake | Edible east Asian mushroom having a golden or dark brown to blackish cap and an inedible stipe. | Sonic the Hedgehog 2 |
-| schlub | A person who is clumsy, oafish, socially awkward, unattractive or unkempt. | Sin City |
-| crustaceous | Of or belonging to the class Crustacea. | Sonic the Hedgehog 3 |
-| adulatory | Obsequiously complimentary. | The Avengers |
-| sacre | To consecrate. | Sonic the Hedgehog |
-| aperitif | Alcoholic beverage taken before a meal as an appetizer. | Sonic the Hedgehog 2 |
-| telenovela | A television soap opera presented as a miniseries. | Sonic the Hedgehog 3 |
-| unflappable | Not easily perturbed or excited or upset; marked by extreme calm and composure. | The Avengers |
-| numero | The sign ⟨ № ⟩. | Spaceballs |
