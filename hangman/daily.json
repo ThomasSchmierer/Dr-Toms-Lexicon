@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "measure": "English Wikipedia page views this year, with this week's views counted four times",
  "days": {
   "2026-11-11": {
@@ -538,6 +538,16 @@
    "scope": "year",
    "views": 3052880,
    "year": "2018"
+  },
+  "2027-01-04": {
+   "w": "hypnotist",
+   "line": "…yeah, I know. You told me that. What else are you? What...are you a <mark>hypnotist</mark>?",
+   "src": "It's a Wonderful Life",
+   "kind": "film",
+   "rank": 3,
+   "scope": "week",
+   "views": 283371,
+   "year": "1946"
   }
  }
 }

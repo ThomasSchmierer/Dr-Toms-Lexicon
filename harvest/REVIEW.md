@@ -1,16 +1,16 @@
-# Word review (2026-12-31)
+# Word review (2027-01-01)
 
 Every harvested word is checked automatically against WordNet and Wiktionary. A word is **approved** when it is a real,
 uncommon English word, it isn't rude, a name or a fragment, and the two dictionaries agree on the meaning that fits the quote
 (or Wiktionary alone defines it, when WordNet doesn't have it). When the dictionaries can't settle it, a tie-break rule
 decides, so nothing waits for a person.
 
-- **Approved:** 4840 words (3621 confirmed by both dictionaries)
+- **Approved:** 4852 words (3629 confirmed by both dictionaries)
 - **Settled by a tie-break:** 104 (listed below if you want to spot-check them)
 - **Waiting for their dictionary lookup:** 0 (checked on the next run)
-- **Rejected:** 19632
-- **Already in the game, or only in books:** 10129 (these still get cross-references)
-- **Words used in more than one show:** 2238
+- **Rejected:** 19701
+- **Already in the game, or only in books:** 10125 (these still get cross-references)
+- **Words used in more than one show:** 2247
 
 To overrule any decision, put **y** or **n** in the *keep* column of that word's spreadsheet. The next run follows it.
 
@@ -19,9 +19,9 @@ To overrule any decision, put **y** or **n** in the *keep* column of that word's
 - **quiver**: A Christmas Story, Breaking Bad, Buffy the Vampire Slayer, Community, Evil Dead Burn, Futurama, Game of Thrones, Interview with the Vampire, Jeeves and Wooster, Last of the Summer Wine, Mrs Dalloway, Only Fools and Horses, Poems by Emily Dickinson, Red Dwarf, Sherlock, The Great Gatsby, The Lady with the Dog and Other Stories, The West Wing, The Works of Edgar Allan Poe
 - **trifle**: A Doll's House, Casino Royale, Easy Rider, Game of Thrones, Glass Onion: A Knives Out Mystery, Heroes, House of the Dragon, Keeping Up Appearances, Only Fools and Horses, Poems by Emily Dickinson, Pride and Prejudice, Red Dwarf, The Dark Knight Rises, The Lady with the Dog and Other Stories, The Princess Bride, The Works of Edgar Allan Poe
 - **smother**: Community, Heroes, Little Fockers, Mickey 17, Modern Family, Parks and Recreation, Poems of Gerard Manley Hopkins, The Gentlemen, The Lady with the Dog and Other Stories, The Northman, The Simpsons, The West Wing, The Works of Edgar Allan Poe, Twin Peaks, Wednesday
+- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Deathly Hallows – Part 1, Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **twirl**: America's Next Top Model, Ghosts, Gilmore Girls, Mortal Kombat, Mr. Bean, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, Seinfeld, Star Trek: The Next Generation, Steven Universe, The Golden Girls, The Simpsons, The West Wing, Will & Grace
 - **sneer**: A Christmas Story, Game of Thrones, Hereditary, House of the Dragon, How the Grinch Stole Christmas, Inspector Morse, Loki, Peep Show, Poems by Emily Dickinson, The Great Gatsby, The Lady with the Dog and Other Stories, The Thick of It, The Works of Edgar Allan Poe, Wednesday
-- **blimey**: Alfie, Buffy the Vampire Slayer, Dad's Army, Downton Abbey, Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone, Monty Python's Flying Circus, Only Fools and Horses, QI, The Simpsons, The Thick of It, The Young Ones
 - **untie**: Backrooms, Dark, Frasier, Malcolm in the Middle, Poems by Emily Dickinson, Spider-Man, The Gentlemen, The Good, the Bad and the Ugly, The Santa Clause 2, The Simpsons, The West Wing, The Young Ones, Toy Story 5, Wednesday
 - **annihilate**: Buffy the Vampire Slayer, Doctor Strange in the Multiverse of Madness, Jurassic World Rebirth, Loki, Masters of the Universe, Millennium, Sonic the Hedgehog 3, Steven Universe, Superman, The Amazing Digital Circus, The Mandalorian, The Super Mario Bros. Movie, The Works of Edgar Allan Poe, Toy Story
 - **dangle**: Buffy the Vampire Slayer, Enola Holmes, House, Mad Men, Malcolm in the Middle, Poems by Emily Dickinson, Seinfeld, South Park, Spaced, The Golden Girls, The Good Place, The Great Gatsby, Wuthering Heights
@@ -172,15 +172,15 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Reason | Words |
 |---|---|
-| an everyday word with a prefix or suffix | 5109 |
-| not in either dictionary (made up, a name or a typo) | 3778 |
-| fragment of a longer word or a contraction | 3218 |
-| everyday word | 2791 |
+| an everyday word with a prefix or suffix | 5123 |
+| not in either dictionary (made up, a name or a typo) | 3796 |
+| fragment of a longer word or a contraction | 3231 |
+| everyday word | 2797 |
 | not a whole word in the quote | 1918 |
-| not an English word (foreign or a name) | 786 |
-| an everyday object, animal or food | 517 |
+| not an English word (foreign or a name) | 802 |
+| an everyday object, animal or food | 518 |
 | only heard in lines with swearing | 428 |
-| rude or upsetting meaning | 378 |
+| rude or upsetting meaning | 379 |
 | rude or upsetting | 284 |
 | a name, not a word | 138 |
 | a misspelling, abbreviation or contraction | 90 |
@@ -198,6 +198,18 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 
 | Word | Meaning | Heard in |
 |---|---|---|
+| affaire | A usually secretive or illicit sexual relationship. | Evil Under the Sun |
+| dromedary | One-humped camel of the hot deserts of northern Africa and southwestern Asia. | Evil Under the Sun, The Works of Edgar Allan Poe |
+| peevishness | An irritable petulant feeling. | Evil Under the Sun |
+| precautionary | Taken in advance to protect against possible danger or failure. | The Towering Inferno |
+| roddy | Full of rods or twigs. | Evil Under the Sun |
+| unadulterated | Not mixed with impurities. | Evil Under the Sun |
+| coque | A small loop or bow of ribbon used in making hats, boas, etc. | Evil Under the Sun |
+| cassata | A type of tutti-frutti or Neapolitan ice cream with nuts and candied fruits. | Evil Under the Sun |
+| gallantry | The qualities of a hero or heroine; exceptional or heroic courage when facing danger (especially in battle). | Evil Under the Sun, Poems of Gerard Manley Hopkins |
+| dejeuner | A midday meal. | Evil Under the Sun |
+| invincibility | The property being difficult or impossible to defeat. | Harry Potter and the Deathly Hallows – Part 1 |
+| mortifyingly | In a mortifying manner; so as to cause great embarrassment. | Evil Under the Sun |
 | parti | The basic, central, or main concept, drawing, or scheme of an architectural design. | Harry Potter and the Half-Blood Prince |
 | reacquaint | Familiarize anew. | Harry Potter and the Half-Blood Prince |
 | dimbo | A dimwit or idiot. | Harry Potter and the Half-Blood Prince |
@@ -215,11 +227,11 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | horcrux | In Harry Potter, an object in which a wizard has concealed a part of their soul through magic, rendering them  | Harry Potter and the Deathly Hallows – Part 2 |
 | impedimenta | Any structure that makes progress difficult. | Harry Potter and the Order of the Phoenix |
 | inexhaustible | That cannot be entirely consumed or used up. | Harry Potter and the Deathly Hallows – Part 2, The Great Gatsby, The Lady with the Dog and Other Stories |
-| mundungus | Offal; waste animal product; organic matter unfit for consumption. | Harry Potter and the Deathly Hallows – Part 2 |
+| mundungus | Offal; waste animal product; organic matter unfit for consumption. | Harry Potter and the Deathly Hallows – Part 1, Harry Potter and the Deathly Hallows – Part 2 |
 | mettle | The courage to carry on. | Bicentennial Man |
 | wandlore | The study of magic wands and their creation. | Harry Potter and the Deathly Hallows – Part 2 |
 | pyrotechnics | (music) brilliance of display (as in the performance of music). | Harry Potter and the Deathly Hallows – Part 2 |
-| barbarous | (of persons or their actions) able or disposed to inflict pain or suffering. | Lawrence of Arabia, Poems of Gerard Manley Hopkins, The Lady with the Dog and Other Stories |
+| barbarous | (of persons or their actions) able or disposed to inflict pain or suffering. | Evil Under the Sun, Lawrence of Arabia, Poems of Gerard Manley Hopkins, The Lady with the Dog and Other Stories |
 | doughty | A person who is bold or brave. | Lawrence of Arabia, The Works of Edgar Allan Poe |
 | filch | Make off with belongings of others. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Prisoner of Azkaban |
 | obliviate | To forget; to wipe from existence. | Harry Potter and the Chamber of Secrets |
@@ -232,7 +244,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | basilisk | (classical mythology) a serpent (or lizard or dragon) able to kill with its breath or glance. | Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix |
 | pupal | Of the insects in the chrysalis (cocoon) or post larval stage. | Gremlins |
 | deagle | Desert Eagle (a type of pistol). | Gremlins |
-| tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
+| tryna | Future modal indicating intent. | Harry Potter and the Chamber of Secrets, Harry Potter and the Deathly Hallows – Part 1, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
 | snape | To bevel the end of a timber to fit against an inclined surface. | Harry Potter and the Deathly Hallows – Part 2, Harry Potter and the Half-Blood Prince, Harry Potter and the Order of the Phoenix, Harry Potter and the Philosopher's Stone |
 | abominate | Find repugnant. | Meet Me in St. Louis |
 | meddle | Intrude in other people's affairs or business; interfere unwantedly. | Harry Potter and the Philosopher's Stone, Harry Potter and the Prisoner of Azkaban, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
@@ -319,7 +331,7 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | life buoy | A buoyant object (most commonly torus-shaped) that is used as a life-saving device by keeping a person afloat. | A Christmas Story |
 | revelry | Unrestrained merrymaking. | A Christmas Story |
 | bunkum | Unacceptable behavior (especially ludicrously false statements). | Loki |
-| hmph | A sound, usually made with a closed mouth pouting, indicating annoyance, indignation, disapproval, doubt, or s | A Christmas Story |
+| hmph | A sound, usually made with a closed mouth pouting, indicating annoyance, indignation, disapproval, doubt, or s | A Christmas Story, Evil Under the Sun |
 | enchantment | A feeling of great liking for something wonderful and unusual. | Harry Potter and the Deathly Hallows – Part 2, Loki, Poems by Emily Dickinson, Poems of Gerard Manley Hopkins, The Works of Edgar Allan Poe |
 | bide | Dwell. | Loki, Poems of Gerard Manley Hopkins |
 | ouroboros | A serpent, dragon or worm that eats its own tail, a representation of the continuous cycle of life and death. | Loki |
@@ -336,15 +348,3 @@ Nothing needs you here. These were decided by rule; put **n** in the keep column
 | nuptial | Of or relating to a wedding. | Nosferatu |
 | errant | Straying from the right course or from accepted standards. | Nosferatu |
 | chide | Censure severely or angrily. | Nosferatu, South Park |
-| gaseous | Existing as or having characteristics of a gas. | Nosferatu, The Works of Edgar Allan Poe |
-| entreaty | Earnest or urgent request. | A Doll's House, Nosferatu, The Lady with the Dog and Other Stories, The Works of Edgar Allan Poe |
-| obsequious | Attempting to win favor from influential people by flattery. | Sonic the Hedgehog 3, The Lady with the Dog and Other Stories |
-| unsuitability | The quality of having the wrong properties for a specific purpose. | The Avengers |
-| phane | Any of several substructures of a more complex molecule. | Blue Is The Warmest Colour |
-| imperious | Having or showing arrogant superiority to and disdain of those one views as unworthy. | Spaceballs, The Works of Edgar Allan Poe |
-| nunchaku | The skill of using this weapon in martial arts. | Sonic the Hedgehog 3 |
-| longclaw | Any of several passerine birds of the genus Macronyx, that have long hind claws. | Sonic the Hedgehog 2 |
-| adipose | Composed of animal fat. | Sonic the Hedgehog 3 |
-| elucidate | Make clear and (more) comprehensible. | Sin City |
-| anthropomorphic | Suggesting human characteristics for animals or inanimate things. | Sonic the Hedgehog 3 |
-| jalopy | A car that is old and unreliable. | Sonic the Hedgehog |
